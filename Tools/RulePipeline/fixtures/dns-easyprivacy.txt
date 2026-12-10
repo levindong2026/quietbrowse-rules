@@ -1,0 +1,7 @@
+! Title: fixture privacy
+||metrics.example^
+||ads.example.com^
+||analytics.example^$3p
+@@||metrics.example^$domain=news.example
+||cdn.allowed.doubleclick.example^
+||crlf.example^

@@ -1,0 +1,20 @@
+QuietBrowse rule feeds - build source
+Copyright (C) 2026 the QuietBrowse authors
+
+The original files in this repository (everything except Tools/RuleCompiler/Vendor/, the
+third-party filter lists and licence texts under Tools/RuleCompiler/Catalog/, and the filter
+lists under Tools/RulePipeline/lists/) are free software:
+you can redistribute them and/or modify them under the terms of the GNU General Public License
+as published by the Free Software Foundation, either version 3 of the License, or (at your
+option) any later version. This licence applies to these files as published in this repository.
+
+They are distributed in the hope that they will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+General Public License (LICENSE) for more details.
+
+Third-party components:
+- Tools/RuleCompiler/Vendor/SafariConverterLib: AdGuard SafariConverterLib, GPL-3.0
+  (see its LICENSE).
+- Filter lists: each under its own licence, recorded in Tools/RulePipeline/sources.json and
+  in every feed's catalog; see Tools/RulePipeline/GPL.md. QuietBrowse's own list
+  (Tools/RulePipeline/lists/quietbrowse-illegal-ads.txt) is CC-BY-SA-3.0.

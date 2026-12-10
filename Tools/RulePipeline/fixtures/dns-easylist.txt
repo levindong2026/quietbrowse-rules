@@ -1,0 +1,27 @@
+[Adblock Plus 2.0]
+! Title: fixture list
+! ||comment.example^
+||ads.example.com^
+||Tracker.Example.NET^$third-party
+||popup.example^$popup
+||scoped.example^$domain=site.example
+||script.example^$script,third-party
+||path.example/ads/
+||path2.example^/banner
+||wild*.example^
+||*.wild.example^
+|https://anchored.example^
+||plain.example
+||bare-tld^
+||192.168.0.1^
+||-bad-.example^
+||doubleclick.example^
+||sub.doubleclick.example^
+||deep.sub.doubleclick.example^
+@@||allowed.doubleclick.example^$script
+||excepted.example^
+@@||excepted.example^
+example.com##.ad-banner
+||cosmetic.example##.ad
+example.org#@#.ad
+example.org#?#div:has(.ad)

@@ -1,0 +1,152 @@
+{
+  "locale": "zh",
+  "publishedAt": "2026-10-20T12:00:00Z",
+  "resourceBaseURL": "https://quietbrowse-api.levingpt.com/v1/rules/20261020-cookie-zh-1/",
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "language": "en",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://easylist.to/pages/licence.html",
+      "name": "EasyList",
+      "path": "SourcesData/easylist.txt",
+      "revision": "9b06850e1ac87c43b8d6c9cd73f45d7db5267d5d",
+      "sha256": "98b33220a0b31d98f4c4c3d903aa9097831382d58f90f5b4ce7e2514dd771348",
+      "url": "https://easylist.to/easylist/easylist.txt",
+      "version": "202610150643"
+    },
+    {
+      "language": "en",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://easylist.to/pages/licence.html",
+      "name": "EasyPrivacy",
+      "path": "SourcesData/easyprivacy.txt",
+      "revision": "f4c6658915ff09dc46dfe305a7f67097c7241602",
+      "sha256": "3fd358cb40f5362e5ea6a5e1b3308d7e6adb712d10da033d71898d1c174ea9bf",
+      "url": "https://easylist.to/easylist/easyprivacy.txt",
+      "version": "202610150656"
+    },
+    {
+      "language": "zh",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://easylist.to/pages/licence.html",
+      "name": "EasyList China",
+      "path": "SourcesData/easylistchina.txt",
+      "revision": "5454c85b524fb4177553aa717e486c2917995c50",
+      "sha256": "6c9f24b935e38158e2c513cc7d4ff02271adcffc6992427a8109a73ede90dd0a",
+      "url": "https://raw.githubusercontent.com/easylist/easylistchina/5454c85b524fb4177553aa717e486c2917995c50/easylistchina.txt",
+      "version": "5454c85b524f"
+    },
+    {
+      "name": "EasyList Cookie: general_block",
+      "url": "https://raw.githubusercontent.com/easylist/easylist/fb566f8f1d6bedac453d83990b1f64ee0db85e53/easylist_cookie/easylist_cookie_general_block.txt",
+      "path": "SourcesData/easylist_cookie_general_block.txt",
+      "version": "fb566f8f1d6b",
+      "revision": "fb566f8f1d6bedac453d83990b1f64ee0db85e53",
+      "sha256": "7a1853400a27e2707942bf3831672bc5c22675f8a337fbbf26324b0834bfb43c",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://easylist.to/pages/licence.html",
+      "language": "en"
+    },
+    {
+      "name": "EasyList Cookie: general_hide",
+      "url": "https://raw.githubusercontent.com/easylist/easylist/fb566f8f1d6bedac453d83990b1f64ee0db85e53/easylist_cookie/easylist_cookie_general_hide.txt",
+      "path": "SourcesData/easylist_cookie_general_hide.txt",
+      "version": "fb566f8f1d6b",
+      "revision": "fb566f8f1d6bedac453d83990b1f64ee0db85e53",
+      "sha256": "dcb5aad07e0635d39d99f8759ba01215a5a2477cf05c6d9074ba2b1dba40d656",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://easylist.to/pages/licence.html",
+      "language": "en"
+    },
+    {
+      "name": "EasyList Cookie: thirdparty",
+      "url": "https://raw.githubusercontent.com/easylist/easylist/fb566f8f1d6bedac453d83990b1f64ee0db85e53/easylist_cookie/easylist_cookie_thirdparty.txt",
+      "path": "SourcesData/easylist_cookie_thirdparty.txt",
+      "version": "fb566f8f1d6b",
+      "revision": "fb566f8f1d6bedac453d83990b1f64ee0db85e53",
+      "sha256": "28c7ca1c60422cce05904b1f78fc996b1b9f490ffdd7563a5dafbde24e50cca2",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://easylist.to/pages/licence.html",
+      "language": "en"
+    },
+    {
+      "name": "EasyList Cookie: specific_block",
+      "url": "https://raw.githubusercontent.com/easylist/easylist/fb566f8f1d6bedac453d83990b1f64ee0db85e53/easylist_cookie/easylist_cookie_specific_block.txt",
+      "path": "SourcesData/easylist_cookie_specific_block.txt",
+      "version": "fb566f8f1d6b",
+      "revision": "fb566f8f1d6bedac453d83990b1f64ee0db85e53",
+      "sha256": "0cc826b02ec29ffe733a0d6a39f5cce8504d8e859e35ff5cd85817cc209887e3",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://easylist.to/pages/licence.html",
+      "language": "en"
+    },
+    {
+      "name": "EasyList Cookie: specific_hide",
+      "url": "https://raw.githubusercontent.com/easylist/easylist/fb566f8f1d6bedac453d83990b1f64ee0db85e53/easylist_cookie/easylist_cookie_specific_hide.txt",
+      "path": "SourcesData/easylist_cookie_specific_hide.txt",
+      "version": "fb566f8f1d6b",
+      "revision": "fb566f8f1d6bedac453d83990b1f64ee0db85e53",
+      "sha256": "13b8c5e0dcf3bdfca94e055e286f60d5dc541081e494cb08a9e27d76135c3db1",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://easylist.to/pages/licence.html",
+      "language": "en"
+    },
+    {
+      "name": "EasyList Cookie: specific_ABP",
+      "url": "https://raw.githubusercontent.com/easylist/easylist/fb566f8f1d6bedac453d83990b1f64ee0db85e53/easylist_cookie/easylist_cookie_specific_ABP.txt",
+      "path": "SourcesData/easylist_cookie_specific_ABP.txt",
+      "version": "fb566f8f1d6b",
+      "revision": "fb566f8f1d6bedac453d83990b1f64ee0db85e53",
+      "sha256": "0b6521d845c1295f77d5a769fcf95df80b0d8ae19f5308735dc70d65abba8e71",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://easylist.to/pages/licence.html",
+      "language": "en"
+    },
+    {
+      "name": "EasyList Cookie: international_specific_hide",
+      "url": "https://raw.githubusercontent.com/easylist/easylist/fb566f8f1d6bedac453d83990b1f64ee0db85e53/easylist_cookie/easylist_cookie_international_specific_hide.txt",
+      "path": "SourcesData/easylist_cookie_international_specific_hide.txt",
+      "version": "fb566f8f1d6b",
+      "revision": "fb566f8f1d6bedac453d83990b1f64ee0db85e53",
+      "sha256": "e5e7384ccccd17df1e01edd7ea351ca18923681ebc33994c55c955624f0e9e90",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://easylist.to/pages/licence.html",
+      "language": "en"
+    },
+    {
+      "name": "EasyList Cookie: international_specific_block",
+      "url": "https://raw.githubusercontent.com/easylist/easylist/fb566f8f1d6bedac453d83990b1f64ee0db85e53/easylist_cookie/easylist_cookie_international_specific_block.txt",
+      "path": "SourcesData/easylist_cookie_international_specific_block.txt",
+      "version": "fb566f8f1d6b",
+      "revision": "fb566f8f1d6bedac453d83990b1f64ee0db85e53",
+      "sha256": "7e844a0391922130208e9c222aba99c50c09a79fc23149d3efe1551160e7e702",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://easylist.to/pages/licence.html",
+      "language": "en"
+    },
+    {
+      "name": "EasyList Cookie: allowlist_general_hide",
+      "url": "https://raw.githubusercontent.com/easylist/easylist/fb566f8f1d6bedac453d83990b1f64ee0db85e53/easylist_cookie/easylist_cookie_allowlist_general_hide.txt",
+      "path": "SourcesData/easylist_cookie_allowlist_general_hide.txt",
+      "version": "fb566f8f1d6b",
+      "revision": "fb566f8f1d6bedac453d83990b1f64ee0db85e53",
+      "sha256": "94ee62f4f89c85e4f43ba45df955927dbeea2ec90a33c44adcea356630e89743",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://easylist.to/pages/licence.html",
+      "language": "en"
+    },
+    {
+      "name": "EasyList Cookie: allowlist",
+      "url": "https://raw.githubusercontent.com/easylist/easylist/fb566f8f1d6bedac453d83990b1f64ee0db85e53/easylist_cookie/easylist_cookie_allowlist.txt",
+      "path": "SourcesData/easylist_cookie_allowlist.txt",
+      "version": "fb566f8f1d6b",
+      "revision": "fb566f8f1d6bedac453d83990b1f64ee0db85e53",
+      "sha256": "4237fee9aad54628ae75b0911fe30e58366ebb75994d68b264af312f5d03e046",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://easylist.to/pages/licence.html",
+      "language": "en"
+    }
+  ],
+  "version": "20261020-cookie-zh-1"
+}

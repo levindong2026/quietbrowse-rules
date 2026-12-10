@@ -1,0 +1,1193 @@
+{
+ "$comment": "Upstream filter lists per rule locale. The pipeline resolves each GitHub source to the branch head commit at build time and records exact URLs and SHA-256 in the published catalog. Locales and license expressions must match Extensions/Enhanced/Resources/rule-metadata.js. skipIncludes drops uBO-only includes whose scriptlets exceed the Enhanced bundle limits (see docs/ROADMAP.md).",
+ "schemaVersion": 1,
+ "origin": "https://quietbrowse-api.levingpt.com",
+ "baseline": {
+  "head": [
+   {
+    "name": "EasyList",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://easylist.to/easylist/easylist.txt"
+   },
+   {
+    "name": "EasyPrivacy",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://easylist.to/easylist/easyprivacy.txt"
+   }
+  ],
+  "tail": [
+   {
+    "name": "EasyList Cookie: general_block",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "easylist_cookie/easylist_cookie_general_block.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Cookie: general_hide",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "easylist_cookie/easylist_cookie_general_hide.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Cookie: thirdparty",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "easylist_cookie/easylist_cookie_thirdparty.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Cookie: specific_block",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "easylist_cookie/easylist_cookie_specific_block.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Cookie: specific_hide",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "easylist_cookie/easylist_cookie_specific_hide.txt"
+     ],
+     "skipIncludes": [
+      "easylist_cookie/easylist_cookie_specific_uBO.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Cookie: specific_ABP",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "easylist_cookie/easylist_cookie_specific_ABP.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Cookie: international_specific_hide",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "easylist_cookie/easylist_cookie_international_specific_hide.txt"
+     ],
+     "skipIncludes": [
+      "easylist_cookie/easylist_cookie_specific_uBO.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Cookie: international_specific_block",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "easylist_cookie/easylist_cookie_international_specific_block.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Cookie: allowlist_general_hide",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "easylist_cookie/easylist_cookie_allowlist_general_hide.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Cookie: allowlist",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "easylist_cookie/easylist_cookie_allowlist.txt"
+     ]
+    }
+   },
+   {
+    "name": "Fanboy's Annoyance: annoyance",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "fanboy-addon/fanboy_annoyance_general_block.txt",
+      "fanboy-addon/fanboy_annoyance_general_hide.txt",
+      "fanboy-addon/fanboy_annoyance_thirdparty.txt",
+      "fanboy-addon/fanboy_sounds_thirdparty.txt",
+      "fanboy-addon/fanboy_annoyance_specific_block.txt",
+      "fanboy-addon/fanboy_annoyance_specific_hide.txt",
+      "fanboy-addon/fanboy_annoyance_international.txt",
+      "fanboy-addon/fanboy_annoyance_allowlist_general_hide.txt",
+      "fanboy-addon/fanboy_annoyance_allowlist.txt"
+     ]
+    }
+   },
+   {
+    "name": "Fanboy's Annoyance: notifications",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "fanboy-addon/fanboy_notifications_general_block.txt",
+      "fanboy-addon/fanboy_notifications_general_hide.txt",
+      "fanboy-addon/fanboy_notifications_thirdparty.txt",
+      "fanboy-addon/fanboy_notifications_specific_block.txt",
+      "fanboy-addon/fanboy_notifications_specific_hide.txt",
+      "fanboy-addon/fanboy_notifications_specific_uBO.txt",
+      "fanboy-addon/fanboy_notifications_allowlist_general_hide.txt",
+      "fanboy-addon/fanboy_notifications_allowlist.txt"
+     ]
+    }
+   },
+   {
+    "name": "Fanboy's Annoyance: newsletter",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "fanboy-addon/fanboy_newsletter_general_block.txt",
+      "fanboy-addon/fanboy_newsletter_general_hide.txt",
+      "fanboy-addon/fanboy_newsletter_thirdparty.txt",
+      "fanboy-addon/fanboy_newsletter_specific_block.txt",
+      "fanboy-addon/fanboy_newsletter_specific_hide.txt",
+      "fanboy-addon/fanboy_newsletter_specific_ABP.txt",
+      "fanboy-addon/fanboy_newsletter_international_block.txt",
+      "fanboy-addon/fanboy_newsletter_international_hide.txt",
+      "fanboy-addon/fanboy_newsletter_allowlist.txt",
+      "fanboy-addon/fanboy_newsletter_allowlist_general_hide.txt"
+     ],
+     "skipIncludes": [
+      "fanboy-addon/fanboy_newsletter_specific_uBO.txt"
+     ]
+    }
+   },
+   {
+    "name": "Fanboy's Annoyance: social",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylist",
+     "roots": [
+      "fanboy-addon/fanboy_social_general_block.txt",
+      "fanboy-addon/fanboy_social_general_hide.txt",
+      "fanboy-addon/fanboy_social_thirdparty.txt",
+      "fanboy-addon/fanboy_social_specific_block.txt",
+      "fanboy-addon/fanboy_social_specific_hide.txt",
+      "fanboy-addon/fanboy_social_specific_ABP.txt",
+      "fanboy-addon/fanboy_social_international.txt",
+      "fanboy-addon/fanboy_social_allowlist_general_hide.txt",
+      "fanboy-addon/fanboy_social_allowlist.txt"
+     ]
+    }
+   },
+   {
+    "name": "Adblock Warning Removal List",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/antiadblockfilters",
+     "roots": [
+      "antiadblockfilters/antiadblock_english.txt",
+      "antiadblockfilters/antiadblock_arabic.txt",
+      "antiadblockfilters/antiadblock_dutch.txt",
+      "antiadblockfilters/antiadblock_french.txt",
+      "antiadblockfilters/antiadblock_german.txt",
+      "antiadblockfilters/antiadblock_polish.txt",
+      "antiadblockfilters/antiadblock_russian.txt"
+     ]
+    }
+   },
+   {
+    "name": "QuietBrowse Illegal Ads",
+    "license": "CC-BY-SA-3.0",
+    "local": {
+     "path": "quietbrowse-illegal-ads.txt",
+     "url": "https://github.com/levindong2026/quietbrowse-rules/blob/main/Tools/RulePipeline/lists/quietbrowse-illegal-ads.txt"
+    },
+    "dns": true
+   },
+   {
+    "name": "uBlock filters: Quick fixes",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+    "filter": "compatible",
+    "advanced": "if-room",
+    "github": {
+     "repository": "uBlockOrigin/uAssets",
+     "roots": [
+      "filters/quick-fixes.txt"
+     ]
+    }
+   },
+   {
+    "name": "uBlock filters: Unbreak",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+    "filter": "compatible",
+    "advanced": "if-room",
+    "github": {
+     "repository": "uBlockOrigin/uAssets",
+     "roots": [
+      "filters/unbreak.txt"
+     ]
+    }
+   },
+   {
+    "name": "uBlock filters: Privacy",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+    "filter": "compatible",
+    "advanced": "if-room",
+    "github": {
+     "repository": "uBlockOrigin/uAssets",
+     "roots": [
+      "filters/privacy.txt"
+     ]
+    }
+   },
+   {
+    "name": "AdGuard Tracking Protection",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+    "filter": "compatible",
+    "advanced": "if-room",
+    "url": "https://filters.adtidy.org/ios/filters/3.txt"
+   },
+   {
+    "name": "AdGuard Mobile Ads",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+    "filter": "compatible",
+    "advanced": "if-room",
+    "url": "https://filters.adtidy.org/ios/filters/11.txt"
+   },
+   {
+    "name": "uBlock filters: Ads",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+    "filter": "compatible",
+    "advanced": "if-room",
+    "github": {
+     "repository": "uBlockOrigin/uAssets",
+     "roots": [
+      "filters/filters.txt"
+     ]
+    }
+   },
+   {
+    "name": "uBlock filters: Cookie Notices",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+    "filter": "compatible",
+    "advanced": "if-room",
+    "github": {
+     "repository": "uBlockOrigin/uAssets",
+     "roots": [
+      "filters/annoyances-cookies.txt"
+     ]
+    }
+   },
+   {
+    "name": "AdGuard Cookie Notices",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+    "filter": "compatible",
+    "advanced": "if-room",
+    "url": "https://filters.adtidy.org/ios/filters/18.txt"
+   },
+   {
+    "name": "AdGuard Widgets",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+    "filter": "compatible",
+    "advanced": "if-room",
+    "url": "https://filters.adtidy.org/ios/filters/22.txt"
+   },
+   {
+    "name": "AdGuard Mobile App Banners",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+    "filter": "compatible",
+    "advanced": "if-room",
+    "url": "https://filters.adtidy.org/ios/filters/20.txt"
+   },
+   {
+    "name": "uBlock filters: Other Annoyances",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
+    "filter": "compatible",
+    "advanced": "if-room",
+    "github": {
+     "repository": "uBlockOrigin/uAssets",
+     "roots": [
+      "filters/annoyances-others.txt"
+     ]
+    }
+   },
+   {
+    "name": "AdGuard Other Annoyances",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+    "filter": "compatible",
+    "advanced": "if-room",
+    "url": "https://filters.adtidy.org/ios/filters/21.txt"
+   },
+   {
+    "name": "AdGuard Popups",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+    "filter": "compatible",
+    "advanced": "if-room",
+    "url": "https://filters.adtidy.org/ios/filters/19.txt"
+   },
+   {
+    "name": "LMA's email tracking pixels and read-receipts",
+    "license": "CC-BY-3.0 AND GPL-3.0-only",
+    "licenseURL": "https://github.com/leavemealone-app/email-trackers/blob/master/LICENSE",
+    "filter": "compatible",
+    "github": {
+     "repository": "leavemealone-app/email-trackers",
+     "roots": [
+      "trackers.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList China: ad-server domains",
+    "license": "CC-BY-SA-3.0",
+    "filter": "domain-rules",
+    "github": {
+     "repository": "easylist/easylistchina",
+     "roots": [
+      "easylistchina.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Germany: ad-server domains",
+    "license": "CC-BY-SA-3.0",
+    "filter": "domain-rules",
+    "url": "https://easylist.to/easylistgermany/easylistgermany.txt"
+   },
+   {
+    "name": "Liste FR: ad-server domains",
+    "license": "CC-BY-SA-3.0",
+    "filter": "domain-rules",
+    "github": {
+     "repository": "easylist/listefr",
+     "roots": [
+      "liste_fr.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Italy: ad-server domains",
+    "license": "CC-BY-SA-3.0",
+    "filter": "domain-rules",
+    "url": "https://easylist-downloads.adblockplus.org/easylistitaly.txt"
+   },
+   {
+    "name": "EasyList Dutch: ad-server domains",
+    "license": "CC-BY-SA-3.0",
+    "filter": "domain-rules",
+    "github": {
+     "repository": "easylist/easylistdutch",
+     "roots": [
+      "easylistdutch.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Spanish: ad-server domains",
+    "license": "CC-BY-SA-3.0",
+    "filter": "domain-rules",
+    "github": {
+     "repository": "easylist/easylistspanish",
+     "roots": [
+      "easylistspanish/easylistspanish_general_block.txt",
+      "easylistspanish/easylistspanish_general_block_dimensions.txt",
+      "easylistspanish/easylistspanish_general_block_popup.txt",
+      "easylistspanish/easylistspanish_general_hide.txt",
+      "easylistspanish/easylistspanish_allowlist_general_hide.txt",
+      "easylistspanish/easylistspanish_adservers.txt",
+      "easylistspanish/easylistspanish_adservers_popup.txt",
+      "easylistspanish_adult/adult_adservers.txt",
+      "easylistspanish_adult/adult_adservers_popup.txt",
+      "easylistspanish/easylistspanish_thirdparty.txt",
+      "easylistspanish/easylistspanish_thirdparty_popup.txt",
+      "easylistspanish_adult/adult_thirdparty.txt",
+      "easylistspanish_adult/adult_thirdparty_popup.txt",
+      "easylistspanish/easylistspanish_specific_block.txt",
+      "easylistspanish/easylistspanish_specific_block_popup.txt",
+      "easylistspanish_adult/adult_specific_block.txt",
+      "easylistspanish_adult/adult_specific_block_popup.txt",
+      "easylistspanish/easylistspanish_specific_hide.txt",
+      "easylistspanish_adult/adult_specific_hide.txt",
+      "easylistspanish/easylistspanish_allowlist.txt",
+      "easylistspanish/easylistspanish_allowlist_dimensions.txt",
+      "easylistspanish/easylistspanish_allowlist_popup.txt",
+      "easylistspanish_adult/adult_allowlist.txt",
+      "easylistspanish_adult/adult_allowlist_popup.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Polish: ad-server domains",
+    "license": "CC-BY-SA-3.0",
+    "filter": "domain-rules",
+    "github": {
+     "repository": "easylistpolish/easylistpolish",
+     "roots": [
+      "easylistpolish/easylistpolish_general_block.txt",
+      "easylistpolish/easylistpolish_general_block_popup.txt",
+      "easylistpolish/easylistpolish_general_hide.txt",
+      "easylistpolish/easylistpolish_whitelist_general_hide.txt",
+      "easylistpolish/easylistpolish_adservers.txt",
+      "easylistpolish/easylistpolish_adservers_popup.txt",
+      "easylistpolish_adult/adult_adservers.txt",
+      "easylistpolish_adult/adult_adservers_popup.txt",
+      "easylistpolish/easylistpolish_thirdparty.txt",
+      "easylistpolish/easylistpolish_thirdparty_popup.txt",
+      "easylistpolish_adult/adult_thirdparty.txt",
+      "easylistpolish_adult/adult_thirdparty_popup.txt",
+      "easylistpolish/easylistpolish_specific_block.txt",
+      "easylistpolish/easylistpolish_specific_block_popup.txt",
+      "easylistpolish_adult/adult_specific_block.txt",
+      "easylistpolish_adult/adult_specific_block_popup.txt",
+      "easylistpolish/easylistpolish_specific_hide.txt",
+      "easylistpolish_adult/adult_specific_hide.txt",
+      "easylistpolish/easylistpolish_whitelist.txt",
+      "easylistpolish/easylistpolish_whitelist_dimensions.txt",
+      "easylistpolish/easylistpolish_whitelist_popup.txt",
+      "easylistpolish_adult/adult_allowlist.txt",
+      "easylistpolish_adult/adult_allowlist_popup.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Hebrew + uBO: ad-server domains",
+    "license": "CC-BY-SA-3.0",
+    "filter": "domain-rules",
+    "github": {
+     "repository": "easylist/EasyListHebrew",
+     "roots": [
+      "EasyListHebrew.txt",
+      "EasyListHebrew-uBO.txt"
+     ]
+    }
+   },
+   {
+    "name": "IndianList: ad-server domains",
+    "license": "CC-BY-SA-3.0",
+    "filter": "domain-rules",
+    "github": {
+     "repository": "mediumkreation/IndianList",
+     "roots": [
+      "IndianList/general_block.txt",
+      "IndianList/adservers.txt",
+      "IndianList/cdn_block.txt",
+      "IndianList/specific_block.txt",
+      "IndianList/specific_hide.txt"
+     ]
+    }
+   },
+   {
+    "name": "ABPindo: ad-server domains",
+    "license": "CC-BY-SA-3.0",
+    "filter": "domain-rules",
+    "github": {
+     "repository": "ABPindo/indonesianadblockrules",
+     "roots": [
+      "subscriptions/abpindo.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList Portuguese: ad-server domains",
+    "license": "CC-BY-SA-3.0",
+    "filter": "domain-rules",
+    "github": {
+     "repository": "easylist/easylistportuguese",
+     "roots": [
+      "easylistportuguese/easylistportuguese_general_block.txt",
+      "easylistportuguese/easylistportuguese_general_block_dimensions.txt",
+      "easylistportuguese/easylistportuguese_general_block_popup.txt",
+      "easylistportuguese/easylistportuguese_general_hide.txt",
+      "easylistportuguese/easylistportuguese_allowlist_general_hide.txt",
+      "easylistportuguese/easylistportuguese_adservers.txt",
+      "easylistportuguese/easylistportuguese_adservers_popup.txt",
+      "easylistportuguese_adult/adult_adservers.txt",
+      "easylistportuguese_adult/adult_adservers_popup.txt",
+      "easylistportuguese/easylistportuguese_thirdparty.txt",
+      "easylistportuguese/easylistportuguese_thirdparty_popup.txt",
+      "easylistportuguese_adult/adult_thirdparty.txt",
+      "easylistportuguese_adult/adult_thirdparty_popup.txt",
+      "easylistportuguese/easylistportuguese_specific_block.txt",
+      "easylistportuguese/easylistportuguese_specific_block_popup.txt",
+      "easylistportuguese_adult/adult_specific_block.txt",
+      "easylistportuguese_adult/adult_specific_block_popup.txt",
+      "easylistportuguese/easylistportuguese_specific_hide.txt",
+      "easylistportuguese_adult/adult_specific_hide.txt",
+      "easylistportuguese/easylistportuguese_allowlist.txt",
+      "easylistportuguese/easylistportuguese_allowlist_dimensions.txt",
+      "easylistportuguese/easylistportuguese_allowlist_popup.txt",
+      "easylistportuguese_adult/adult_allowlist.txt",
+      "easylistportuguese_adult/adult_allowlist_popup.txt"
+     ]
+    }
+   },
+   {
+    "name": "Liste AR: ad-server domains",
+    "license": "CC-BY-SA-3.0",
+    "filter": "domain-rules",
+    "github": {
+     "repository": "easylist/listear",
+     "roots": [
+      "Liste_AR.txt"
+     ]
+    }
+   },
+   {
+    "name": "NoCoin Filter List: mining domains",
+    "license": "MIT",
+    "filter": "domain-rules",
+    "github": {
+     "repository": "hoshsadiq/adblock-nocoin-list",
+     "roots": [
+      "nocoin.txt"
+     ]
+    }
+   }
+  ],
+  "$comment": "head + locale + tail form each locale's Safari feed. Every baseline license is part of every locale's declaration in rule-metadata.js (CC-BY-SA-3.0 AND MIT since NoCoin joined the tail). Entries with filter 'domain-rules' keep only whole-domain network rules of a list (a regional list's ad servers and popunder domains, NoCoin's mining domains) so they reach every locale; a locale that already uses that list in full skips the filtered copy. 'local' entries are lists kept in Tools/RulePipeline/lists/."
+ },
+ "dns": {
+  "$comment": "Lists used only for the DNS blocklist (dns-blocklist.mjs), after baseline.head and the baseline.tail entries marked \"dns\": true (the QuietBrowse-owned list). Their licenses are recorded in the DNS metadata. NoCoin is taken in full here; its whole-domain rules also reach the Safari feeds through the filtered baseline.tail entry (hence MIT in every locale declaration). The other lists here are not part of the Safari rule feeds. Only lists of ad servers go here: never lists of adult, gambling or other destination websites (that is parental control). dnsNoOptionsOnly: take only option-less `||domain^` rules from that list (regional lists mark whole websites, e.g. betting sites, as $third-party).",
+  "extra": [
+   {
+    "name": "NoCoin Filter List",
+    "license": "MIT",
+    "github": {
+     "repository": "hoshsadiq/adblock-nocoin-list",
+     "roots": [
+      "nocoin.txt"
+     ]
+    }
+   },
+   {
+    "name": "EasyList China (DNS)",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylistchina",
+     "roots": [
+      "easylistchina.txt"
+     ]
+    },
+    "dnsNoOptionsOnly": true
+   },
+   {
+    "name": "RU AdList: ad servers",
+    "license": "CC-BY-3.0",
+    "github": {
+     "repository": "easylist/ruadlist",
+     "roots": [
+      "advblock/adservers.txt"
+     ]
+    },
+    "dnsNoOptionsOnly": true
+   },
+   {
+    "name": "YousList (DNS)",
+    "license": "CC-BY-4.0",
+    "github": {
+     "repository": "yous/YousList",
+     "roots": [
+      "youslist.txt"
+     ]
+    },
+    "dnsNoOptionsOnly": true
+   }
+  ]
+ },
+ "locales": {
+  "en": [],
+  "ar": [
+   {
+    "name": "Liste AR",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/listear",
+     "roots": [
+      "Liste_AR.txt"
+     ]
+    }
+   }
+  ],
+  "bs": [
+   {
+    "name": "Dandelion Sprout Serbo-Croatian",
+    "license": "GPL-3.0-only AND LicenseRef-Dandelicence-1.4",
+    "github": {
+     "repository": "DandelionSprout/adfilt",
+     "roots": [
+      "SerboCroatianList.txt"
+     ]
+    }
+   }
+  ],
+  "cnr": [
+   {
+    "name": "Dandelion Sprout Serbo-Croatian",
+    "license": "GPL-3.0-only AND LicenseRef-Dandelicence-1.4",
+    "github": {
+     "repository": "DandelionSprout/adfilt",
+     "roots": [
+      "SerboCroatianList.txt"
+     ]
+    }
+   }
+  ],
+  "cs": [
+   {
+    "name": "EasyList Czech and Slovak + uBO",
+    "license": "CC-BY-SA-4.0",
+    "github": {
+     "repository": "tomasko126/easylistczechandslovak",
+     "roots": [
+      "filters.txt",
+      "filters_ublock.txt"
+     ]
+    }
+   }
+  ],
+  "da": [
+   {
+    "name": "Dandelion Sprout Nordic",
+    "license": "GPL-3.0-only AND LicenseRef-Dandelicence-1.4",
+    "github": {
+     "repository": "DandelionSprout/adfilt",
+     "roots": [
+      "NorwegianList.txt"
+     ]
+    }
+   }
+  ],
+  "de": [
+   {
+    "name": "EasyList Germany",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://easylist.to/easylistgermany/easylistgermany.txt"
+   }
+  ],
+  "el": [
+   {
+    "name": "Greek AdBlock Filter",
+    "license": "CC-BY-SA-4.0",
+    "github": {
+     "repository": "kargig/greek-adblockplus-filter",
+     "roots": [
+      "void-gr-filters.txt"
+     ]
+    }
+   }
+  ],
+  "es": [
+   {
+    "name": "EasyList Spanish",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylistspanish",
+     "roots": [
+      "easylistspanish/easylistspanish_general_block.txt",
+      "easylistspanish/easylistspanish_general_block_dimensions.txt",
+      "easylistspanish/easylistspanish_general_block_popup.txt",
+      "easylistspanish/easylistspanish_general_hide.txt",
+      "easylistspanish/easylistspanish_allowlist_general_hide.txt",
+      "easylistspanish/easylistspanish_adservers.txt",
+      "easylistspanish/easylistspanish_adservers_popup.txt",
+      "easylistspanish_adult/adult_adservers.txt",
+      "easylistspanish_adult/adult_adservers_popup.txt",
+      "easylistspanish/easylistspanish_thirdparty.txt",
+      "easylistspanish/easylistspanish_thirdparty_popup.txt",
+      "easylistspanish_adult/adult_thirdparty.txt",
+      "easylistspanish_adult/adult_thirdparty_popup.txt",
+      "easylistspanish/easylistspanish_specific_block.txt",
+      "easylistspanish/easylistspanish_specific_block_popup.txt",
+      "easylistspanish_adult/adult_specific_block.txt",
+      "easylistspanish_adult/adult_specific_block_popup.txt",
+      "easylistspanish/easylistspanish_specific_hide.txt",
+      "easylistspanish_adult/adult_specific_hide.txt",
+      "easylistspanish/easylistspanish_allowlist.txt",
+      "easylistspanish/easylistspanish_allowlist_dimensions.txt",
+      "easylistspanish/easylistspanish_allowlist_popup.txt",
+      "easylistspanish_adult/adult_allowlist.txt",
+      "easylistspanish_adult/adult_allowlist_popup.txt"
+     ]
+    }
+   }
+  ],
+  "et": [
+   {
+    "name": "Estonian uBO-et",
+    "license": "CC0-1.0",
+    "github": {
+     "repository": "sander85/uBO-et",
+     "roots": [
+      "list.txt"
+     ]
+    }
+   }
+  ],
+  "fi": [
+   {
+    "name": "Finnish EasyList Addition + uBO extras",
+    "license": "Unlicense",
+    "github": {
+     "repository": "finnish-easylist-addition/finnish-easylist-addition",
+     "roots": [
+      "Finland_adb.txt",
+      "Finland_adb_uBO_extras.txt"
+     ]
+    }
+   }
+  ],
+  "fr": [
+   {
+    "name": "Liste FR",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/listefr",
+     "roots": [
+      "liste_fr.txt"
+     ]
+    }
+   }
+  ],
+  "he": [
+   {
+    "name": "EasyList Hebrew + uBO",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/EasyListHebrew",
+     "roots": [
+      "EasyListHebrew.txt",
+      "EasyListHebrew-uBO.txt"
+     ]
+    }
+   }
+  ],
+  "hi": [
+   {
+    "name": "IndianList",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "mediumkreation/IndianList",
+     "roots": [
+      "IndianList/general_block.txt",
+      "IndianList/adservers.txt",
+      "IndianList/cdn_block.txt",
+      "IndianList/specific_block.txt",
+      "IndianList/specific_hide.txt"
+     ]
+    }
+   }
+  ],
+  "hr": [
+   {
+    "name": "Dandelion Sprout Serbo-Croatian",
+    "license": "GPL-3.0-only AND LicenseRef-Dandelicence-1.4",
+    "github": {
+     "repository": "DandelionSprout/adfilt",
+     "roots": [
+      "SerboCroatianList.txt"
+     ]
+    }
+   }
+  ],
+  "hu": [
+   {
+    "name": "hufilter uBO edition",
+    "license": "CC-BY-4.0",
+    "github": {
+     "repository": "hufilter/hufilter",
+     "roots": [
+      "sections/ads.txt",
+      "sections/annoyances.txt",
+      "sections/cookies.txt",
+      "sections/antiadblock.txt",
+      "sections/trackers.txt",
+      "sections/unbreak.txt",
+      "sections/ublock-origin-specific/ads.txt",
+      "sections/ublock-origin-specific/annoyances.txt",
+      "sections/ublock-origin-specific/cookies.txt",
+      "sections/ublock-origin-specific/antiadblock.txt",
+      "sections/ublock-origin-specific/unbreak.txt",
+      "sections/security.txt"
+     ]
+    }
+   }
+  ],
+  "id": [
+   {
+    "name": "ABPindo",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "ABPindo/indonesianadblockrules",
+     "roots": [
+      "subscriptions/abpindo.txt"
+     ]
+    }
+   }
+  ],
+  "is": [
+   {
+    "name": "Dandelion Sprout Nordic",
+    "license": "GPL-3.0-only AND LicenseRef-Dandelicence-1.4",
+    "github": {
+     "repository": "DandelionSprout/adfilt",
+     "roots": [
+      "NorwegianList.txt"
+     ]
+    }
+   }
+  ],
+  "it": [
+   {
+    "name": "EasyList Italy",
+    "license": "CC-BY-SA-3.0",
+    "url": "https://easylist-downloads.adblockplus.org/easylistitaly.txt"
+   }
+  ],
+  "ja": [
+   {
+    "name": "Mochi Filter",
+    "license": "CC0-1.0",
+    "github": {
+     "repository": "eEIi0A5L/adblock_filter",
+     "roots": [
+      "mochi_filter.txt"
+     ]
+    }
+   }
+  ],
+  "ko": [
+   {
+    "name": "YousList",
+    "license": "CC-BY-4.0",
+    "github": {
+     "repository": "yous/YousList",
+     "roots": [
+      "youslist.txt"
+     ]
+    }
+   }
+  ],
+  "mk": [
+   {
+    "name": "Macedonian AdBlock Filters",
+    "license": "MIT",
+    "github": {
+     "repository": "DeepSpaceHarbor/Macedonian-adBlock-Filters",
+     "roots": [
+      "Filters"
+     ]
+    }
+   }
+  ],
+  "ms": [
+   {
+    "name": "ABPindo",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "ABPindo/indonesianadblockrules",
+     "roots": [
+      "subscriptions/abpindo.txt"
+     ]
+    }
+   }
+  ],
+  "nl": [
+   {
+    "name": "EasyList Dutch",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylistdutch",
+     "roots": [
+      "easylistdutch.txt"
+     ]
+    }
+   }
+  ],
+  "no": [
+   {
+    "name": "Dandelion Sprout Nordic",
+    "license": "GPL-3.0-only AND LicenseRef-Dandelicence-1.4",
+    "github": {
+     "repository": "DandelionSprout/adfilt",
+     "roots": [
+      "NorwegianList.txt"
+     ]
+    }
+   }
+  ],
+  "pl": [
+   {
+    "name": "EasyList Polish",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylistpolish/easylistpolish",
+     "roots": [
+      "easylistpolish/easylistpolish_general_block.txt",
+      "easylistpolish/easylistpolish_general_block_popup.txt",
+      "easylistpolish/easylistpolish_general_hide.txt",
+      "easylistpolish/easylistpolish_whitelist_general_hide.txt",
+      "easylistpolish/easylistpolish_adservers.txt",
+      "easylistpolish/easylistpolish_adservers_popup.txt",
+      "easylistpolish_adult/adult_adservers.txt",
+      "easylistpolish_adult/adult_adservers_popup.txt",
+      "easylistpolish/easylistpolish_thirdparty.txt",
+      "easylistpolish/easylistpolish_thirdparty_popup.txt",
+      "easylistpolish_adult/adult_thirdparty.txt",
+      "easylistpolish_adult/adult_thirdparty_popup.txt",
+      "easylistpolish/easylistpolish_specific_block.txt",
+      "easylistpolish/easylistpolish_specific_block_popup.txt",
+      "easylistpolish_adult/adult_specific_block.txt",
+      "easylistpolish_adult/adult_specific_block_popup.txt",
+      "easylistpolish/easylistpolish_specific_hide.txt",
+      "easylistpolish_adult/adult_specific_hide.txt",
+      "easylistpolish/easylistpolish_whitelist.txt",
+      "easylistpolish/easylistpolish_whitelist_dimensions.txt",
+      "easylistpolish/easylistpolish_whitelist_popup.txt",
+      "easylistpolish_adult/adult_allowlist.txt",
+      "easylistpolish_adult/adult_allowlist_popup.txt"
+     ]
+    }
+   }
+  ],
+  "pt": [
+   {
+    "name": "EasyList Portuguese",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylistportuguese",
+     "roots": [
+      "easylistportuguese/easylistportuguese_general_block.txt",
+      "easylistportuguese/easylistportuguese_general_block_dimensions.txt",
+      "easylistportuguese/easylistportuguese_general_block_popup.txt",
+      "easylistportuguese/easylistportuguese_general_hide.txt",
+      "easylistportuguese/easylistportuguese_allowlist_general_hide.txt",
+      "easylistportuguese/easylistportuguese_adservers.txt",
+      "easylistportuguese/easylistportuguese_adservers_popup.txt",
+      "easylistportuguese_adult/adult_adservers.txt",
+      "easylistportuguese_adult/adult_adservers_popup.txt",
+      "easylistportuguese/easylistportuguese_thirdparty.txt",
+      "easylistportuguese/easylistportuguese_thirdparty_popup.txt",
+      "easylistportuguese_adult/adult_thirdparty.txt",
+      "easylistportuguese_adult/adult_thirdparty_popup.txt",
+      "easylistportuguese/easylistportuguese_specific_block.txt",
+      "easylistportuguese/easylistportuguese_specific_block_popup.txt",
+      "easylistportuguese_adult/adult_specific_block.txt",
+      "easylistportuguese_adult/adult_specific_block_popup.txt",
+      "easylistportuguese/easylistportuguese_specific_hide.txt",
+      "easylistportuguese_adult/adult_specific_hide.txt",
+      "easylistportuguese/easylistportuguese_allowlist.txt",
+      "easylistportuguese/easylistportuguese_allowlist_dimensions.txt",
+      "easylistportuguese/easylistportuguese_allowlist_popup.txt",
+      "easylistportuguese_adult/adult_allowlist.txt",
+      "easylistportuguese_adult/adult_allowlist_popup.txt"
+     ]
+    }
+   }
+  ],
+  "ro": [
+   {
+    "name": "ROad-Block",
+    "license": "MIT",
+    "github": {
+     "repository": "tcptomato/ROad-Block",
+     "roots": [
+      "road-block-filters.txt",
+      "road-ubo.txt"
+     ]
+    }
+   },
+   {
+    "name": "ROLIST",
+    "license": "CC-BY-3.0",
+    "url": "https://zoso.ro/pages/rolist.txt"
+   }
+  ],
+  "ru": [
+   {
+    "name": "RU AdList core",
+    "license": "CC-BY-3.0",
+    "github": {
+     "repository": "easylist/ruadlist",
+     "roots": [
+      "advblock.txt"
+     ]
+    }
+   },
+   {
+    "name": "RU AdList: BitBlock",
+    "license": "CC-BY-3.0",
+    "advanced": "if-room",
+    "github": {
+     "repository": "easylist/ruadlist",
+     "roots": [
+      "bitblockonly.txt"
+     ]
+    }
+   }
+  ],
+  "sk": [
+   {
+    "name": "EasyList Czech and Slovak + uBO",
+    "license": "CC-BY-SA-4.0",
+    "github": {
+     "repository": "tomasko126/easylistczechandslovak",
+     "roots": [
+      "filters.txt",
+      "filters_ublock.txt"
+     ]
+    }
+   }
+  ],
+  "sr": [
+   {
+    "name": "Dandelion Sprout Serbo-Croatian",
+    "license": "GPL-3.0-only AND LicenseRef-Dandelicence-1.4",
+    "github": {
+     "repository": "DandelionSprout/adfilt",
+     "roots": [
+      "SerboCroatianList.txt"
+     ]
+    }
+   }
+  ],
+  "sv": [
+   {
+    "name": "Frellwit's Swedish Filter",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/lassekongo83/Frellwits-filter-lists/blob/master/LICENSE",
+    "filter": "compatible",
+    "github": {
+     "repository": "lassekongo83/Frellwits-filter-lists",
+     "roots": [
+      "Frellwits-Swedish-Filter.txt"
+     ]
+    }
+   }
+  ],
+  "th": [
+   {
+    "name": "EasyList Thailand",
+    "license": "Apache-2.0",
+    "github": {
+     "repository": "easylist-thailand/easylist-thailand",
+     "roots": [
+      "subscription/easylist-thailand.txt",
+      "subscription/ublock.txt"
+     ]
+    }
+   }
+  ],
+  "tr": [
+   {
+    "name": "AdGuard Turkish",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
+    "filter": "compatible",
+    "url": "https://filters.adtidy.org/ios/filters/13.txt"
+   }
+  ],
+  "uk": [
+   {
+    "name": "RU AdList core",
+    "license": "CC-BY-3.0",
+    "github": {
+     "repository": "easylist/ruadlist",
+     "roots": [
+      "advblock.txt"
+     ]
+    }
+   },
+   {
+    "name": "RU AdList: BitBlock",
+    "license": "CC-BY-3.0",
+    "advanced": "if-room",
+    "github": {
+     "repository": "easylist/ruadlist",
+     "roots": [
+      "bitblockonly.txt"
+     ]
+    }
+   },
+   {
+    "name": "Ukrainian Ad & Privacy Filters",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/ukrainianfilters/lists/blob/main/LICENSE",
+    "filter": "compatible",
+    "github": {
+     "repository": "ukrainianfilters/lists",
+     "roots": [
+      "combined/combined.txt"
+     ]
+    }
+   }
+  ],
+  "vi": [
+   {
+    "name": "hostsVN Adblock format",
+    "license": "MIT",
+    "github": {
+     "repository": "bigdargon/hostsVN",
+     "roots": [
+      "filters/adservers-all.txt"
+     ]
+    }
+   }
+  ],
+  "zh": [
+   {
+    "name": "EasyList China",
+    "license": "CC-BY-SA-3.0",
+    "github": {
+     "repository": "easylist/easylistchina",
+     "roots": [
+      "easylistchina.txt"
+     ]
+    }
+   },
+   {
+    "name": "CJX's Annoyance List",
+    "license": "LGPL-3.0-only",
+    "licenseURL": "https://github.com/cjx82630/cjxlist/blob/master/LICENSE",
+    "filter": "compatible",
+    "github": {
+     "repository": "cjx82630/cjxlist",
+     "roots": [
+      "cjx-annoyance.txt",
+      "cjx-ublock.txt"
+     ]
+    }
+   }
+  ]
+ }
+}
