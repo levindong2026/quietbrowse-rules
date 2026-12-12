@@ -1,0 +1,59 @@
+[Adblock Plus 2.0]
+! Title: QuietBrowse Illegal Ads
+! Description: Ad servers, popunder and redirect domains of adult, gambling and scam ad networks that the other QuietBrowse sources miss, plus a few generic rules for gambling affiliate links. Blocks ads, never whole adult or gambling websites.
+! Version: 2026121001
+! Homepage: https://quietbrowse-api.levingpt.com
+! License: CC-BY-SA-3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+!
+! Maintained with Tools/RulePipeline (sources.json baseline.tail and dns.extra), so it reaches every
+! Safari rule locale and the DNS blocklist. Rules for the DNS list must be plain `||domain^` or
+! `||domain^$third-party`; anything else is Safari only.
+!
+! Inclusion policy: a domain is listed only with evidence that it serves or routes ads (the ad
+! network's own site or documentation, or an independent permissively licensed list). Each entry
+! cites its evidence. Do not add adult, gambling or other destination websites here: blocking those
+! is parental control, not ad blocking. `$third-party` keeps the networks' own sites reachable in
+! Safari; the DNS list blocks the whole name.
+!
+! ---------------------------------------------------------------------------------------------
+! Adult and popunder / push ad networks
+! ---------------------------------------------------------------------------------------------
+! twinred.com: "TwinRed is the leading ad network for advertisers & publishers" (vendor site, checked 2026-12-10). Adult-traffic ad exchange.
+||twinred.com^$third-party
+! evadav.com: "advanced ad network" serving push and popunder formats (vendor site, checked 2026-12-10).
+||evadav.com^$third-party
+! rollerads.com: "worldwide ad network with Push and Popunder formats" (vendor site, checked 2026-12-10).
+||rollerads.com^$third-party
+! kadam.net: "Kadam is a trusted ad network for advertisers and publishers" (vendor site, checked 2026-12-10); teaser/push network common on Russian-language pirate sites; also in RU AdList advblock/adservers.txt (CC-BY-3.0).
+||kadam.net^$third-party
+! datspush.com: push-notification ad domain that redirects to the Mondiad ad platform ("push, in-page push, native and banner ads", checked 2026-12-10).
+||datspush.com^$third-party
+! admax.shinobi.jp: Ninja AdMax ad delivery service ("広告配信サービス", vendor page checked 2026-12-10), the main banner network on Japanese adult/manga pirate sites. Only the AdMax host; other shinobi.jp services stay reachable.
+||admax.shinobi.jp^$third-party
+!
+! ---------------------------------------------------------------------------------------------
+! Ad-server hostnames corroborated by permissively licensed lists (attribution in ThirdPartyNotices)
+! ---------------------------------------------------------------------------------------------
+! hostsVN filters/adservers-all.txt (MIT, bigdargon/hostsVN): gambling and adult ad servers.
+||ads.casinocity.com^$third-party
+||ads.mobilebet.com^$third-party
+||adserver.mgsex.com^$third-party
+||ads.sexyland.vn^$third-party
+! tiuxo/hosts ads (CC-BY-4.0): Japanese adult ad networks.
+||adxxx.me^$third-party
+||adxxx.org^$third-party
+||adultsuns.net^$third-party
+!
+! ---------------------------------------------------------------------------------------------
+! Gambling affiliate links (Safari only)
+! ---------------------------------------------------------------------------------------------
+! 1xBet / 1xPartners tracking links use rotating refpa*.<tld> hosts with the path /L?tag=d_<id>
+! (format shown in Voluum's 1xBet integration guide, https://doc.voluum.com/en/1xbet_voluum.html;
+! EasyList and RU AdList block individual refpa* hosts). Matches the affiliate path, not the casino.
+/L?tag=d_$popup,third-party
+##a[href*="/L?tag=d_"]
+|https://refpa*.top/$third-party
+|https://refpa*.best/$third-party
+|https://refpa*.space/$third-party
+|https://refpa*.xyz/$third-party
+|https://refpa*.world/$third-party
