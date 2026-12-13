@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: QuietBrowse Site Fixes
 ! Description: Open-in-app prompts, app-install bars, first-party ads and empty ad placeholders on popular sites that the other QuietBrowse sources miss. Found in the iPhone comparison with Wipr (docs/parity/).
-! Version: 2026121301
+! Version: 2026121401
 ! Homepage: https://quietbrowse-api.levingpt.com
 ! License: CC-BY-SA-3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
 !
@@ -25,6 +25,12 @@ sina.cn##a[title="下载APP"]
 ! sohu.com (m.sohu.com, checked 2026-12-13): floating side widget with "目录" and the "桌面"
 ! (add to home screen) prompt, mounted into #catalogAnchor.
 sohu.com###catalogAnchor
+! sohu.com (checked 2026-12-13): home-page pop-up ad ("index-win": image over a grey overlay with a
+! close button), the bar it leaves behind, and the full-screen splash ad (Sohu ad bundle
+! ad-vendor-*.js).
+sohu.com##.index-win
+sohu.com##.index-win-bar
+sohu.com##.full-screen-wrapper
 ! yahoo.co.jp (checked 2026-12-13): "ご利用中の環境はアプリではありません … インストール" app bar
 ! (`aside[aria-label="ご案内"] > #log-rsab`, class RichSmartAppBanner_*).
 yahoo.co.jp###log-rsab
@@ -37,6 +43,13 @@ yahoo.co.jp##aside:has(> #log-rsab)
 ! own ad system (GFA, `data-main-da="_MM_MAIN_DA"`, template SEARCH-SPECIAL-DA).
 naver.com##[data-template-code="SEARCH-SPECIAL-DA"]
 naver.com##[data-main-da]
+! Sponsored menu tab ("… AD", e.g. a brand name): menu tabs carry their analytics parameters in
+! data-nlog-params, where regular tabs say "is_ad":false.
+naver.com##.nav_item:has(> a[data-nlog-params*='"is_ad":true'])
+! spiegel.de (checked 2026-12-13): IQD ad slots (`div.iqdcontainer[data-advertisement]`, shown as a
+! grey "Anzeige" box) and "Anzeige:" sponsored article teasers.
+spiegel.de##.iqdcontainer[data-advertisement]
+spiegel.de##[data-area^="article_teaser>sponsored"]
 ! bild.de (checked 2026-12-13): "BILD Deals" partner-ad block labelled "Anzeige".
 bild.de##.partner-ad
 bild.de##section.block:has(.stage-block-title__ad-label)

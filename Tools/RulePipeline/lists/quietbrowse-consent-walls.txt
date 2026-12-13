@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: QuietBrowse Consent Walls
 ! Description: Hides full-screen cookie and pay-or-consent walls that the other QuietBrowse sources only handle by clicking "Accept", and gives back page scrolling while the hidden wall is present. Never accepts or rejects anything on the user's behalf.
-! Version: 2026121302
+! Version: 2026121401
 ! Homepage: https://quietbrowse-api.levingpt.com
 ! License: GPL-3.0-only (https://www.gnu.org/licenses/gpl-3.0.html)
 !
@@ -54,6 +54,10 @@ marca.com,elmundo.es,expansion.com#$#body:has(.popup-cookies__container) { overf
 ! popup is shown. expansion.com ranks outside the sites whose upstream Extra rules fit (Tranco
 ! ~10,000), so these rules make sure it is covered.
 ! ---------------------------------------------------------------------------------------------
+! The notice is Didomi's (loaded from sdk.privacy-center.org) and EasyList Cookie allowlists that
+! script on elmundo.es, so hiding #didomi-host was not enough on iPhone (2026-12-13). Block the
+! loader on these two sites instead; $important keeps the allowlist entry from undoing it.
+||sdk.privacy-center.org^$script,important,domain=elmundo.es|expansion.com
 elmundo.es,expansion.com###didomi-host
 elmundo.es,expansion.com#$#html:has(body.didomi-popup-open) { overflow: auto !important; }
 elmundo.es,expansion.com#$#body.didomi-popup-open { overflow: auto !important; position: static !important; }
