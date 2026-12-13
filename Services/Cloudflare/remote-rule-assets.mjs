@@ -31,16 +31,16 @@ export function inspectRemoteEnvelope(bytes,publicKey,{origin,locale=null,versio
         if(found.length!==1||!keys(s,['index','url','sha256','byteCount','ruleCount'])||s.url!==`${origin}/v1/rules/${m.version}/rules-${index}.json`||!hex(s.sha256)||!integer(s.byteCount,2,25*1024*1024)||!integer(s.ruleCount,0,150000))throw new Error('Invalid remote native descriptor.');
     }
     const e=m.enhanced;
-    if(!keys(e,['url','sha256','byteCount','engineABI'])||e.url!==`${origin}/v2/rules/${m.version}/extra.json`||!hex(e.sha256)||!integer(e.byteCount,2,512*1024)||e.engineABI!==1)throw new Error('Invalid remote Extra descriptor.');
+    if(!keys(e,['url','sha256','byteCount','engineABI'])||e.url!==`${origin}/v2/rules/${m.version}/extra.json`||!hex(e.sha256)||!integer(e.byteCount,2,1024*1024)||e.engineABI!==1)throw new Error('Invalid remote Extra descriptor.');
     return m;
 }
 
 export function inspectRemoteBundle(bytes,m) {
     if(bytes.length!==m.enhanced.byteCount||hash(bytes)!==m.enhanced.sha256)throw new Error('Remote Extra content mismatch.');
-    const b=json(bytes,512*1024);
+    const b=json(bytes,1024*1024);
     if(!keys(b,['schemaVersion','engineABI','locale','version','isolated','main','coverage'])||b.schemaVersion!==1||b.engineABI!==1||b.engineABI!==m.enhanced.engineABI||b.locale!==m.locale||b.version!==m.version)throw new Error('Invalid remote Extra identity.');
     const s=b.isolated,c=b.coverage;
-    if(!keys(s,['schemaVersion','sourceFormat','locale','sourceSHA256','license','sourceText'])||s.schemaVersion!==1||s.sourceFormat!=='abp-extended'||s.locale!==b.locale||!validRuleLicense(s.license,b.locale)||typeof s.sourceText!=='string'||s.sourceText.includes('\0')||Buffer.byteLength(s.sourceText)>256*1024||!hex(s.sourceSHA256)||hash(Buffer.from(s.sourceText))!==s.sourceSHA256)throw new Error('Invalid remote isolated data.');
+    if(!keys(s,['schemaVersion','sourceFormat','locale','sourceSHA256','license','sourceText'])||s.schemaVersion!==1||s.sourceFormat!=='abp-extended'||s.locale!==b.locale||!validRuleLicense(s.license,b.locale)||typeof s.sourceText!=='string'||s.sourceText.includes('\0')||Buffer.byteLength(s.sourceText)>512*1024||!hex(s.sourceSHA256)||hash(Buffer.from(s.sourceText))!==s.sourceSHA256)throw new Error('Invalid remote isolated data.');
     const count=s.sourceText.split(/\r?\n/).filter(x=>x.trim()&&!x.trim().startsWith('!')&&!x.trim().startsWith('[')).length;
     if(count>10000||!keys(b.main,['schemaVersion','rules'])||b.main.schemaVersion!==1||!Array.isArray(b.main.rules)||b.main.rules.length>10000||
         !c||c.sourceRecords!==count)throw new Error('Invalid remote accounting.');

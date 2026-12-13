@@ -33,13 +33,13 @@ export async function buildRemoteExtra({inputDirectory,outputDirectory,origin,lo
     const input=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(await boundedFile(root,'manifest-payload.json',65536)));
     if(!exactKeys(input,['schemaVersion','version','publishedAt','locale','shards'])||input.schemaVersion!==1||input.locale!==locale||input.version===version||
         !/^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$/.test(input.version)||!Array.isArray(input.shards)||input.shards.length!==4)throw new Error('Invalid source manifest or reused version.');
-    const source=await boundedFile(root,'advanced.txt',256*1024);
+    const source=await boundedFile(root,'advanced.txt',512*1024);
     const baseline=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(await boundedFile(root,'coverage.json',1024*1024)));
     const data=compileEnhancedData(source,locale,baseline);
     if(data.coverage.sourceRecords>10000)throw new Error('Too many enhanced source records.');
     const bundle={schemaVersion:1,engineABI:1,locale,version,...data};
     const extra=Buffer.from(JSON.stringify(bundle)+'\n');
-    if(extra.length>512*1024)throw new Error('Enhanced bundle exceeds delivery limit.');
+    if(extra.length>1024*1024)throw new Error('Enhanced bundle exceeds delivery limit.');
     const files=new Map([['extra.json',extra]]), shards=[];
     for(const index of [1,2,3,4]) {
         const matches=input.shards.filter(x=>x.index===index), shard=matches[0];

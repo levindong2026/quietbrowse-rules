@@ -17,7 +17,8 @@ import {fileURLToPath} from 'node:url';
 import {promisify} from 'node:util';
 import {preprocess} from './preprocess.mjs';
 import {stageDnsBlocklist} from './dns-blocklist.mjs';
-import {advancedBytes, compatibleRules, domainRulesOnly, readLocalSource, sameUpstream, supportedAdvancedRules, withoutAdvancedRules} from './source-filters.mjs';
+import {advancedBytes, advancedRuleLines, compatibleRules, cosmeticDomains, domainRulesOnly, keepAdvancedRules, readLocalSource, sameUpstream, supportedAdvancedRules} from './source-filters.mjs';
+import {loadSiteRanking, siteRanking} from './site-ranking.mjs';
 import {buildRemoteExtra} from '../../Scripts/build_remote_extra.mjs';
 import {inspectRemoteEnvelope, inspectRemoteBundle} from '../../Services/Cloudflare/remote-rule-assets.mjs';
 import {ruleLicense, validRuleLocale} from '../../Extensions/Enhanced/Resources/rule-metadata.js';
@@ -29,13 +30,18 @@ const USER_AGENT = 'QuietBrowse-RulePipeline/1 (+https://quietbrowse-api.levingp
 const SPDX = id => `https://spdx.org/licenses/${id}.html`;
 // sources.json `filter` values (see source-filters.mjs).
 const FILTERS = Object.freeze({'domain-rules': domainRulesOnly, compatible: compatibleRules});
-// Estimated advanced.txt bytes (source-filters.mjs advancedBytes) allowed before `advanced: "if-room"`
-// sources lose their Extra rules; the margin under the 256 KB limit absorbs estimate error.
-const ADVANCED_BUDGET = 240 * 1024;
+// Estimated advanced.txt bytes allowed (advanced.txt is limited to 512 KB by the app, the extension
+// and the Worker); the margin absorbs estimate error.
+const ADVANCED_BUDGET = 480 * 1024;
 const advancedSizes = new WeakMap();
 const advancedSize = resolved => {
     if (!advancedSizes.has(resolved)) advancedSizes.set(resolved, advancedBytes(resolved.text));
     return advancedSizes.get(resolved);
+};
+const advancedLineCache = new WeakMap();
+const advancedLines = resolved => {
+    if (!advancedLineCache.has(resolved)) advancedLineCache.set(resolved, advancedRuleLines(resolved.text));
+    return advancedLineCache.get(resolved);
 };
 const LICENSE_URLS = {
     'CC-BY-SA-3.0': 'https://easylist.to/pages/licence.html',
@@ -178,7 +184,11 @@ async function main() {
     await mkdir(path.join(work, 'upstream'), {recursive: true});
     const upstreamWrites = new Map();
 
-    const report = {schemaVersion: 1, publishedAt, signed: Boolean(key), locales: {}};
+    // Site popularity orders the Extra rules that compete for advanced.txt (see the locale loop).
+    let ranking;
+    try { ranking = await loadSiteRanking(url => http(url)); }
+    catch (error) { console.error(`Site ranking unavailable (${error.message}); Extra rules keep source order.`); ranking = siteRanking(); }
+    const report = {schemaVersion: 1, publishedAt, signed: Boolean(key), siteRanking: {source: 'tranco-list.eu', listId: ranking.listId, sites: ranking.size}, locales: {}};
     await pool(locales, jobs, async locale => {
         const entry = report.locales[locale] = {status: 'failed'};
         const started = Date.now();
@@ -192,22 +202,34 @@ async function main() {
                 ...registry.baseline.tail.filter(source => !(source.filter && own.some(full => sameUpstream(full, source))))];
             const catalogSources = [], upstreamSources = [], unknown = new Set();
             const resolvedSources = await Promise.all(definitions.map(definition => resolve(definition)));
-            // Extra rules must fit advanced.txt (256 KB). Sources marked `advanced: "if-room"` add their
-            // advanced rules in sources.json order while the estimate stays within the budget; otherwise
-            // only their native Safari rules (and their exceptions) are used.
-            let advancedEstimate = definitions.reduce((sum, definition, index) => {
-                const size = advancedSize(resolvedSources[index]);
-                return sum + size.kept + (definition.advanced === 'if-room' ? 0 : size.rules);
-            }, 0);
-            entry.advancedOmitted = [];
+            // Extra rules must fit advanced.txt. Exceptions and page-level network rules always stay, and
+            // QuietBrowse's own lists (`local`) always add theirs. Every other rule competes for the rest:
+            // rules for all sites first, then by the Tranco rank of the most popular site they apply to,
+            // until the budget is full; the rest keep only their native Safari rules.
+            let advancedEstimate = resolvedSources.reduce((sum, resolved) => sum + advancedSize(resolved).kept, 0);
+            const candidates = [];
+            resolvedSources.forEach((resolved, index) => {
+                for (const rule of advancedLines(resolved)) {
+                    const domains = cosmeticDomains(rule.line), tier = definitions[index].local ? 0 : domains.length ? 2 : 1;
+                    candidates.push({...rule, index, tier, rank: tier === 2 ? ranking.rankOf(domains) : 0});
+                }
+            });
+            candidates.sort((a, b) => a.tier - b.tier || a.rank - b.rank || a.index - b.index);
+            const keep = definitions.map(() => new Set()), taken = new Set();
+            let full = false, omitted = 0, coveredRank = Infinity;
+            for (const candidate of candidates) {
+                if (taken.has(candidate.line)) continue;
+                if (candidate.tier > 0 && (full || advancedEstimate + candidate.bytes > ADVANCED_BUDGET)) {
+                    if (!full) coveredRank = candidate.tier === 2 ? candidate.rank - 1 : 0;
+                    full = true; omitted++; continue;
+                }
+                taken.add(candidate.line); keep[candidate.index].add(candidate.line); advancedEstimate += candidate.bytes;
+            }
+            // Sites up to `coveredRank` (Tranco) have all their Extra rules; `null`: every rule for a ranked site fit.
+            entry.advanced = {estimatedBytes: advancedEstimate, rules: taken.size, omittedRules: omitted, coveredRank: Number.isFinite(coveredRank) ? coveredRank : null};
             for (const [index, definition] of definitions.entries()) {
                 const resolved = resolvedSources[index];
-                let text = resolved.text;
-                if (definition.advanced === 'if-room') {
-                    const {rules} = advancedSize(resolved);
-                    if (advancedEstimate + rules <= ADVANCED_BUDGET) advancedEstimate += rules;
-                    else if (rules > 0) { text = withoutAdvancedRules(text); entry.advancedOmitted.push(definition.name); }
-                }
+                const text = keepAdvancedRules(resolved.text, keep[index]);
                 resolved.unknownConditions.forEach(token => unknown.add(token));
                 const file = `sources/${String(index).padStart(2, '0')}.txt`;
                 await writeFile(path.join(directory, file), text);

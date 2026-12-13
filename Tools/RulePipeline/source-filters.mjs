@@ -161,6 +161,27 @@ export function supportedAdvancedRules(text) {
     return {text: lines.filter((line, index) => !rejected.has(index)).join('\n'), dropped: lines.filter((line, index) => rejected.has(index))};
 }
 
+/** The sites (non-`~` domains) a cosmetic or scriptlet rule is limited to; empty for a rule that applies everywhere. */
+export function cosmeticDomains(line) {
+    const at = line.search(/#[@$?%]*#/);
+    return at <= 0 ? [] : line.slice(0, at).split(',').map(token => token.trim()).filter(token => token && !token.startsWith('~'));
+}
+
+/**
+ * A list's advanced (Extra) rules that the Extra engine can apply, each once, with the bytes it adds
+ * to advanced.txt. Exceptions are not included: they always stay (see keepAdvancedRules).
+ */
+export function advancedRuleLines(text) {
+    const lines = [...new Set(text.split('\n').map(raw => raw.trim()).filter(line => line && !line.startsWith('!') && isAdvanced(line) && !isException(line)))];
+    const compiled = lines.map(asCompiled), rejected = unsupportedLines(compiled);
+    return lines.flatMap((line, index) => rejected.has(index) ? [] : [{line, bytes: Buffer.byteLength(compiled[index]) + 1}]);
+}
+
+/** Keeps only the advanced (Extra) rules in `keep` (trimmed lines); exceptions and all other lines stay. */
+export function keepAdvancedRules(text, keep) {
+    return text.split('\n').filter(raw => { const line = raw.trim(); return !isAdvanced(line) || isException(line) || keep.has(line); }).join('\n');
+}
+
 /** Removes a list's advanced (Extra) rules, keeping its exceptions so other lists' rules stay narrowed. */
 export function withoutAdvancedRules(text) {
     return text.split('\n').filter(raw => { const line = raw.trim(); return !isAdvanced(line) || isException(line); }).join('\n');

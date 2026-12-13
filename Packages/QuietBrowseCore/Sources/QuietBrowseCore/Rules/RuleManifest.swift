@@ -6,8 +6,8 @@ public enum RuleLimits {
     public static let maximumShardBytes = 32 * 1024 * 1024
     public static let maximumEnvelopeBytes = 128 * 1024
     public static let maximumPayloadBytes = 64 * 1024
-    public static let maximumEnhancedBytes = 512 * 1024
-    public static let maximumEnhancedSourceBytes = 256 * 1024
+    public static let maximumEnhancedBytes = 1024 * 1024
+    public static let maximumEnhancedSourceBytes = 512 * 1024
     public static let maximumEnhancedRecords = 10_000
 }
 

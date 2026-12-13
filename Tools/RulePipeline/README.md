@@ -10,6 +10,7 @@
 | `dns-blocklist.mjs` | 从 EasyList + EasyPrivacy、`baseline.tail` 中标了 `"dns": true` 的条目（QuietBrowse Illegal Ads）以及 `dns.extra` 的仅 DNS 列表提取整域名规则（`\|\|domain^`，无选项或只有 `$third-party`；hosts 格式 `0.0.0.0 域名` 也按整域名读取；来源标 `dnsNoOptionsOnly` 时只取无选项规则），处理 `@@` 例外，生成 DNS 过滤服务（`Services/DNS`）用的名单，放在 `r2/content/dns/`；也可单独运行：`node Tools/RulePipeline/dns-blocklist.mjs --output <目录> easylist.txt easyprivacy.txt` |
 | `source-filters.mjs` | `local` 来源（本仓库 `lists/` 下的自有列表）读取，以及 `filter: "domain-rules"`：只保留某个列表的整域名网络规则（广告服务器、弹窗域名，选项只限请求类型和第三方），用于把地区列表的广告服务器部分放进所有语言 |
 | `lists/quietbrowse-illegal-ads.txt` | QuietBrowse 自有列表（CC-BY-SA-3.0），见下文「违法广告覆盖」 |
+| `lists/quietbrowse-site-fixes.txt` | QuietBrowse 自有列表（CC-BY-SA-3.0）：对比测试发现的「在 App 中打开」提示、App 安装横条、网站自营广告和空广告位（163、新浪、搜狐、Yahoo Japan、Naver、Bild、UOL、Le Monde），选择器均为自己阅读网站移动版标记所得 |
 | `lists/quietbrowse-consent-walls.txt` | QuietBrowse 自有列表（GPL-3.0-only）：隐藏全屏 Cookie/「付费或同意」墙并恢复页面滚动，见下文「Cookie 墙」 |
 | `archive-sources.mjs` | 把本次构建的对应源码（每种语言的 catalog、编译器实际读取的输入和其未过滤的上游原文、导出的构建源码）放进公开仓库 `sources` 分支的工作树；工作流在上传 R2 之前推送，见 `GPL.md` |
 | `publish.mjs` | 上传到 R2：先传不可变快照，最后才更新各语言的 manifest 指针和 DNS 名单指针 `content/dns/current.json`；删除 14 天前的旧快照 |
@@ -29,8 +30,8 @@
 | NoCoin Filter List（`hoshsadiq/adblock-nocoin-list`） | DNS（`dns.extra`，整份）；tail（`filter: "domain-rules"`，约 190 条整域名规则） | 网页挖矿脚本与矿池域名 | MIT |
 | QuietBrowse Consent Walls（`lists/quietbrowse-consent-walls.txt`，自有，`filter: "compatible"`） | tail | 全屏 Cookie/「付费或同意」墙：`##` 由 Safari 内容拦截器隐藏，`#$#` 由增强扩展恢复滚动 | GPL-3.0-only |
 | QuietBrowse Illegal Ads（`lists/quietbrowse-illegal-ads.txt`，自有） | tail，且 `dns: true` 也进 DNS | 成人/博彩/诈骗广告网络漏网的广告服务器与弹窗域名、1xBet 推广链接（`/L?tag=d_`、`refpa*`） | CC-BY-SA-3.0 |
-| uBlock filters：Quick fixes、Unbreak、Privacy、Ads、Cookie Notices、Other Annoyances（`uBlockOrigin/uAssets` 的 `filters/`） | tail（`filter: "compatible"`，`advanced: "if-room"`） | 修复、跟踪器、广告、Cookie 提示、烦扰元素 | GPL-3.0-only |
-| AdGuard Tracking Protection、Mobile Ads、Cookie Notices、Widgets、Mobile App Banners、Other Annoyances、Popups（`filters.adtidy.org/ios/filters/<id>.txt`，iOS 版本） | tail（`filter: "compatible"`，`advanced: "if-room"`） | 跟踪器、移动端广告、Cookie 提示、社交组件、App 横幅、烦扰元素、弹窗 | GPL-3.0-only |
+| uBlock filters：Quick fixes、Unbreak、Privacy、Ads、Cookie Notices、Other Annoyances（`uBlockOrigin/uAssets` 的 `filters/`） | tail（`filter: "compatible"`） | 修复、跟踪器、广告、Cookie 提示、烦扰元素 | GPL-3.0-only |
+| AdGuard Tracking Protection、Mobile Ads、Cookie Notices、Widgets、Mobile App Banners、Other Annoyances、Popups（`filters.adtidy.org/ios/filters/<id>.txt`，iOS 版本） | tail（`filter: "compatible"`） | 跟踪器、移动端广告、Cookie 提示、社交组件、App 横幅、烦扰元素、弹窗 | GPL-3.0-only |
 | LMA's email tracking pixels and read-receipts（`leavemealone-app/email-trackers`） | tail（`filter: "compatible"`） | 网页邮件里的跟踪像素与已读回执 | 列表头 CC-BY-3.0，仓库 LICENSE GPL-3.0，两者都遵守 |
 | 地区列表的广告服务器域名（EasyList China、Germany、Liste FR、Italy、Dutch、Spanish、Polish、Portuguese、Hebrew、Liste AR、IndianList、ABPindo，`filter: "domain-rules"`） | tail（已整份使用该列表的语言自动跳过） | 各地区第三方广告服务器、弹窗/弹底域名，包括中文成人/博彩「广告联盟」轮换域名 | CC-BY-SA-3.0 |
 | EasyList China（`dnsNoOptionsOnly`） | 仅 DNS | 中文广告联盟（含成人/博彩广告轮换域名） | CC-BY-SA-3.0 |
@@ -42,7 +43,7 @@
 2026-12 起规则来源可以用 GPL/LGPL 许可的过滤列表（仍优先 Apache、MIT、CC 列表）。详细说明、各来源和合规要求在 `GPL.md`，要点：
 
 - 只用规则数据，不复制 uBlock Origin 或 AdGuard 的代码（scriptlet 实现、资源、转换器运行时）。GPL 来源一律用 `filter: "compatible"`（`source-filters.mjs` 的 `compatibleRules`）：去掉 Safari 转换器和增强引擎都无法执行的规则（`$redirect`、`$removeparam`、`$csp`、HTML 过滤、原始 JavaScript 等），统一 uBO 选项拼写，并且绝不整站拦截（丢弃带 `$document` 的拦截规则，`$all` 收窄到子资源）。编译后 `supportedAdvancedRules` 再用增强引擎自己的解析器去掉它不支持的 scriptlet 和高级规则，丢弃的行写在工作目录的 `advanced-dropped.txt`，数量记在 `report.json` 的 `advancedDropped`。
-- 增强数据（`advanced.txt`）上限 256KB：标了 `advanced: "if-room"` 的来源按 `sources.json` 顺序加入高级规则，估算值超过 240KB 后的来源只保留 Safari 原生规则，名字记在 `report.json` 的 `advancedOmitted`。
+- 增强数据（`advanced.txt`）上限 512KB（App、扩展、Worker 同步，2026-12-13 从 256KB 提高）。所有来源的高级规则（脚本片段、CSS 注入、程序化选择器）逐条竞争预算：例外和页面级网络规则全部保留；QuietBrowse 自有列表（`local`）全部加入；其余先加入对所有网站生效的规则，再按规则所针对网站在 Tranco 热门网站榜（`site-ranking.mjs`，每次构建取最新的前 5 万）中的最高排名依次加入，估算值到 480KB 为止。`report.json` 记录所用榜单 id（`siteRanking`），每种语言的 `advanced.coveredRank` 表示排名在此之前的网站规则全部收录（2026-12-13 约前 4,300 名）。每个网页和框架都要编译全部增强数据，所以不再按整份列表收录，也没有继续放大上限。
 - 所有服务端下发的规则（每种语言的 Safari 分片和增强数据）都含 GPL 衍生数据。每个快照的 catalog 记录每个输入的上游 URL、提交或版本、SHA-256 和许可证 URL（`licenseURL`）。
 - 本流水线以 GPL-3.0 公开在 https://github.com/levindong2026/quietbrowse-rules ，让每个收到 GPL 衍生规则的人都能拿到对应源码。`main` 分支是构建源码：`Scripts/export_public_rules.mjs` 按 import 计算闭包导出（越界即失败，并扫描密钥和私有 URL），`public-rules-sync.yml` 在相关文件变动时自动推送。`sources` 分支是每次仍在提供的发布的确切输入和构建源码：`rules.yml` 的「Publish corresponding source」步骤在「Publish to R2」之前运行 `archive-sources.mjs` 并推送，失败则不上传任何规则。两个工作流都用公开仓库的写入 deploy key（Secret `PUBLIC_RULES_DEPLOY_KEY`）。
 - App 二进制不含 GPL 材料：App 内置的规则（`Resources/Rules/*`、`Resources/RemoteRules/*`）和编进 Safari 扩展的增强数据都是 `Tools/RuleCompiler` 从非 GPL 的固定快照构建的；每日流水线不写 `Resources/`。`bundled-rules.test.mjs` 检查这一点。App 只在运行时从规则服务下载 GPL 衍生规则（作为数据），随 App 附带的只是许可证文本和声明（`Resources/Licenses/`、`Resources/ThirdPartyNotices.md`）。
@@ -84,11 +85,11 @@ App 界面语言里，葡萄牙语（pt-BR、pt-PT 都用 `pt`）、阿拉伯语
 | --- | --- | --- |
 | pt | EasyList Portuguese（`easylist/easylistportuguese`，按 easylist-downloads 生成文件的 24 个片段顺序） | 列表头指向 https://easylist.to/pages/licence.html ，取 CC-BY-SA-3.0 |
 | ar | Liste AR（`easylist/listear`） | 仓库 README 和列表头：CC-BY-SA-3.0 |
-| uk | RU AdList core（与 ru 相同；含约 970 个 .ua 域名的规则，如 unian、ukr.net、pravda.com.ua）、RU AdList BitBlock（`advanced: "if-room"`）、Ukrainian Ad & Privacy Filters（`ukrainianfilters/lists` 的 `combined/combined.txt`，`filter: "compatible"`） | 列表头：CC-BY-3.0；ukrainianfilters 仓库 LICENSE：GPL-3.0 |
+| uk | RU AdList core（与 ru 相同；含约 970 个 .ua 域名的规则，如 unian、ukr.net、pravda.com.ua）、RU AdList BitBlock、Ukrainian Ad & Privacy Filters（`ukrainianfilters/lists` 的 `combined/combined.txt`，`filter: "compatible"`） | 列表头：CC-BY-3.0；ukrainianfilters 仓库 LICENSE：GPL-3.0 |
 | sv | Frellwit's Swedish Filter（`lassekongo83/Frellwits-filter-lists`，`filter: "compatible"`） | 仓库 LICENSE：GPL-3.0 |
 | tr | AdGuard Turkish（`filters.adtidy.org/ios/filters/13.txt`，`filter: "compatible"`） | GPL-3.0（AdguardFilters 仓库 LICENSE） |
 | zh（新增） | CJX's Annoyance List（`cjx82630/cjxlist` 的 `cjx-annoyance.txt` 和 `cjx-ublock.txt`，`filter: "compatible"`） | 仓库 LICENSE：LGPL-3.0 |
-| ru（新增） | RU AdList BitBlock（`easylist/ruadlist` 的 `bitblockonly.txt`，`advanced: "if-room"`） | 列表头：CC-BY-3.0 |
+| ru（新增） | RU AdList BitBlock（`easylist/ruadlist` 的 `bitblockonly.txt`） | 列表头：CC-BY-3.0 |
 | ro（新增） | ROLIST（`zoso.ro/pages/rolist.txt`） | 列表头：CC-BY-3.0 |
 
 未采用：
@@ -135,8 +136,7 @@ node Tools/RulePipeline/publish.mjs --input /tmp/rules --dry-run true
 
 ## 已知取舍
 
-- EasyList Cookie 的 `easylist_cookie_specific_uBO.txt`（uBO 专用的 Cookie 弹窗脚本规则）目前跳过：加上后增强数据约 340KB，超过 App 和扩展里 256KB 的上限。提高上限要同时改 App、扩展和 Worker，见路线图 T2.12。
-- Fanboy 订阅弹窗列表的 `fanboy_newsletter_specific_uBO.txt` 同样跳过：其余新增来源已让增强数据源文本（`advanced.txt`，上限 256KB）从约 48KB 增至约 100KB，俄语约 188KB；再加这个文件俄语约 213KB，余量太小。Annoyance、notifications、social 的 uBO 文件已包含。随 T2.12 一起放开。
+- EasyList Cookie 的 `easylist_cookie_specific_uBO.txt` 和 Fanboy 的 `fanboy_newsletter_specific_uBO.txt` 自 2026-12-13 起收录（逐条按网站热度竞争增强数据预算）；前者只经 specific_hide 引入一次，international_specific_hide 仍跳过以免重复。
 - NoCoin（MIT）在 Safari 里只取整域名规则（`filter: "domain-rules"`）：它的路径规则（如 `/c.wasm`）、按顶级域匹配所有第三方脚本/WebSocket 的正则规则和 `$csp` 规则太宽，不取；没写 `^` 的几条（如 `||coinimp.com$third-party`、`||freecontent.date`）也不取（DNS 名单同样不取）。保留的 5 条 `@@||…^$websocket` 例外很窄。DNS 名单照旧用整份列表。NoCoin 的 `$third-party` 域名在 DNS 里按整域名拦截，包括少数矿池官网（如 2miners.com、herominers.com），这是有意的。
 - 2026-12 起允许 GPL 列表（见「GPL 来源」），此前因 GPL 未采用的 uBlock Origin filters / annoyances / quick fixes 和 AdGuard 烦扰、移动端列表已加入基础部分。仍未采用：Adblock Plus 的 `abp-filters-anti-cv`（过半规则是 ABP `#$#` 片段语法，AdGuard 转换器会当成 CSS 注入，无法使用；GitHub 仓库也已归档）。
 - 无法在 Safari 原生规则里表达的弹窗例外规则：只去掉其中的 popup 部分、保留其他类型；如果只剩 popup，整条跳过（不会扩大成对所有类型生效）。每条都记录在 coverage.json 的 unsupported 里。

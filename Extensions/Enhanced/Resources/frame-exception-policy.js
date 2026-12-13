@@ -16,7 +16,7 @@ function require(value,message){if(!value)throw new Error(message);}
 
 /** Public exception components; whole-record unsupported accounting remains separate. */
 export function compileFrameExceptionPolicy(source){
-    require(typeof source==='string'&&!source.includes('\0')&&new TextEncoder().encode(source).length<=256*1024,'frame exception source limit/type');
+    require(typeof source==='string'&&!source.includes('\0')&&new TextEncoder().encode(source).length<=512*1024,'frame exception source limit/type');
     const records=[],unsupported=[],wholeUnsupported=[];let count=0;
     for(const [index,raw] of source.split(/\r?\n/).entries()){
         const text=raw.trim();if(!text||text.startsWith('!')||text.startsWith('['))continue;

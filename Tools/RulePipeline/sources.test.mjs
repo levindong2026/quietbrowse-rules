@@ -44,11 +44,8 @@ test('GPL sources are filtered rule data with a licence URL', () => {
         assert.equal(source.filter, 'compatible', source.name);
         assert.match(source.licenseURL, /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/blob\/[\w.-]+\/LICENSE/, source.name);
     }
-    // Large baseline lists contribute Extra (advanced) rules only while advanced.txt has room.
-    for (const source of registry.baseline.tail.filter(source => terms(source.license).includes('GPL-3.0-only') && /uBlock|AdGuard/.test(source.name))) {
-        assert.equal(source.advanced, 'if-room', source.name);
-    }
-    for (const source of all) if (source.advanced !== undefined) assert.equal(source.advanced, 'if-room', source.name);
+    // Extra (advanced) rules are chosen per rule by site popularity in build.mjs, not per source.
+    for (const source of all) assert.equal(source.advanced, undefined, source.name);
 });
 
 test('earlier declarations stay admissible for feeds compiled before each baseline change', () => {

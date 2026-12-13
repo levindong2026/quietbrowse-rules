@@ -1,5 +1,5 @@
 {
- "$comment": "Upstream filter lists per rule locale. The pipeline resolves each GitHub source to the branch head commit at build time and records exact URLs and SHA-256 in the published catalog. Locales and license expressions must match Extensions/Enhanced/Resources/rule-metadata.js. skipIncludes drops uBO-only includes whose scriptlets exceed the Enhanced bundle limits (see docs/ROADMAP.md).",
+ "$comment": "Upstream filter lists per rule locale. The pipeline resolves each GitHub source to the branch head commit at build time and records exact URLs and SHA-256 in the published catalog. Locales and license expressions must match Extensions/Enhanced/Resources/rule-metadata.js. skipIncludes drops an include another source already brings in (EasyList Cookie's uBO file is included once, through specific_hide). Extra rules are chosen per rule by site popularity in build.mjs.",
  "schemaVersion": 1,
  "origin": "https://quietbrowse-api.levingpt.com",
  "baseline": {
@@ -63,9 +63,6 @@
      "repository": "easylist/easylist",
      "roots": [
       "easylist_cookie/easylist_cookie_specific_hide.txt"
-     ],
-     "skipIncludes": [
-      "easylist_cookie/easylist_cookie_specific_uBO.txt"
      ]
     }
    },
@@ -173,9 +170,6 @@
       "fanboy-addon/fanboy_newsletter_international_hide.txt",
       "fanboy-addon/fanboy_newsletter_allowlist.txt",
       "fanboy-addon/fanboy_newsletter_allowlist_general_hide.txt"
-     ],
-     "skipIncludes": [
-      "fanboy-addon/fanboy_newsletter_specific_uBO.txt"
      ]
     }
    },
@@ -223,6 +217,14 @@
     "dns": true
    },
    {
+    "name": "QuietBrowse Site Fixes",
+    "license": "CC-BY-SA-3.0",
+    "local": {
+     "path": "quietbrowse-site-fixes.txt",
+     "url": "https://github.com/levindong2026/quietbrowse-rules/blob/main/Tools/RulePipeline/lists/quietbrowse-site-fixes.txt"
+    }
+   },
+   {
     "name": "QuietBrowse Consent Walls",
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/levindong2026/quietbrowse-rules/blob/main/LICENSE",
@@ -237,7 +239,6 @@
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
     "filter": "compatible",
-    "advanced": "if-room",
     "github": {
      "repository": "uBlockOrigin/uAssets",
      "roots": [
@@ -250,7 +251,6 @@
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
     "filter": "compatible",
-    "advanced": "if-room",
     "github": {
      "repository": "uBlockOrigin/uAssets",
      "roots": [
@@ -263,7 +263,6 @@
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
     "filter": "compatible",
-    "advanced": "if-room",
     "github": {
      "repository": "uBlockOrigin/uAssets",
      "roots": [
@@ -276,7 +275,6 @@
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
     "filter": "compatible",
-    "advanced": "if-room",
     "url": "https://filters.adtidy.org/ios/filters/3.txt"
    },
    {
@@ -284,7 +282,6 @@
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
     "filter": "compatible",
-    "advanced": "if-room",
     "url": "https://filters.adtidy.org/ios/filters/11.txt"
    },
    {
@@ -292,7 +289,6 @@
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
     "filter": "compatible",
-    "advanced": "if-room",
     "github": {
      "repository": "uBlockOrigin/uAssets",
      "roots": [
@@ -305,7 +301,6 @@
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
     "filter": "compatible",
-    "advanced": "if-room",
     "github": {
      "repository": "uBlockOrigin/uAssets",
      "roots": [
@@ -318,7 +313,6 @@
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
     "filter": "compatible",
-    "advanced": "if-room",
     "url": "https://filters.adtidy.org/ios/filters/18.txt"
    },
    {
@@ -326,7 +320,6 @@
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
     "filter": "compatible",
-    "advanced": "if-room",
     "url": "https://filters.adtidy.org/ios/filters/22.txt"
    },
    {
@@ -334,7 +327,6 @@
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
     "filter": "compatible",
-    "advanced": "if-room",
     "url": "https://filters.adtidy.org/ios/filters/20.txt"
    },
    {
@@ -342,7 +334,6 @@
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
     "filter": "compatible",
-    "advanced": "if-room",
     "github": {
      "repository": "uBlockOrigin/uAssets",
      "roots": [
@@ -355,7 +346,6 @@
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
     "filter": "compatible",
-    "advanced": "if-room",
     "url": "https://filters.adtidy.org/ios/filters/21.txt"
    },
    {
@@ -363,7 +353,6 @@
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
     "filter": "compatible",
-    "advanced": "if-room",
     "url": "https://filters.adtidy.org/ios/filters/19.txt"
    },
    {
@@ -1057,7 +1046,6 @@
    {
     "name": "RU AdList: BitBlock",
     "license": "CC-BY-3.0",
-    "advanced": "if-room",
     "github": {
      "repository": "easylist/ruadlist",
      "roots": [
@@ -1141,7 +1129,6 @@
    {
     "name": "RU AdList: BitBlock",
     "license": "CC-BY-3.0",
-    "advanced": "if-room",
     "github": {
      "repository": "easylist/ruadlist",
      "roots": [
