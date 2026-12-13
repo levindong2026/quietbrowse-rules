@@ -14,6 +14,7 @@ GPL-derived rule data:
 | --- | --- | --- |
 | uBlock filters: Quick fixes, Unbreak, Privacy, Ads, Cookie Notices, Other Annoyances (`uBlockOrigin/uAssets`) | GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE) | every locale |
 | AdGuard Tracking Protection, Mobile Ads, Cookie Notices, Popups, Mobile App Banners, Other Annoyances, Widgets (`filters.adtidy.org/ios`) | GPL-3.0 (https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE) | every locale |
+| QuietBrowse Consent Walls (`Tools/RulePipeline/lists/quietbrowse-consent-walls.txt`, own list; wall markup taken from the uBlock and AdGuard cookie lists) | GPL-3.0-only (https://github.com/levindong2026/quietbrowse-rules/blob/main/LICENSE) | every locale |
 | LMA's email tracking pixels and read-receipts (`leavemealone-app/email-trackers`) | repository LICENSE GPL-3.0, list header CC-BY-3.0; both honoured | every locale |
 | AdGuard Turkish | GPL-3.0 | tr |
 | Frellwit's Swedish Filter (`lassekongo83/Frellwits-filter-lists`) | GPL-3.0 | sv |

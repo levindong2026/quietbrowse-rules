@@ -10,6 +10,7 @@
 | `dns-blocklist.mjs` | 从 EasyList + EasyPrivacy、`baseline.tail` 中标了 `"dns": true` 的条目（QuietBrowse Illegal Ads）以及 `dns.extra` 的仅 DNS 列表提取整域名规则（`\|\|domain^`，无选项或只有 `$third-party`；hosts 格式 `0.0.0.0 域名` 也按整域名读取；来源标 `dnsNoOptionsOnly` 时只取无选项规则），处理 `@@` 例外，生成 DNS 过滤服务（`Services/DNS`）用的名单，放在 `r2/content/dns/`；也可单独运行：`node Tools/RulePipeline/dns-blocklist.mjs --output <目录> easylist.txt easyprivacy.txt` |
 | `source-filters.mjs` | `local` 来源（本仓库 `lists/` 下的自有列表）读取，以及 `filter: "domain-rules"`：只保留某个列表的整域名网络规则（广告服务器、弹窗域名，选项只限请求类型和第三方），用于把地区列表的广告服务器部分放进所有语言 |
 | `lists/quietbrowse-illegal-ads.txt` | QuietBrowse 自有列表（CC-BY-SA-3.0），见下文「违法广告覆盖」 |
+| `lists/quietbrowse-consent-walls.txt` | QuietBrowse 自有列表（GPL-3.0-only）：隐藏全屏 Cookie/「付费或同意」墙并恢复页面滚动，见下文「Cookie 墙」 |
 | `archive-sources.mjs` | 把本次构建的对应源码（每种语言的 catalog、编译器实际读取的输入和其未过滤的上游原文、导出的构建源码）放进公开仓库 `sources` 分支的工作树；工作流在上传 R2 之前推送，见 `GPL.md` |
 | `publish.mjs` | 上传到 R2：先传不可变快照，最后才更新各语言的 manifest 指针和 DNS 名单指针 `content/dns/current.json`；删除 14 天前的旧快照 |
 | `.github/workflows/rules.yml` | 每天 03:17 UTC 运行，也可手动触发（可指定语言、可只构建不上传） |
@@ -26,6 +27,7 @@
 | Adblock Warning Removal List（`easylist/antiadblockfilters`，非空的 7 个语言文件） | tail | 「请关闭广告拦截」提示 | CC-BY-SA-3.0 |
 | 各语言区域列表 | 中间 | 见 `sources.json` 的 `locales` | 各自许可证，须与 rule-metadata.js 一致 |
 | NoCoin Filter List（`hoshsadiq/adblock-nocoin-list`） | DNS（`dns.extra`，整份）；tail（`filter: "domain-rules"`，约 190 条整域名规则） | 网页挖矿脚本与矿池域名 | MIT |
+| QuietBrowse Consent Walls（`lists/quietbrowse-consent-walls.txt`，自有，`filter: "compatible"`） | tail | 全屏 Cookie/「付费或同意」墙：`##` 由 Safari 内容拦截器隐藏，`#$#` 由增强扩展恢复滚动 | GPL-3.0-only |
 | QuietBrowse Illegal Ads（`lists/quietbrowse-illegal-ads.txt`，自有） | tail，且 `dns: true` 也进 DNS | 成人/博彩/诈骗广告网络漏网的广告服务器与弹窗域名、1xBet 推广链接（`/L?tag=d_`、`refpa*`） | CC-BY-SA-3.0 |
 | uBlock filters：Quick fixes、Unbreak、Privacy、Ads、Cookie Notices、Other Annoyances（`uBlockOrigin/uAssets` 的 `filters/`） | tail（`filter: "compatible"`，`advanced: "if-room"`） | 修复、跟踪器、广告、Cookie 提示、烦扰元素 | GPL-3.0-only |
 | AdGuard Tracking Protection、Mobile Ads、Cookie Notices、Widgets、Mobile App Banners、Other Annoyances、Popups（`filters.adtidy.org/ios/filters/<id>.txt`，iOS 版本） | tail（`filter: "compatible"`，`advanced: "if-room"`） | 跟踪器、移动端广告、Cookie 提示、社交组件、App 横幅、烦扰元素、弹窗 | GPL-3.0-only |
@@ -44,6 +46,10 @@
 - 所有服务端下发的规则（每种语言的 Safari 分片和增强数据）都含 GPL 衍生数据。每个快照的 catalog 记录每个输入的上游 URL、提交或版本、SHA-256 和许可证 URL（`licenseURL`）。
 - 本流水线以 GPL-3.0 公开在 https://github.com/levindong2026/quietbrowse-rules ，让每个收到 GPL 衍生规则的人都能拿到对应源码。`main` 分支是构建源码：`Scripts/export_public_rules.mjs` 按 import 计算闭包导出（越界即失败，并扫描密钥和私有 URL），`public-rules-sync.yml` 在相关文件变动时自动推送。`sources` 分支是每次仍在提供的发布的确切输入和构建源码：`rules.yml` 的「Publish corresponding source」步骤在「Publish to R2」之前运行 `archive-sources.mjs` 并推送，失败则不上传任何规则。两个工作流都用公开仓库的写入 deploy key（Secret `PUBLIC_RULES_DEPLOY_KEY`）。
 - App 二进制不含 GPL 材料：App 内置的规则（`Resources/Rules/*`、`Resources/RemoteRules/*`）和编进 Safari 扩展的增强数据都是 `Tools/RuleCompiler` 从非 GPL 的固定快照构建的；每日流水线不写 `Resources/`。`bundled-rules.test.mjs` 检查这一点。App 只在运行时从规则服务下载 GPL 衍生规则（作为数据），随 App 附带的只是许可证文本和声明（`Resources/Licenses/`、`Resources/ThirdPartyNotices.md`）。
+
+## Cookie 墙
+
+uBlock Origin 和 AdGuard 对 corriere.it、marca.com、forbes.com、spiegel.de 这类全屏 Cookie 墙用 `trusted-click-element` 自动点「接受」，等于替用户同意跟踪；增强扩展不实现这个 scriptlet（也不能复制 GPL 代码）。`lists/quietbrowse-consent-walls.txt` 改为隐藏墙本身，并在墙存在时（`:has(...)`，或 Sourcepoint 的 `html.sp-message-open`）把 html/body 的 `overflow` 恢复为 `auto`、body 的 `position` 恢复为 `static`，不替用户做任何选择。只收墙后面内容可读的网站，否则会剩一个空页面。墙的标记（类名、id、同一同意平台的网站）取自 uBlock 和 AdGuard 的 Cookie 列表，所以这份列表用 GPL-3.0-only。新增网站前先在 iPhone 对比测试里确认墙后有内容。
 
 ## 违法广告覆盖（成人、博彩、毒品、诈骗/假下载）
 

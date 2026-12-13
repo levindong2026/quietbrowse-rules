@@ -223,6 +223,16 @@
     "dns": true
    },
    {
+    "name": "QuietBrowse Consent Walls",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/levindong2026/quietbrowse-rules/blob/main/LICENSE",
+    "filter": "compatible",
+    "local": {
+     "path": "quietbrowse-consent-walls.txt",
+     "url": "https://github.com/levindong2026/quietbrowse-rules/blob/main/Tools/RulePipeline/lists/quietbrowse-consent-walls.txt"
+    }
+   },
+   {
     "name": "uBlock filters: Quick fixes",
     "license": "GPL-3.0-only",
     "licenseURL": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",

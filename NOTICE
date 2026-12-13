@@ -16,5 +16,6 @@ Third-party components:
 - Tools/RuleCompiler/Vendor/SafariConverterLib: AdGuard SafariConverterLib, GPL-3.0
   (see its LICENSE).
 - Filter lists: each under its own licence, recorded in Tools/RulePipeline/sources.json and
-  in every feed's catalog; see Tools/RulePipeline/GPL.md. QuietBrowse's own list
-  (Tools/RulePipeline/lists/quietbrowse-illegal-ads.txt) is CC-BY-SA-3.0.
+  in every feed's catalog; see Tools/RulePipeline/GPL.md. QuietBrowse's own lists:
+  Tools/RulePipeline/lists/quietbrowse-illegal-ads.txt is CC-BY-SA-3.0;
+  Tools/RulePipeline/lists/quietbrowse-consent-walls.txt is GPL-3.0-only.
