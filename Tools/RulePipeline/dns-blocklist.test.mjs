@@ -21,6 +21,11 @@ test('only pure ||domain^ rules with no options or third-party are extracted', a
     assert.deepEqual([...allowed].sort(), ['allowed.doubleclick.example', 'excepted.example']);
 });
 
+test('site-scoped exceptions do not reopen a domain on DNS', () => {
+    const {allowed} = extractRules('@@||a.example^$domain=site.example\n@@||b.example^$script,domain=~x.example|y.example\n@@||c.example^$from=site.example\n@@||d.example^$script\n@@||e.example^\n');
+    assert.deepEqual([...allowed].sort(), ['d.example', 'e.example']);
+});
+
 test('CRLF line endings and surrounding whitespace are tolerated', () => {
     const {blocked} = extractRules('||crlf.example^\r\n  ||space.example^  \r\n');
     assert.deepEqual([...blocked].sort(), ['crlf.example', 'space.example']);
@@ -30,9 +35,9 @@ test('exceptions remove domains, redundant children are dropped, needed exceptio
     const collected = {blocked: new Set(), allowed: new Set()};
     for (const source of await sources()) extractRules(source.text, collected);
     const {domains, exceptions} = resolveRules(collected);
-    assert.deepEqual(domains, ['ads.example.com', 'analytics.example', 'cdn.allowed.doubleclick.example', 'crlf.example', 'doubleclick.example', 'tracker.example.net']);
-    // metrics.example: blocked in EasyPrivacy but excepted (site-scoped exceptions also count).
-    assert.equal(domains.includes('metrics.example'), false);
+    assert.deepEqual(domains, ['ads.example.com', 'analytics.example', 'cdn.allowed.doubleclick.example', 'crlf.example', 'doubleclick.example', 'metrics.example', 'tracker.example.net']);
+    // metrics.example: its only exception is site-scoped ($domain=news.example), which a resolver
+    // cannot honour, so it stays blocked everywhere.
     // Kept so the resolver lets allowed.doubleclick.example through its blocked parent.
     assert.deepEqual(exceptions, ['allowed.doubleclick.example']);
 });
@@ -44,15 +49,15 @@ test('domain validation', () => {
 
 test('artifact text, metadata and staged files', async () => {
     const {text, metadata} = buildDnsBlocklist(await sources(), {version: 'v1', generatedAt: '2026-12-10T00:00:00Z'});
-    assert.equal(text, 'ads.example.com\nanalytics.example\ncdn.allowed.doubleclick.example\ncrlf.example\ndoubleclick.example\ntracker.example.net\n@@allowed.doubleclick.example\n');
-    assert.equal(metadata.count, 6);
+    assert.equal(text, 'ads.example.com\nanalytics.example\ncdn.allowed.doubleclick.example\ncrlf.example\ndoubleclick.example\nmetrics.example\ntracker.example.net\n@@allowed.doubleclick.example\n');
+    assert.equal(metadata.count, 7);
     assert.equal(metadata.exceptionCount, 1);
     assert.equal(metadata.sha256, createHash('sha256').update(text).digest('hex'));
     assert.deepEqual(metadata.sources.map(source => source.name), ['EasyList', 'EasyPrivacy']);
     assert.equal('text' in metadata.sources[0], false);
 
     const r2 = await mkdtemp(path.join(os.tmpdir(), 'dns-blocklist-'));
-    await assert.rejects(stageDnsBlocklist({sources: await sources(), r2, version: 'v1', generatedAt: '2026-12-10T00:00:00Z'}), /only 6 domains/);
+    await assert.rejects(stageDnsBlocklist({sources: await sources(), r2, version: 'v1', generatedAt: '2026-12-10T00:00:00Z'}), /only 7 domains/);
     const many = Array.from({length: 1200}, (_, i) => `||host${i}.example^`).join('\n');
     const entry = await stageDnsBlocklist({sources: [{name: 'Big', text: many}], r2, version: 'v2', generatedAt: '2026-12-10T00:00:00Z'});
     assert.deepEqual(entry.files, ['content/dns/blocklists/v2.txt', 'content/dns/blocklists/v2.json', 'content/dns/current.json']);
@@ -65,10 +70,10 @@ test('artifact text, metadata and staged files', async () => {
 
 test('a DNS-only list (NoCoin-style) merges with the baseline and keeps its license in metadata', async () => {
     const nocoin = {name: 'NoCoin Filter List', url: 'https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/x/nocoin.txt', version: '3', sha256: 'c', license: 'MIT',
-        text: '||miner.example^$third-party\n||pool.example^\n||ads.example.com^\n/coinhive.min.js\n||csp.example^$csp=worker-src \'none\'\n@@||tracker.example.net^$domain=a.example\n'};
+        text: '||miner.example^$third-party\n||pool.example^\n||ads.example.com^\n/coinhive.min.js\n||csp.example^$csp=worker-src \'none\'\n@@||tracker.example.net^\n'};
     const {text, metadata} = buildDnsBlocklist([...await sources(), nocoin], {version: 'v3', generatedAt: '2026-12-10T00:00:00Z'});
     const domains = text.split('\n').filter(line => line && !line.startsWith('@@'));
-    assert.deepEqual(domains, ['ads.example.com', 'analytics.example', 'cdn.allowed.doubleclick.example', 'crlf.example', 'doubleclick.example', 'miner.example', 'pool.example']);
+    assert.deepEqual(domains, ['ads.example.com', 'analytics.example', 'cdn.allowed.doubleclick.example', 'crlf.example', 'doubleclick.example', 'metrics.example', 'miner.example', 'pool.example']);
     // An exception in any list applies to the merged result.
     assert.equal(domains.includes('tracker.example.net'), false);
     assert.deepEqual(metadata.sources.map(source => [source.name, source.license]),

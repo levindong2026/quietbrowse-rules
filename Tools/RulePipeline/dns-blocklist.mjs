@@ -6,7 +6,7 @@
 // Only whole-domain network rules survive: `||domain^` with no options or only
 // `$third-party` / `$3p`. Anything with a path, wildcard, other options (including
 // `$domain=`), cosmetic rules and comments is skipped. `@@||domain^` exceptions (any
-// options) remove that exact domain; an exception below a still-blocked parent is
+// options except site-scoped `$domain=`) remove that exact domain; an exception below a still-blocked parent is
 // kept as an `@@domain` line so the resolver can let it through. Blocked subdomains
 // already covered by a blocked parent are dropped. Hosts-file lines (`0.0.0.0 name`)
 // are read as whole-domain blocks, for DNS-only sources published in that format.
@@ -57,7 +57,9 @@ export function extractRules(text, into = {blocked: new Set(), allowed: new Set(
         const [, exception, rawDomain, options] = match;
         const domain = rawDomain.toLowerCase().replace(/\.$/, '');
         if (!validDomain(domain)) continue;
-        if (exception) { into.allowed.add(domain); continue; }
+        // Site-scoped exceptions (`$domain=` / `$from=`) unbreak one website only; a resolver
+        // cannot tell which site a lookup is for, so they must not reopen the domain everywhere.
+        if (exception) { if (!/(^|,)\s*~?(domain|from)=/.test(options ?? '')) into.allowed.add(domain); continue; }
         if (options !== undefined && (noOptionsOnly || !options.split(',').every(option => PARTY_OPTIONS.has(option.trim())))) continue;
         into.blocked.add(domain);
     }
