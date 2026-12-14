@@ -66,7 +66,7 @@ uBlock Origin 和 AdGuard 对 corriere.it、marca.com、forbes.com、spiegel.de 
 
 | 候选 | 原因 |
 | --- | --- |
-| HaGeZi、OISD | 当时因 GPL-3.0 未采用；GPL 现已允许，但它们是 DNS/hosts 整域名列表，进 Safari 或 DNS 前需单独评估误伤，尚未评估 |
+| HaGeZi（Safari）、OISD | HaGeZi Multi NORMAL 已用于 DNS（2026-12-14 评估：补上 App 内广告 SDK，如 AdMob、AppLovin、Pangle、Unity/ironSource、Vungle、InMobi、优量汇；前 1 万网站中新增拦截的 179 个逐一核对，推送、表单、托管子域名等放进 `lists/quietbrowse-dns-exceptions.txt`）。进 Safari 未评估；OISD 未评估 |
 | 1Hosts | MPL-2.0（不在允许清单内），且聚合了其他列表 |
 | StevenBlack 统一 hosts | 仓库 MIT，但合并了 MVPS（CC BY-NC-SA 4.0）、someonewhocares（仅限非商业）、Peter Lowe（无许可证）；porn/gambling 扩展是拦网站，不在范围内 |
 | Peter Lowe 列表 | 没有许可证声明 |

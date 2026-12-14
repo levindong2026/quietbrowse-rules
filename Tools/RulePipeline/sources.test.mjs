@@ -127,5 +127,23 @@ test('domain-rules baseline entries point at a regional list used in full by som
 test('DNS sources use only licenses cleared for App Store distribution', () => {
     const cleared = new Set(['CC-BY-SA-3.0', 'CC-BY-SA-4.0', 'CC-BY-3.0', 'CC-BY-4.0', 'CC0-1.0', 'MIT', 'Unlicense', 'Apache-2.0', 'BSD-2-Clause', 'BSD-3-Clause']);
     const dnsSources = [...registry.baseline.head, ...registry.baseline.tail.filter(source => source.dns), ...(registry.dns?.extra ?? [])];
-    for (const source of dnsSources) assert.ok(cleared.has(source.license), `${source.name}: ${source.license}`);
+    // DNS-only lists (dns.extra) stay on the resolver: they are never shipped in the app or handed to
+    // users, so a GPL list may serve there, with its licence URL recorded like the Safari GPL sources.
+    const dnsOnly = new Set((registry.dns?.extra ?? []).map(source => source.name));
+    for (const source of dnsSources) {
+        if (dnsOnly.has(source.name) && source.license === 'GPL-3.0-only') {
+            assert.match(source.licenseURL, /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/blob\/[\w.-]+\/LICENSE/, source.name);
+            continue;
+        }
+        assert.ok(cleared.has(source.license), `${source.name}: ${source.license}`);
+    }
+});
+
+test('the DNS exceptions list is the last DNS source and holds only exceptions', async () => {
+    const extra = registry.dns?.extra ?? [];
+    const last = extra.at(-1);
+    assert.equal(last?.name, 'QuietBrowse DNS Exceptions');
+    const rules = (await readLocalSource(last.local.path)).split('\n').filter(line => line && !line.startsWith('!') && !line.startsWith('['));
+    assert.ok(rules.length > 0);
+    for (const rule of rules) assert.match(rule, /^@@\|\|[a-z0-9.-]+\^$/, rule);
 });

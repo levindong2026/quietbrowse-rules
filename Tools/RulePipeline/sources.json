@@ -577,7 +577,7 @@
   "$comment": "head + locale + tail form each locale's Safari feed. Every baseline license is part of every locale's declaration in rule-metadata.js (CC-BY-SA-3.0 AND MIT since NoCoin joined the tail). Entries with filter 'domain-rules' keep only whole-domain network rules of a list (a regional list's ad servers and popunder domains, NoCoin's mining domains) so they reach every locale; a locale that already uses that list in full skips the filtered copy. 'local' entries are lists kept in Tools/RulePipeline/lists/."
  },
  "dns": {
-  "$comment": "Lists used only for the DNS blocklist (dns-blocklist.mjs), after baseline.head and the baseline.tail entries marked \"dns\": true (the QuietBrowse-owned list). Their licenses are recorded in the DNS metadata. NoCoin is taken in full here; its whole-domain rules also reach the Safari feeds through the filtered baseline.tail entry (hence MIT in every locale declaration). The other lists here are not part of the Safari rule feeds. Only lists of ad servers go here: never lists of adult, gambling or other destination websites (that is parental control). dnsNoOptionsOnly: take only option-less `||domain^` rules from that list (regional lists mark whole websites, e.g. betting sites, as $third-party).",
+  "$comment": "Lists used only for the DNS blocklist (dns-blocklist.mjs), after baseline.head and the baseline.tail entries marked \"dns\": true (the QuietBrowse-owned list). Their licenses are recorded in the DNS metadata. NoCoin is taken in full here; its whole-domain rules also reach the Safari feeds through the filtered baseline.tail entry (hence MIT in every locale declaration). The other lists here are not part of the Safari rule feeds. Only lists of ad servers go here: never lists of adult, gambling or other destination websites (that is parental control). dnsNoOptionsOnly: take only option-less `||domain^` rules from that list (regional lists mark whole websites, e.g. betting sites, as $third-party). HaGeZi Multi NORMAL (GPL-3.0-only) is the DNS-specific ad and tracker list that covers in-app ad SDKs; it stays on the resolver and is never shipped in the app. QuietBrowse DNS Exceptions must stay last: its @@ rules keep push services, apps and shared hosting resolvable.",
   "extra": [
    {
     "name": "NoCoin Filter List",
@@ -621,6 +621,26 @@
      ]
     },
     "dnsNoOptionsOnly": true
+   },
+   {
+    "name": "HaGeZi Multi NORMAL",
+    "license": "GPL-3.0-only",
+    "licenseURL": "https://github.com/hagezi/dns-blocklists/blob/main/LICENSE",
+    "github": {
+     "repository": "hagezi/dns-blocklists",
+     "roots": [
+      "adblock/multi.txt"
+     ]
+    },
+    "dnsNoOptionsOnly": true
+   },
+   {
+    "name": "QuietBrowse DNS Exceptions",
+    "license": "CC0-1.0",
+    "local": {
+     "path": "quietbrowse-dns-exceptions.txt",
+     "url": "https://github.com/levindong2026/quietbrowse-rules/blob/main/Tools/RulePipeline/lists/quietbrowse-dns-exceptions.txt"
+    }
    }
   ]
  },

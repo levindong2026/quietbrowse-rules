@@ -1,0 +1,40 @@
+[Adblock Plus 2.0]
+! Title: QuietBrowse DNS Exceptions
+! Description: Domains the All Apps DNS resolver must keep resolving even when an ad or tracker list blocks them, because blocking the whole domain breaks app features (push notifications, sign-up forms, apps themselves) or ordinary websites (shared hosting and free subdomains).
+! Version: 2026121401
+! Homepage: https://quietbrowse-api.levingpt.com
+! License: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+!
+! DNS only (sources.json dns.extra). An exception removes that exact domain and keeps its
+! subdomains resolvable even under a blocked parent. Each entry says what breaks without it.
+!
+! Push notification services (blocking them stops notifications in apps that use them)
+@@||jpush.cn^
+! JPush / Aurora Mobile push SDK, used by many Chinese apps
+@@||jiguang.cn^
+! Getui push SDK
+@@||getui.com^
+@@||igexin.com^
+! Umeng push delivery (Umeng analytics stays blocked)
+@@||msg.umeng.com^
+@@||msg.umengcloud.com^
+! Pushwoosh push service
+@@||pushwoosh.com^
+! Braze (formerly Appboy): push registration and in-app messages
+@@||appboy.com^
+!
+! Apps and websites blocked as a whole
+! Kwai short-video app
+@@||kwai.com^
+! eMarketer research and news site
+@@||emarketer.com^
+! Shared hosting and free subdomains: blocking them blocks every site hosted there
+@@||mybluehost.me^
+@@||temporary.site^
+@@||eu.cc^
+!
+! Forms
+! Mailchimp sign-up form assets
+@@||chimpstatic.com^
+! HubSpot form submissions
+@@||hscollectedforms.net^

@@ -22,6 +22,14 @@ GPL-derived rule data:
 | CJX's Annoyance List (`cjx82630/cjxlist`) | LGPL-3.0 | zh |
 | Dandelion Sprout Nordic / Serbo-Croatian (already before) | GPL-3.0 AND Dandelicence 1.4 | da, is, no, bs, hr, cnr, sr |
 
+The All Apps DNS blocklist (`content/dns/blocklists/<version>.txt`, read only by the
+`quietbrowse-dns` resolver, never shipped to devices) also takes HaGeZi's Multi NORMAL
+(`hagezi/dns-blocklists`, `adblock/multi.txt`, GPL-3.0,
+https://github.com/hagezi/dns-blocklists/blob/main/LICENSE), from `sources.json` `dns.extra`.
+Its metadata file (`<version>.json`) records the upstream URL, version, SHA-256 and licence of
+every input. The list is used on the server only and not conveyed to anyone (GPL-3.0, unlike
+AGPL, attaches no duty to server-side use); its build source is in the public repository anyway.
+
 Each published snapshot's catalog (`content/pipeline/catalogs/<version>.json`) records the
 exact upstream URL, commit or version, SHA-256 and licence of every input. The licence
 expression of every feed is declared in `Extensions/Enhanced/Resources/rule-metadata.js`.

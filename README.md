@@ -55,7 +55,7 @@ served (14 days, or longer for a locale's latest feed).
 The build scripts and tools in this repository are GPL-3.0-or-later (see `NOTICE` and `LICENSE`),
 except `Tools/RuleCompiler/Vendor/SafariConverterLib` (GPL-3.0, AdGuard). QuietBrowse's own filter
 lists in `Tools/RulePipeline/lists/`: `quietbrowse-illegal-ads.txt` and `quietbrowse-site-fixes.txt` are CC-BY-SA-3.0,
-`quietbrowse-consent-walls.txt` is GPL-3.0-only. Each upstream filter
+`quietbrowse-consent-walls.txt` is GPL-3.0-only, `quietbrowse-dns-exceptions.txt` is CC0-1.0. Each upstream filter
 list keeps its own licence; `Tools/RulePipeline/sources.json` records it per source and
 `Tools/RulePipeline/GPL.md` lists the GPL-licensed ones. The lists bundled in
 `Tools/RuleCompiler/Catalog/` are EasyList family snapshots (CC-BY-SA-3.0).
