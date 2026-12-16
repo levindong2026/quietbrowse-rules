@@ -1,0 +1,232 @@
+{
+ "schemaVersion": 1,
+ "version": "202612141933",
+ "publishedAt": "2026-12-14T19:33:38Z",
+ "sourceRevision": "cc717cd20cc6abef20e92349b54e1094e851b224",
+ "source": "source/df50898d70e982ff550777034a72a1f01c9f650a66e8dbde5dca1fba2378499e.tar.gz",
+ "sourceDigest": "df50898d70e982ff550777034a72a1f01c9f650a66e8dbde5dca1fba2378499e",
+ "locales": {
+  "en": {
+   "version": "202612141933-en",
+   "extraVersion": "202612141933-x-en",
+   "catalog": "releases/202612141933/catalogs/en.json",
+   "inputs": "releases/202612141933/inputs/en.json"
+  },
+  "ar": {
+   "version": "202612141933-ar",
+   "extraVersion": "202612141933-x-ar",
+   "catalog": "releases/202612141933/catalogs/ar.json",
+   "inputs": "releases/202612141933/inputs/ar.json"
+  },
+  "bs": {
+   "version": "202612141933-bs",
+   "extraVersion": "202612141933-x-bs",
+   "catalog": "releases/202612141933/catalogs/bs.json",
+   "inputs": "releases/202612141933/inputs/bs.json"
+  },
+  "cnr": {
+   "version": "202612141933-cnr",
+   "extraVersion": "202612141933-x-cnr",
+   "catalog": "releases/202612141933/catalogs/cnr.json",
+   "inputs": "releases/202612141933/inputs/cnr.json"
+  },
+  "cs": {
+   "version": "202612141933-cs",
+   "extraVersion": "202612141933-x-cs",
+   "catalog": "releases/202612141933/catalogs/cs.json",
+   "inputs": "releases/202612141933/inputs/cs.json"
+  },
+  "da": {
+   "version": "202612141933-da",
+   "extraVersion": "202612141933-x-da",
+   "catalog": "releases/202612141933/catalogs/da.json",
+   "inputs": "releases/202612141933/inputs/da.json"
+  },
+  "de": {
+   "version": "202612141933-de",
+   "extraVersion": "202612141933-x-de",
+   "catalog": "releases/202612141933/catalogs/de.json",
+   "inputs": "releases/202612141933/inputs/de.json"
+  },
+  "el": {
+   "version": "202612141933-el",
+   "extraVersion": "202612141933-x-el",
+   "catalog": "releases/202612141933/catalogs/el.json",
+   "inputs": "releases/202612141933/inputs/el.json"
+  },
+  "es": {
+   "version": "202612141933-es",
+   "extraVersion": "202612141933-x-es",
+   "catalog": "releases/202612141933/catalogs/es.json",
+   "inputs": "releases/202612141933/inputs/es.json"
+  },
+  "et": {
+   "version": "202612141933-et",
+   "extraVersion": "202612141933-x-et",
+   "catalog": "releases/202612141933/catalogs/et.json",
+   "inputs": "releases/202612141933/inputs/et.json"
+  },
+  "fi": {
+   "version": "202612141933-fi",
+   "extraVersion": "202612141933-x-fi",
+   "catalog": "releases/202612141933/catalogs/fi.json",
+   "inputs": "releases/202612141933/inputs/fi.json"
+  },
+  "fr": {
+   "version": "202612141933-fr",
+   "extraVersion": "202612141933-x-fr",
+   "catalog": "releases/202612141933/catalogs/fr.json",
+   "inputs": "releases/202612141933/inputs/fr.json"
+  },
+  "he": {
+   "version": "202612141933-he",
+   "extraVersion": "202612141933-x-he",
+   "catalog": "releases/202612141933/catalogs/he.json",
+   "inputs": "releases/202612141933/inputs/he.json"
+  },
+  "hi": {
+   "version": "202612141933-hi",
+   "extraVersion": "202612141933-x-hi",
+   "catalog": "releases/202612141933/catalogs/hi.json",
+   "inputs": "releases/202612141933/inputs/hi.json"
+  },
+  "hr": {
+   "version": "202612141933-hr",
+   "extraVersion": "202612141933-x-hr",
+   "catalog": "releases/202612141933/catalogs/hr.json",
+   "inputs": "releases/202612141933/inputs/hr.json"
+  },
+  "hu": {
+   "version": "202612141933-hu",
+   "extraVersion": "202612141933-x-hu",
+   "catalog": "releases/202612141933/catalogs/hu.json",
+   "inputs": "releases/202612141933/inputs/hu.json"
+  },
+  "id": {
+   "version": "202612141933-id",
+   "extraVersion": "202612141933-x-id",
+   "catalog": "releases/202612141933/catalogs/id.json",
+   "inputs": "releases/202612141933/inputs/id.json"
+  },
+  "is": {
+   "version": "202612141933-is",
+   "extraVersion": "202612141933-x-is",
+   "catalog": "releases/202612141933/catalogs/is.json",
+   "inputs": "releases/202612141933/inputs/is.json"
+  },
+  "it": {
+   "version": "202612141933-it",
+   "extraVersion": "202612141933-x-it",
+   "catalog": "releases/202612141933/catalogs/it.json",
+   "inputs": "releases/202612141933/inputs/it.json"
+  },
+  "ja": {
+   "version": "202612141933-ja",
+   "extraVersion": "202612141933-x-ja",
+   "catalog": "releases/202612141933/catalogs/ja.json",
+   "inputs": "releases/202612141933/inputs/ja.json"
+  },
+  "ko": {
+   "version": "202612141933-ko",
+   "extraVersion": "202612141933-x-ko",
+   "catalog": "releases/202612141933/catalogs/ko.json",
+   "inputs": "releases/202612141933/inputs/ko.json"
+  },
+  "mk": {
+   "version": "202612141933-mk",
+   "extraVersion": "202612141933-x-mk",
+   "catalog": "releases/202612141933/catalogs/mk.json",
+   "inputs": "releases/202612141933/inputs/mk.json"
+  },
+  "ms": {
+   "version": "202612141933-ms",
+   "extraVersion": "202612141933-x-ms",
+   "catalog": "releases/202612141933/catalogs/ms.json",
+   "inputs": "releases/202612141933/inputs/ms.json"
+  },
+  "nl": {
+   "version": "202612141933-nl",
+   "extraVersion": "202612141933-x-nl",
+   "catalog": "releases/202612141933/catalogs/nl.json",
+   "inputs": "releases/202612141933/inputs/nl.json"
+  },
+  "no": {
+   "version": "202612141933-no",
+   "extraVersion": "202612141933-x-no",
+   "catalog": "releases/202612141933/catalogs/no.json",
+   "inputs": "releases/202612141933/inputs/no.json"
+  },
+  "pl": {
+   "version": "202612141933-pl",
+   "extraVersion": "202612141933-x-pl",
+   "catalog": "releases/202612141933/catalogs/pl.json",
+   "inputs": "releases/202612141933/inputs/pl.json"
+  },
+  "pt": {
+   "version": "202612141933-pt",
+   "extraVersion": "202612141933-x-pt",
+   "catalog": "releases/202612141933/catalogs/pt.json",
+   "inputs": "releases/202612141933/inputs/pt.json"
+  },
+  "ro": {
+   "version": "202612141933-ro",
+   "extraVersion": "202612141933-x-ro",
+   "catalog": "releases/202612141933/catalogs/ro.json",
+   "inputs": "releases/202612141933/inputs/ro.json"
+  },
+  "ru": {
+   "version": "202612141933-ru",
+   "extraVersion": "202612141933-x-ru",
+   "catalog": "releases/202612141933/catalogs/ru.json",
+   "inputs": "releases/202612141933/inputs/ru.json"
+  },
+  "sk": {
+   "version": "202612141933-sk",
+   "extraVersion": "202612141933-x-sk",
+   "catalog": "releases/202612141933/catalogs/sk.json",
+   "inputs": "releases/202612141933/inputs/sk.json"
+  },
+  "sr": {
+   "version": "202612141933-sr",
+   "extraVersion": "202612141933-x-sr",
+   "catalog": "releases/202612141933/catalogs/sr.json",
+   "inputs": "releases/202612141933/inputs/sr.json"
+  },
+  "sv": {
+   "version": "202612141933-sv",
+   "extraVersion": "202612141933-x-sv",
+   "catalog": "releases/202612141933/catalogs/sv.json",
+   "inputs": "releases/202612141933/inputs/sv.json"
+  },
+  "th": {
+   "version": "202612141933-th",
+   "extraVersion": "202612141933-x-th",
+   "catalog": "releases/202612141933/catalogs/th.json",
+   "inputs": "releases/202612141933/inputs/th.json"
+  },
+  "tr": {
+   "version": "202612141933-tr",
+   "extraVersion": "202612141933-x-tr",
+   "catalog": "releases/202612141933/catalogs/tr.json",
+   "inputs": "releases/202612141933/inputs/tr.json"
+  },
+  "uk": {
+   "version": "202612141933-uk",
+   "extraVersion": "202612141933-x-uk",
+   "catalog": "releases/202612141933/catalogs/uk.json",
+   "inputs": "releases/202612141933/inputs/uk.json"
+  },
+  "vi": {
+   "version": "202612141933-vi",
+   "extraVersion": "202612141933-x-vi",
+   "catalog": "releases/202612141933/catalogs/vi.json",
+   "inputs": "releases/202612141933/inputs/vi.json"
+  },
+  "zh": {
+   "version": "202612141933-zh",
+   "extraVersion": "202612141933-x-zh",
+   "catalog": "releases/202612141933/catalogs/zh.json",
+   "inputs": "releases/202612141933/inputs/zh.json"
+  }
+ }
+}

@@ -1,0 +1,82 @@
+[Adblock Plus 2.0]
+! Title: QuietBrowse Consent Walls
+! Description: Hides full-screen cookie and pay-or-consent walls that the other QuietBrowse sources only handle by clicking "Accept", and gives back page scrolling while the hidden wall is present. Never accepts or rejects anything on the user's behalf.
+! Version: 2026121302
+! Homepage: https://quietbrowse-api.levingpt.com
+! License: GPL-3.0-only (https://www.gnu.org/licenses/gpl-3.0.html)
+!
+! Maintained with Tools/RulePipeline (sources.json baseline.tail), so it reaches every Safari rule
+! locale. `##` rules hide the wall in Safari's own content blockers; `#$#` rules run in QuietBrowse
+! Extra and restore scrolling (the walls lock it with overflow: hidden or position: fixed on html
+! and body).
+!
+! Why hide instead of click: uBlock Origin and AdGuard dismiss these walls with
+! trusted-click-element, which presses "Accept" and so consents to tracking. QuietBrowse hides the
+! wall, so no consent is given and the consent platform keeps its default (no tracking consent).
+!
+! Facts about the walls' markup (class names, ids, which sites share a consent platform) come from
+! the uBlock filters annoyances-cookies list and AdGuard Cookie Notices (both GPL-3.0); the rules
+! themselves are written here. That is why this list is GPL-3.0-only.
+!
+! Rules for a site: hide the wall's outermost element, then unlock html and body only while that
+! element exists (`:has(...)`), so the site's own menus still lock scrolling normally on other
+! pages. Only sites where the wall leaves the content readable behind it belong here: a wall that
+! replaces the content would leave an empty page.
+!
+! ---------------------------------------------------------------------------------------------
+! RCS MediaGroup pay-or-consent wall ("Accetta e continua" / "Rifiuta e abbonati")
+! Evidence: uBO and AdGuard click `.privacy-cp-wall #privacy-cp-wall-accept` on these sites;
+! AdGuard hides `.privacy-cp-wall` on vivimilano.corriere.it. Parity test 2026-12-12: corriere.it
+! fully covered by the wall with QuietBrowse, readable with Wipr.
+! ---------------------------------------------------------------------------------------------
+corriere.it,gazzetta.it,oggi.it,iodonna.it,sosfanta.com##.privacy-cp-wall
+corriere.it,gazzetta.it,oggi.it,iodonna.it,sosfanta.com#$#html:has(.privacy-cp-wall) { overflow: auto !important; }
+corriere.it,gazzetta.it,oggi.it,iodonna.it,sosfanta.com#$#body:has(.privacy-cp-wall) { overflow: auto !important; position: static !important; }
+!
+! ---------------------------------------------------------------------------------------------
+! Unidad Editorial cookie sheet with subscription choice (marca.com: "Rechazar" / "Aceptar")
+! Evidence: AdGuard clicks `.popup-cookies__container button[action-name="agreeAll"]` on
+! marca.com. `.popup-cookies` is the BEM block around the container (dimmed backdrop). Parity test
+! 2026-12-12: bottom sheet with scroll lock under QuietBrowse, page readable with Wipr.
+! ---------------------------------------------------------------------------------------------
+! elmundo.es and expansion.com run the same Unidad Editorial consent platform (uBO clicks
+! `#ue-accept-notice-button` there as on marca.com), so they get the same rules.
+marca.com,elmundo.es,expansion.com##.popup-cookies
+marca.com,elmundo.es,expansion.com##.popup-cookies__container
+marca.com,elmundo.es,expansion.com#$#html:has(.popup-cookies__container) { overflow: auto !important; }
+marca.com,elmundo.es,expansion.com#$#body:has(.popup-cookies__container) { overflow: auto !important; position: static !important; }
+!
+! ---------------------------------------------------------------------------------------------
+! Didomi consent notice on Unidad Editorial sites (elmundo.es, expansion.com)
+! Evidence: AdGuard hides `#didomi-host` and unlocks `body.didomi-popup-open` on elmundo.es and
+! hides `#didomi-notice.shape-banner` on expansion.com; uBO/AdGuard click
+! `#didomi-notice-agree-button` on elmundo.es. Didomi adds `didomi-popup-open` to body only while its
+! popup is shown. expansion.com ranks outside the sites whose upstream Extra rules fit (Tranco
+! ~10,000), so these rules make sure it is covered.
+! ---------------------------------------------------------------------------------------------
+elmundo.es,expansion.com###didomi-host
+elmundo.es,expansion.com#$#html:has(body.didomi-popup-open) { overflow: auto !important; }
+elmundo.es,expansion.com#$#body.didomi-popup-open { overflow: auto !important; position: static !important; }
+!
+! ---------------------------------------------------------------------------------------------
+! Ketch consent sheet ("Site Technologies") on forbes.com
+! Evidence: AdGuard clicks `div[class*="ketch-"] button[aria-label="Accept All"]` on forbes.com;
+! Ketch's web tag mounts into `#lanyard_root` (hidden by AdGuard/uBO on brandfolder.com and
+! patreon.com). The older `#ketch-consent-overlay` rule in EasyList Cookie no longer matches
+! (sheet still shown in the 2026-12-12 parity test). Ketch's CDN must stay loaded on forbes.com
+! (EasyPrivacy exempts it), so the sheet is hidden, not blocked.
+! ---------------------------------------------------------------------------------------------
+forbes.com###lanyard_root
+forbes.com#$#html:has(#lanyard_root [class*="ketch-"]) { overflow: auto !important; }
+forbes.com#$#body:has(#lanyard_root [class*="ketch-"]) { overflow: auto !important; position: static !important; }
+!
+! ---------------------------------------------------------------------------------------------
+! Sourcepoint consent message (German pay-or-consent publishers and other Sourcepoint sites)
+! Evidence: uBO sets Sourcepoint's `consentUUID` cookie on these sites; uBO/AdGuard hide
+! `[id^="sp_message_container"]` and unlock `html.sp-message-open` on other Sourcepoint sites.
+! Sourcepoint adds `sp-message-open` to html only while its message is shown, so the unlock needs
+! no `:has()`. Parity test 2026-12-12: spiegel.de and bild.de covered by the message.
+! ---------------------------------------------------------------------------------------------
+spiegel.de,bild.de,autobild.de,computerbild.de,welt.de,faz.net,n-tv.de,rtl.de,sport1.de,geo.de,kino.de,t3n.de,pcwelt.de,familie.de,likehifi.de,faszination-fankurve.de,raspberry-pi-geek.de,krzbb.de##[id^="sp_message_container"]
+spiegel.de,bild.de,autobild.de,computerbild.de,welt.de,faz.net,n-tv.de,rtl.de,sport1.de,geo.de,kino.de,t3n.de,pcwelt.de,familie.de,likehifi.de,faszination-fankurve.de,raspberry-pi-geek.de,krzbb.de#$#html.sp-message-open { overflow: auto !important; }
+spiegel.de,bild.de,autobild.de,computerbild.de,welt.de,faz.net,n-tv.de,rtl.de,sport1.de,geo.de,kino.de,t3n.de,pcwelt.de,familie.de,likehifi.de,faszination-fankurve.de,raspberry-pi-geek.de,krzbb.de#$#html.sp-message-open > body { overflow: auto !important; position: static !important; }

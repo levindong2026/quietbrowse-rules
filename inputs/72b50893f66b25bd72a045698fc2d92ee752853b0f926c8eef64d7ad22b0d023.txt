@@ -1,0 +1,713 @@
+||vumoo.vip/js/safe.ob.min.js
+eshentai.tv##.aviso
+trucksbook.eu##.modal-backdrop
+playpilot.com##.takeover.modals
+messitv.net##.sharepost
+||piano.io^$domain=fastcompany.com
+/wp-content/plugins/append-link-on-copy/js/append_link.js$script,~third-party
+accuweather.com##.privacy-policy-banner
+teamaretuza.com###consentModal,.modal-backdrop
+||googleapis.com/loadermain.appspot.com/main.js$domain=javboys.com
+fatgirlskinny.net##.pum
+free-barcode-generator.net##[id^="reklamy"]
+thefreethoughtproject.com##.pum
+nytimes.com###modal-portal-regiwall
+/wp-content/plugins/secure-copy-content-protection/*$script
+poeapp.com##.sponsor, div.wrapper
+||oggiscuola.com/*/banner$image
+/wp-content/plugins/t42-content-protector/js/protector.min.js$script
+/block-keys.js$script,important,domain=crewbase.net|shinbhu.net|shinchu.net|ultraten.net
+/wp-content/plugins/wp-extra/js/copy.min.js$script
+theblockcrypto.com##.newsletterModal
+/dev-console-detect.js$script,domain=closeload.com
+hket.com##.app-redirect-panel
+||phimlongtieng.net/js/devtool.js
+||phimlongtieng.net/templates/themes/phim/js/antihtml.js
+||javhoho.com/wp-content/uploads/*/Upgrade-PREMIUM-
+||icelz.to/tv/global-devtools-blocker.js$script
+substack.com##article.post > div[class*="frontend-components-SubscribePrompt-module"]
+entra.news,microsoftsecurityinsights.com,substack.com##[class*="_coverTheme"]:has(> .intro-popup)
+jojoy.io###ad_block_reminder_dialog
+technologyreview.jp##.meter
+/wp-content/plugins/wccp-pro/*$domain=ferroviando.com.br|counciloflove.com|infokik.com|kulinarnastronamocy.pl|jafekri.com|reborntrans.com|truyenbanquyen.com|secondlifetranslations.com|piklodz.pl|kolnovel.com|theaircurrent.com
+||freereadnovel.online/*?wccp_ver_num=
+/wp-content/themes/linhminazmovies/assets/js/dev.js$script,~third-party
+||n2olabs.pro/devtool.js
+||assets.t3n.de/t3n-de/assets/t3n/2018/scripts/abdtn-$script,~third-party
+||media.cm/dev.js
+||ohli365.vip/js/apms.db.js$script
+||cdn.jsdelivr.net/npm/devtools-detector$script,domain=asumanaksoy.com|comedyshow.to|superembeds.com|daftmovie.xyz
+||hentaihd.cyou/assets/js/devtools-detector.js$script
+||bhplay.me/player/assets/devtools-detector/$script,~third-party
+||unic.com.vn/js/disable-copy.js$script
+||unic.com.vn/css/chongcopy.css$stylesheet
+||indahonline.com/js/disable-devtool.js$script,~third-party
+||up4stream.com/js/devtools-detector.js
+||businessworld.in/assets/custom/custom.js$script
+||abstream.to/js/devtools-detector*.js
+||onepiecepower.com/spoiler.js
+||utaten.com/css/print.css
+||canale-tv.net/channel/disy.js^
+simplywall.st###root ~ #action-menu ~ #modal-container
+||tvzonehd.com/anti-copy.js
+@@||socialblade.com^$generichide
+socialblade.com##.cas-container
+socialblade.com##.cas-wide-container
+socialblade.com##div[style^="width: 300px; height: 250px;"][style*="background: #fff;"]
+socialblade.com##div[style^="width: 860px; min-height: 90px"]
+||naturalhomes.org/img/adblock.gif
+airnavradar.com##.history-ad
+airnavradar.com##section > #content > div[class]:has(> #ads)
+airnavradar.com###ads
+cyanlabs.net#@#ins.adsbygoogle[data-ad-slot]
+cyanlabs.net#@#ins.adsbygoogle[data-ad-client]
+abcya.com##.modal-overlay.wrapper
+abcya.com##.a-adhesion
+2game.info##div[id][style^="position: fixed; left: 0px; right: 0px; bottom: 0px; z-index: 2147483646;"]
+studydrive.net##.w-full.flex:has(> div[id^="billboard_btf"])
+videohelp.com###topmenu:has(> .contentlink[href="https://www.videohelp.com/donate"])
+iosgods.com###iGSupport
+mvlempyr.*##.ChapterContentWrapper > .ct-div-block:has(.report-ad)
+mvlempyr.*##.notice-outer-wrapper:has([src*="a-ads.com"])
+mvlempyr.*##.ContentContainer > div > div:has(img[src*="ads-loading"])
+##.inset-x-0[x-data="adblockBanner()"]
+###steadyAdblockContainer
+vodafone.de###adbl
+th.gl#@#.hidden.border
+th.gl#@#.fixed.border
+th.gl#@#script[src^="https://s.nitropay.com/"] + div
+th.gl#@#next-route-announcer[style="position: absolute;"] + div
+@@||jigsawplanet.com^$generichide
+civitai.com,civitai.red##a[href="/pricing"] img
+civitai.com,civitai.red##div.relative.flex[style="min-height:90px"]:has(> button[aria-label="Close ad"])
+hymnary.org##div#blockbanner
+tarnkappe.info###article .entry-content section[data-nosnippet][class$="-only"]
+igorslab.de##.ilab-adblocker-notice
+ftbucket.info###adblock-banner
+tftacademy.com##div[class="relative"][style="width: 160px; height: 600px;"]
+tftacademy.com##div.relative.flex.w-full.font-semibold[style^="height:"]:has(> div.relative[style^="width:"][style*="height:"])
+lesoleil.com##.leader-board-container
+abyssplayer.com##.vjs-adblock-note
+||holyclock.com^$third-party
+||shomershabes.com^$third-party
+||shomershabes.co.il^$third-party
+pinterest.*##[data-test-giftwrap]
+pinterest.*##div[data-test-id="giftWrap"]
+pinterest.*##div[class="Closeup__wrapper"] > div > div[style^="cursor: default"]
+pinterest.*##div[class="GrowthUnauthPinImage__imageDim"]
+pinterest.*##.GrowthUnauthPinImage > a > div[class^="Jea"]:has(button[class^="noButtonStyles "])
+pinterest.*##.Hsu.iyn.zI7:nth-of-type(2) > div > .FullPageModal__scroller
+pinterest.*##.PinCard__imageWrapper div[class][style="background-color: rgba(17, 17, 17, 0.4); width: 100%;"]:has(> div:empty)
+files.minecraftforge.net##.promo-container
+tv.mademyday.com##.blnotice
+experts-exchange.com###topHeaderBannerWrap
+*/lib.ucopy/ucopy.js$script,domain=uol.com.br
+@@||umterps.com^$generichide
+umterps.com##.single-ad
+cars.com##.dialog
+planete-205.com###nonono
+@@||ps3-infos.fr^$generichide
+zerohedge.com###abd-banner
+zerohedge.com##.modal__overlay
+@@||racefans.net^$generichide
+racefans.net##.textwidget
+foodnetwork.com##.o-AdhesionNotifier
+braziljournal.com##.in.fade
+@@||radioline.co/*/ad$~third-party
+nytimes.com##.ReactModalPortal:has(.welcomeAd)
+@@||xiaomitoday.com^$generichide
+@@||knshow.com^$generichide
+knshow.com##.adsbygoogle
+knshow.com##div[id^="div-gpt-ad-"]
+classicreload.com###sliding-popup.sliding-popup-bottom
+@@||justtrucks.com.au^$generichide
+@@||justtrucks.com.au^$image
+omr.com###dsgvoModal
+omr.com##.modal-backdrop
+||adsrt.com/assets/js/particles.min.js$script
+||tours.fr/include/js/tagAnalyticsCNIL.php$script,~third-party
+masternodes.pro###adblocker
+petrimazepa.com##.ui-dialog[tabindex="-1"]
+@@||schnauzer-forum.co.uk^$generichide
+investmentnews.com###blocker
+/wp-content/plugins/simple-adblock-notice/*$~stylesheet
+centrumher.eu##[class^="san_howtowhitelist_"]
+community.simtropolis.com##.ipsModal
+community.simtropolis.com##.ipsDialog
+basilmarket.com##[id*="cdm-zone"]
+@@||enfsolar.com^$generichide
+@@||brightonandhovenews.org^$generichide
+remotelyawesomejobs.com###ad-plea
+@@||rightwingtribune.com^$generichide
+htmlreference.io##.header-carbon
+topomap.co.nz###modal-adblocker, .in.fade.modal-backdrop
+@@||gamerotic.com^$generichide
+me3tweaks.com###support_banner
+@@||resdz.com^$generichide
+@@||ricochet.media^$generichide
+stoneyroads.com##.ad-container
+evades.io##.disable-prompt-header
+@@||orlygift.com^$generichide
+orlygift.com##.ad-container-responsive
+orlygift.com##div[id^="div-gpt-ad"]
+heroescommunity.com###he1
+||navcomic.com/wp-content/uploads/*/ad-blocking.gif$image,~third-party
+carsguide.com.au###adBlockMessage
+@@||dermatologytimes.com^$generichide
+motherjones.com##.mj-adblock-widget
+##.adblock-whitelist-messaging__article-wrapper
+##.adblock-whitelist-messaging__wrapper
+proxfree.com##.pflrgAds
+@@||md5hashing.net^$generichide
+md5hashing.net##.alert-danger.alert
+md5hashing.net##.red.b.center.mute
+||algosit.com^
+merchoid.com###message-purchased
+@@||topspeed.com^$generichide
+topspeed.com##.adsninja-ad-zone
+topspeed.com##.txt-ad
+topspeed.com##.daily-vid-ad
+topspeed.com##.top-horizontal-ad-content
+@@||mywrestling.com.pl^$generichide
+forum.sbenny.com##.message-inner:has(.ads)
+||wp.com/wp-content/themes/vip/pmc-plugins/$script,domain=deadline.com
+@@||bigleaguepolitics.com^$generichide
+/wp-content/plugins/christmasify/*
+@@||soundonsound.com^$generichide
+@@||jrocknews.com^$generichide
+*.gif$image,domain=runningnews.gr
+*/wp-content/plugins/wp-content-copy-protection/*
+mercurynews.com##.Mg2-connext, .connext-modal-backdrop, .modal-scrollable
+@@||creditonebank.com^$generichide
+r7.com###inner-ad-container
+@@||pagead2.googlesyndication.com/pagead/*$image,domain=free-scores.com
+windowscentral.com##.swal-modal, .swal-overlay
+randaris.app##.adblock-box
+||coffeeforums.co.uk/banners/$image
+@@||nachrichten.at^$generichide
+@@||bdcraft.net^$generichide
+bdcraft.net##.cc-banner
+bdcraft.net##.hostBtn
+bdcraft.net##.adsbygoogle
+bdcraft.net###bottombanner
+bdcraft.net###header > .wrapper > [class]
+||athletic.net/css/signedOutBlur
+athletic.net##.ng-star-inserted.sign-up-box
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,domain=yellowbridge.com
+diynetwork.com##.o-AdhesionNotifier
+androidcentral.com##.swal-overlay
+instagram.com##nav > div[class^="_"] > div[class^="_"] > div[class^="_"] > div[class^="_"] > div[class^="_"] > div[class] > div[class^=" _"][style="width: 100%;"]:only-child
+instagram.com###react-root ~ div[class*=" "][class$=" "][role="presentation"]:has(a[href^="/accounts/"][href*="signup/"]):not(:has(button[type="button"] > div > svg[aria-label][width="18"][height="18"][viewBox*="48"]))
+@@||eppingforestguardian.co.uk^$generichide
+eppingforestguardian.co.uk##.dfp-ad
+eppingforestguardian.co.uk##.mar-block-ad
+||code.adsales.snidigital.com/lib/*/sni-ads.min.js$script,domain=travelchannel.com
+mrfood.com##.in-content-container-coverage
+mrfood.com###newsletterSignUpDivAnime
+mrfood.com###viewportGreyout
+thredup.com##.modal-underlay
+thredup.com##.redux-modal
+@@||quizlet.com^$generichide
+quizlet.com##.SignupWallInline-overlay
+feedspot.com##.blackout
+feedspot.com##.fadeIn.animated
+feedspot.com##.fixedBar
+feedspot.com##.mfp-container
+feedspot.com##.regoverlay
+volunteermatch.org###req_login_reg_interrupt
+volunteermatch.org###window_overlay
+theclever.com###overlay_search
+discussion.evernote.com,prestashop.com##.cTopicPostArea:has(.cGuestTeaser)
+bookbub.com##.blur.signup-gate
+ndtv.com###___ndtvpushdiv
+facebook.com,facebookcorewwwi.onion,facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion##._5hn6
+touch.facebook.com,mtouch.facebook.com,x.facebook.com,iphone.facebook.com,m.beta.facebook.com,touch.beta.facebook.com,mtouch.beta.facebook.com,x.beta.facebook.com,iphone.beta.facebook.com,touch.facebookcorewwwi.onion,mtouch.facebookcorewwwi.onion,x.facebookcorewwwi.onion,iphone.facebookcorewwwi.onion,touch.beta.facebookcorewwwi.onion,m.facebook.com,m.facebookcorewwwi.onion,b-m.facebook.com,b-m.facebookcorewwwi.onion,mobile.facebook.com,mobile.facebookcorewwwi.onion,touch.facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion,mtouch.facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion,x.facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion,iphone.facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion,touch.beta.facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion,m.facebook.com,m.facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion,b-m.facebook.com,b-m.facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion,mobile.facebook.com,mobile.facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion##div[style^="background: none;"]:has(#mobile_login_bar)
+quora.com##body > div[id]:has(.modal_signup_dialog)
+quora.com##.new_signup_dialog.modal_bg
+revolvermag.com##.emma-show
+/emma-content-aggregates-prd.
+knowablemagazine.org##.modal
+insidesources.com##.fancybox, .fancybox-overlay, .fancybox-wrap
+flashbak.com,geneticliteracyproject.org,marijuanamoment.net,naturalblaze.com,saludmovil.com,thebaffler.com,undark.org,wealthydoc.org###boxzilla-overlay, .boxzilla-container
+thebaffler.com##.boxzilla-overlay
+airfactsjournal.com,newmatilda.com###newsletter-popup-container, #newsletter-popup-overlay
+kqed.org##[class*="modal"]
+behance.net##[class*="Search-contentBlocker-"]
+behance.net##.Popup-popup-T3F
+steelersdepot.com##.modal, .modal-backdrop
+musicbusinessworldwide.com##.mb-interstitial
+thedisconnect.co###notice-root
+breakingdefense.com###simplemodal-container, #simplemodal-overlay
+theintercept.com###offer-0-lwmcg
+theintercept.com###third-party--viewport-takeover
+||prod.theintercept.com^$subdocument,~third-party
+salary.com###sgpb-popup-dialog-main-div-wrapper, .sgpb-theme-1-overlay
+fearlesssalarynegotiation.com##.seva-overlay
+postandcourier.com##.tp-backdrop, .tp-modal
+*/bioep.js$script,domain=~tomshw.it
+ionos.de###bio_ep
+ionos.de###bio_ep_bg
+autoblog.com##.modal, .modal-backdrop
+||emeraldchat.com/user_is_temp
+||emeraldchat.com/sw.js$script,~third-party
+@@||globalnews.ca^$generichide
+globalnews.ca##.ad-container
+globalnews.ca###headerAd
+fmovies.*#@#.fa-rss
+linkedin.com##.global-alert--yield.global-alert, #global-alert-queue
+@@||sostariffe.it^$generichide
+@@||metabattle.com^$generichide
+discordapp.com##[class^="buttonWrapper"][tabindex="2"]
+medicalnewstoday.com##.sticky_ad_container
+m.youtube.com,music.youtube.com,tv.youtube.com,www.youtube.com,youtubekids.com##ytd-popup-container > .ytd-popup-container > #contentWrapper > .ytd-popup-container[position-type="OPEN_POPUP_POSITION_BOTTOMLEFT"]
+m.youtube.com###mealbar\:3 > ytm-mealbar.mealbar-promo-renderer
+buienradar.nl###adholderContainerHeader
+||lightboxcdn.com^$domain=foreignpolicy.com
+foreignpolicy.com##.fb_lightbox-overlay-fixed.fb_lightbox-overlay
+dispatch.com##.tp-modal
+dispatch.com##.tp-active.tp-backdrop
+australianfrequentflyer.com.au##.focus-guest-alert
+dev.mysql.com##.login-callout
+context.reverso.net###blocked-results-banner
+hardware.info##.sidebar_right_bottom
+hardware.info##.sidebar_right_top
+@@||mentalmars.com^$generichide
+neowin.net##[class^="sp_veil"]
+neowin.net##[id^="sp_message_panel_id"]
+@@||independent.ie^$generichide
+softwaretestinghelp.com##.Campaign
+@@||nzz.ch^$generichide
+nzz.ch###adnz_maxiboard_1
+babel.com##[id^=adReplacement]
+babel.com##.infopub
+@@||airbnbhell.com^$generichide
+bitblokes.de##[href^="https://airvpn.org/"]
+@@||cdnjs.cloudflare.com/ajax/libs/blockadblock/*/blockadblock.min.js$script,domain=starblast.io
+@@||starblast.io^$generichide
+vedbex.com##.in.fade
+||vedbex.com/*banners$image
+||vedbex.com/*/sponsers$image
+files2zip.com##div.black.banner
+enotes.com##.paywall-mount
+@@||wired.com^$generichide
+@@||belfasttelegraph.co.uk^$generichide
+/wp-content/plugins/content-protector-pack/*
+@@||flightaware.com^$generichide
+@@||typing-speed.net^$generichide
+plagiarisma.net###noty_bottom_layout_container
+chowhound.com##.fb_lightbox-overlay
+chowhound.com##.preloaded_lightbox
+@@||as.com^$generichide
+as.com##.publi
+tunein.com##.dark-theme-dialog__dialogBody___106Di
+mountaintopwebdesign.com###wmpci-popup-wrp
+r7.com##.floating.share-btn
+@@||minecraft-schematics.com^$generichide
+minecraft-schematics.com##.adsbygoogle
+minecraft-schematics.com##[href^="http://www.pingperfect.com/aff.php"]
+@@||dumpert.nl^$generichide
+@@||beinsports.com^$generichide
+@@||mizonatv.com^$generichide
+govtech.com###interstitial
+/google-funding-choices.js$script,domain=foxnews.com
+ecosia.org##.notice
+||maskmagazine.com/assets/substrate.png$image,~third-party
+kimkazandi.com##.autoplay
+@@||puhutv.com^$generichide
+@@||edmontonjournal.com^$generichide
+www.reddit.com###blocking-modal, body > div[style="position: fixed; inset: 0px; backdrop-filter: blur(4px);"], #nsfw-qr-dialog
+||redditstatic.com/shreddit/en-US/xpromo-nsfw-bypassable-modal-desktop-$script
+www.reddit.com##div.prompt:has(slot[name="view-in-app-button"])
+||redditstatic.com/shreddit/*/xpromo-untagged-content-blocking-modal-$script
+fotor.com##._1Pece
+fotor.com##.guanggao_close_group
+techopedia.com###subscriptionModal, .modal-backdrop
+||uta-net.com/reverse/user/phplib/img/1pix.gif$image
+@@||merryjane.com/static/images/ads.png^$image,~third-party
+@@||readonepiece.com/wp-content/$script,~third-party
+ymovies.*##.alert-danger.alert
+zoom.com.br###exit-modal-signup, #overlay-modal
+nmac.to##.alert-errors.in.fade.alert
+@@||queer.pl^$generichide
+queer.pl#@#[class^="ad-"]
+queer.pl##.box-adv
+@@||snipboard.io^$generichide
+||smarthint.co^$third-party
+@@||bigten.org^$xmlhttprequest,~third-party
+@@||frontpage.fok.nl^$generichide
+frontpage.fok.nl###wa_web_headertofloor
+frontpage.fok.nl##div.commercial_space
+civicx.com##.adblock_detector
+@@||mp3fy.com^$generichide
+nadidetarifler.com###overlay, .social-media-popup
+/wp-content/plugins/rcd-right-click-disabler/*$script,~third-party
+photoshop-online.biz##div.aslot
+boomlive.in###ad_blocker_detect_dialog
+boomlive.in##.advert-panel
+lewdzone.com##div.loading-links
+greatist.com###modal-host
+deezer.com##.abp-banner
+idahopress.com##.tnc-overlay.tncms-block
+idahopress.com###blox-message-incompatible
+handball-world.news##small
+healthitsecurity.com###CoverPop-cover
+simpleflying.com##.simpl-adlabel
+pornfd.com##.page-error
+quora.com##[id$="_signup_wall_wrapper"]
+ef.com##.mfp-bg, .mfp-wrap
+||phrasemix.com/assets/new_$image
+getnzlr.newzenler.com###zenPopupModal, .modal-backdrop
+@@||fiscomania.com^$generichide
+servedez.com###realpop_optincontent
+allocine.fr###overlay:not(.overlay)
+osxinfo.net##.notices
+@@||9lives.be^$generichide
+@@||holowczak.com^$generichide
+taperaki.gr##.widget_et_ads
+baby.be##.warning
+@@||receivesmsonline.net/ads.js$script,~third-party
+||wetransfer.net/*/adblocker$third-party,domain=wetransfer.com
+stevensducks.com###sidearm-adblock-modal
+start.me##.widget-page__banner
+||foreignaffairs.com^*/newsletter-overlay$image
+foreignaffairs.com##.newsletter-backdrop
+moving2canada.com##.ad-blocker-notice
+||jootc.com/wp-content/plugins/wccp-pro/
+video.tv-tokyo.co.jp##.md-question.js-modal-window
+video.tv-tokyo.co.jp###jsiModalOverLayerShare
+audioreview.m1001.coreserver.jp##.blockOverlay
+tabstats.com##.afill
+community.spiceworks.com##.zd-privacy-content
+community.spiceworks.com##.join-login-wrapper.join-login-alt--six-second[data-alt-modal]
+trip.com##.J_PopupMask
+trip.com##.o-pop-box-retention
+betaprofiles.com##.adblock
+imgur.com##.Footer-whitelist
+@@||thisisfutbol.com^$generichide
+thisisfutbol.com##.ad-billboard
+thisisfutbol.com##.c-header__advert
+thisisfutbol.com###snack_dex6
+||gomovies-online.*/addons/*.gif$image
+gomovies-online.*##[href="/user/profile/premium-membership"]
+gomovies-online.*##.ico.close
+nuggetroyale.io##.mainMenuAdBox
+witz.io###moneyMakerHolder
+scriptinghelpers.org##.shvertise-banner
+striketactics.net###unit_a_cont
+chemz.io##.menu_ad1Box
+sketchful.io###moneySquare
+download.mokeedev.com##div.center-align
+liga.net##.modal-backdrop
+liga.net###addBlockModal
+getintopc.com##body > div[attr="[object Object]"]
+brighteon.com##div.overlay, .bottom-banner
+*$script,third-party,domain=humanbenchmark.com
+ratebeer.com##[class^="AdBlockDetector"]
+atlasobscura.com##.js-subscription-ask-modal
+randomlists.com##.whine
+beforeitsnews.com###top-alert
+dreamstime.com###freetrial_popup
+@@||dailyvoice.com^$generichide
+dailyvoice.com###nativo_rightrail1
+routinehub.co###ethad
+webqc.org###toplink
+phoronix.com#@#[data-freestar-ad]:not(:empty)
+fandomwire.com##.g1-popup
+@@||samfw.com^$generichide
+samfw.com##.adsbygoogle
+||samfw.com/assets/*.gif$image
+@@||fangraphs.com/dfp.js$script,~third-party
+||rogersmedia.com/utilityx.js^$script,third-party
+mapgenie.io##.mt-1.mb-1.text-center
+chan.sankakucomplex.com###sank-prestitial
+zt-protect.*##main.py-4 > p
+jimnong.tistory.com##.adblock-on
+prepinsta.com##.mfp-ready, .mfp-wrap
+nextplatform.com###adtoniq-msgr-bar
+@@||online2pdf.com^$generichide
+online2pdf.com##.ad_box_outer_container
+ping.eu##center[style="margin-bottom: 2px;"]
+1fichier.com##.ui-dialog[aria-describedby="modal-msg"]:has(a[href$="/console/abo.pl"][style^="text-decoration:underline"])
+1fichier.com##.ui-widget-overlay
+keybr.com##.Placeholder
+2hbn.com##.adace-popup
+theepochtimes.com###modal-OVERLAPABLE
+htmlgames.com##.banner
+pbinfo.ro##.text-warning
+||gmod-servers.com/assets/js/jquery.adblock-detector.js$script,~third-party
+@@||freedomoutpost.com^$generichide
+||files.vi.zone/player/*$script,domain=hulnews.top
+hulnews.top##.jw-reset.jw-error
+quora.com##.qu-overflow--hidden[class*="qu-zIndex--modal_"]
+scrolller.com##.notification[style^="height: 189px;"]
+puhekupla.com#@#.googlead
+protocol.com###form_out
+fakechatapp.com##.banner
+toonytool.com##.banner
+cssreference.io##.placeholder
+imagecolorpicker.com#@#div[id^="ezoic-pub-ad-"]
+spielspiele.de##.is-blocked
+/wp-content/plugins/image-watermark/*$script
+@@||dmax.de^$generichide
+sonnenverlauf.de,suncalc.org###adsGross1
+sonnenverlauf.de,suncalc.org###adsKlein
+votetw.com##div[style="width: 100%; height: 100%; top: 0;left: 0; position:fixed; z-index: 255;"]
+bilibili.com##.adblock-tips
+/wp-content/plugins/ungrabber/js/*$script
+zhulang.com##.idx-bg
+zhulang.com##.tap-hdl
+wenku.baidu.com##.experience-card-dialog-wrap
+oantagonista.com##.lightbox-push
+spanishdict.com###removeAdsSidebar
+spanishdict.com##.ad-wrapper, #adTopLarge, [id^="adSide"], [id^="adMiddle"]
+dez.ro#@#.ad-placement
+windguru.net###warning-content
+hendersonville.com##.adblock-detected
+outlook.live.com##div[class][tabindex="-1"][role=region][aria-label][data-min-width][data-max-width] ~ div[class][data-max-width="2400"] + div[class]
+outlook.live.com###MainModule div[data-max-width="2400"] + div[class]
+blog.csdn.net##.btn_open_app_prompt_div
+blog.csdn.net##.btn_mod
+blog.csdn.net##.readall_box
+blog.csdn.net##.feed-Sign-span
+blog.csdn.net##.weixin-shadowbox
+jianshu.com##.call-app-btn
+jianshu.com##.collapse-tips
+jianshu.com##.download-app-guidance
+jianshu.com##.dt-open-bg[data-scene="leftBtn"]
+revouninstaller.com###popupModal, .modal-backdrop
+ptable.com##.Notice
+blog.csdn.net##.hljs-button.signin
+blogpascher.com##.CampaignFullscreen__bravoLayer
+||copypoison.com^$third-party
+arti-definisi-pengertian.info###ouibounce-modal
+techtobo.com##.js-notices
+_google_ads.$badfilter
+buondua.com##.noblock-modal
+@@||coinpayu.com^$generichide
+||4399.com/antijs/Antiindulgence.js
+||hm.baidu.com/hm.js
+dhd24.com#@#.adunit
+||jianbiaoku.com/content/js/copyFun.js$script,~third-party
+otomobilgunluklerim.com##.adblockalert
+geektyper.com###itemz[style^="position:fixed; top:10px"]
+fotofilter.de##.banner
+nusantararom.org##.elementor-popup-modal
+northjersey.com,independentmail.com,usatoday.com##.gnt_mol_oy
+*/wp-content/plugins/smio-push-notification
+@@||curs-valutar-bnr.ro^$generichide
+funnygames.*##.is-blocked
+||thresholdforum.s3.us-east-2.amazonaws.com/arn:aws:s3:::thresholdforum/javascript_adblockdetector/$script
+pornhub.*###js-abContainterMain
+101soundboards.com##.blocked-notice-small
+||utilapi.geeksforgeeks.org/api/geo/usergeodetails/
+@@||codehelppro.com^$generichide
+codehelppro.com##.adsbygoogle
+@@||freshersnow.com^$generichide
+freshersnow.com##.adsbygoogle
+valid.x86.fr##.fullwidth
+valid.x86.fr##.widget-advert
+||dl.gmx.*/uim/connector/live/v2/nonfriendlyiframe.html$subdocument,~third-party
+telewebgram.com#@#ins.adsbygoogle[data-ad-slot]
+telewebgram.com#@#ins.adsbygoogle[data-ad-client]
+@@||ruyamanga.com^$generichide
+||digital.elmercurio.com/assets/js/detectPrivateMode.js$script,~third-party
+light.gg##.items-right-square
+light.gg##.remove-turtles
+light.gg###ad-blocker-nudge
+/wp-content/themes/*/public/js/detect-adblock.js$script,~third-party
+minimum-wage.org##.alert-dismissible
+cataz.net##.premodal-share
+cataz.net##.modal-backdrop
+esologs.com,fflogs.com,swtorlogs.com,warcraftlogs.com,wildstarlogs.com##.side-rail-ads
+coub.com##body > .force-to-login-popup
+artstation.com##signup-modal-prompt-fullscreen
+artstation.com##.modal-backdrop
+swiggy.com##a[class^="_"][href^="/restaurants"]:has(div[style="background: rgb(58, 60, 65) none repeat scroll 0% 0%; color: rgb(255, 255, 255); border-color: rgb(30, 32, 35) transparent;"])
+swiggy.com##[class^="styles_row"]:has([class^="styles_imgAd"])
+swiggy.com##a[id^="restaurant-card-"]:has([class^="styles_imgAd"])
+law.com###reg-modal
+law.com##.show.fade.modal-backdrop
+modrinth.com##.info-wrapper[ethical-ads-big=""]
+modrinth.com##.content-wrapper[ethical-ads-big]
+modrinth.com##.info-wrapper[data-v-7cd21295]
+iphoneincanada.ca##.slbElement
+||hkemobility.gov.hk/js/AppDownload.
+||blink.net/iframe.html$domain=dailyprincetonian.com
+@@||cdn.privacy-mgmt.com^$script,xmlhttprequest,domain=anisearch.com
+||anisearch.com/*?p=1|$subdocument
+@@||api.adinplay.com/libs/aiptag/pub/CRF/curvefever.pro/tag.min.js$script,domain=curvefever.pro
+getlatka.com##.MuiModal-root
+lamusica.com##div[id$="___BV_modal_outer_"]
+||profreehost.com/includes/js/customBottom.js$script,~third-party
+||droetker.*/static/js/privacy-dialog/
+scribd.com###sidebar div[data-testid="sticky-wrapper"]
+startpage.com###main > .support-banner
+startpage.com###main > div[class^="css-"]:has(> div:first-child + div > button:first-child + [aria-label]:last-child > svg[width="12"] > path[d="M11 1 1 11M1 1l10 10"])
+startpage.com#@#.a-bg-result
+startpage.com##.a-bg-result:not(:empty)
+duhoctrungquoc.vn###danger_adblock
+@@||discordbotlist.com^$generichide
+top.gg##[class*="AdContainer"]
+top.gg##div[class^="css-feed"] > div.chakra-stack
+##[class~="mailpoet_form_popup_overlay"]
+studyflix.de##.reminder-modal
+*/wp-content/plugins/content-copy-protection-disable-right-click/$script
+@@||grabify.link^$generichide
+steamcollector.com##.abg-card
+||vaultcdn.electricapps.net/lib/jquery-ui-min.js$script,domain=yourgamingshop.com
+surreyhillsgrocer.sg###NewsletterPopup-newsletter-popup
+fflogs.com###bottom-banner, #top-banner
+fflogs.com##.ad-placement
+fflogs.com##.side-rail-ads
+magiclen.org##.show.fade.modal
+magiclen.org##.show.fade.modal-backdrop
+virustotal.com##.alert-info
+@@||ads.twitcasting.tv/js/env_test/ads.js$script,~third-party
+||player.cnevids.com/interlude/gq*&rightRail=true$script
+m.timesofindia.com##a[href^="https://timesofindia.onelink.me"]
+actiongame.com,brain-games.co.uk,classicgame.com,games-site.co.uk,hiddenobjectgames.com,mahjong.co.uk,mahjong.com,match3.co.uk,match3games.com,mindgames.com,neongames.co.uk,neongames.com,solitaireonline.com,timemanagementgame.com##.adBlocked,.banner
+squidboards.com##.top_block
+regex101.com##.yOGxa
+/wp-content/plugins/disabled-source-disabled-right-click-and-content-protection/*$script,stylesheet,~third-party
+@@||luckydesigner.space/adview_$xmlhttprequest,~third-party
+||cool-etv.net/ch/suppy.js$script,~third-party
+regexr.com##div.hello
+.secure-copy-content-protection-public.css^$stylesheet,~third-party
+ikorektor.pl###ad-top-dsk
+ikorektor.pl##.adx1
+||static.wikia.nocookie.net/silversurfer/prod/latest/ageGateUnit-pathfinder.js^$script,third-party
+nppes.cms.hhs.gov##div#unsupportedBrowser
+wormate.io###mm-skin-over
+xeiaso.net##.adaptive
+lapresse.ca##.brz_msg_wall_body
+lapresse.ca##body > div[style]:has(.brz_msg_wall_body)
+zive.cz###credential_picker_container
+hindustantimes.com,zive.cz###credential_picker_iframe
+*###credential_picker_iframe
+tumblr.com##.tmblr-iframe--follow-teaser
+||mms.cnn.com^$~third-party
+guildstats.eu##.gDiv
+haberiniz.com.tr##.kanews-banner
+timesnownews.com###credential_picker_container
+expquebec.com##.swal2-container
+elsalvadorsurfrealestate.com##.show.middle.modal
+elsalvadorsurfrealestate.com##.show.modal-backdrop
+talouselama.fi,uusisuomi.fi,tekniikkatalous.fi,tivi.fi,kauppalehti.fi##[class^="Dialogue__Overlay-tmcl"]
+tech.hindustantimes.com###credential_picker_container
+||photopea.com/img/pp_wide.png^$image,~third-party
+||photopea.com/img/pp_tall.png^$image,~third-party
+photopea.com##.bnotify
+/js/content-protector.min.js$script
+vrcmods.com##.showfreemethod
+||dbx.molystream.org/assets/s.js$script
+2pdfconverter.com,annotation.com,changefaces.com,chartle.com,coloringonline.com,fakechatapp.com,files2zip.com,mapimage.com,maproute.com,mindclouds.com,phideo.com,photocollage.com,photoeditor.com,photoenlarger.com,photofilters.com,photoresizer.com,postermaker.com,qrapp.com,stripbackground.com,toonytool.com,wordclouds.com,youtubetrimmer.com##.banner
+||9animetv.to/js/safe.ob.min.js$script
+||hackthebox.com/build/assets/just-detect-adblock-$script,~third-party
+amtraker.com##.terrabanner
+concertarchives.org#@#[data-freestar-ad]
+concertarchives.org##.freestar-placement
+groundies.com##.cms-popup
+groundies.com##.modal-backdrop
+||send.cm/static/js/engine.js$script,~third-party
+moovitapp.com##.init.open
+moovitapp.com##.top-banner
+@@||iphoneincanada.ca^$generichide
+iphoneincanada.ca##.adthrive-ad
+peacocktv.com##.playback-ad-blocker-notice
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,domain=woomy-site.glitch.me
+||videos-cloudfront.jwpsrv.com^$media,domain=app.simpleclub.com
+||cdn.jwplayer.com^$media,domain=app.simpleclub.com
+||ip.sb/assets/js/wwads_blocked.js
+@@||googlesyndication.com^$script,domain=cheatnetwork.eu
+@@||cheatnetwork.eu^$script,xmlhttprequest,~third-party
+@@||cheatnetwork.eu^$generichide
+@@||how-to-pc.info^$generichide
+@@||s.nitropay.com/n.svg$xmlhttprequest,domain=maxroll.gg
+@@||sheffieldforum.co.uk^$xmlhttprequest,~third-party
+nsmb.com###header-banner
+@@||hbstack.dev^$script,xmlhttprequest,~third-party
+goodreads.com#@?#.Overlay--floating:has(> div.Overlay__window > div.Overlay__content > div.LoginInterstitial)
+tmz.com##.canvas-video-block--aside
+op.gg##.adfree-td
+op.gg##.adfree-banner
+helldivers.io###gwvideo
+@@||conservationmag.org^$generichide
+||jsdelivr.net/npm/ad-compass@latest/dist/ad-compass.umd.js
+@@||timeanddate.com^$generichide
+timeanddate.com###ad300
+archon.gg##[class^="ArchonLayout_containerSidebar"]:has(> [class^="Advertisements"])
+archon.gg##[class^="ArchonLayout_stickyFooterAd"]
+thehouseofportable.com###htp
+pronews.gr##.wrap-banner
+prompthero.com##.sign-up-modal
+prompthero.com##.modal-backdrop
+||web.archive.org/web/*/http://rpc.blogrolling.com/display.php?r=$~third-party,script
+swagbucks.com#@#.ad_warn
+swagbucks.com#@##topAd
+||manoramaonline.com/content/*/evlok/ev-dab/*/ev-dab.min.js$script,~third-party
+||manoramaonline.com/acd/api/3.0/authorize/json?$xmlhttprequest,~third-party
+doubledouble.top##.totally-not-an-ad
+abema.tv##.com-onboarding-OnboardingModalContainerView--enter-done
+/wp-content/plugins/wpshield-content-protector/dist/app.min.js$script
+/js/devtools-detector.js^$script,third-party,domain=rubystm.com|rubyvid.com
+@@||pokemonsleep.club^$script,~third-party
+gigazine.net##div[id^="donate"]
+||cined.com/content/plugins/abss-adblock
+@@||etools.ch^$generichide
+||jetv.xyz/assets/js/devtools-detector.js$script,~third-party
+html5.gamedistribution.com###gd__adblocker__overlay
+||sndcdn.com/assets/*.js^$script,domain=soundcloud.com,replace=/\{[a-z]\(\d+\)\.shouldBlockScrubbing\(\)\?([a-z])\(window\.document\)/{false?\$1(window.document)/
+###kanews-modal-adblock
+@@||time.is^$script,~third-party
+||vyvymanga.net/web/js/devtools-detector.js$script,~third-party
+@@||autoweek.nl^$script,~third-party
+coomer.su,kemono.su##[href="https://github.com/easylist/easylist/issues"]
+||thedarkblues.co.uk/applications/adsense/interface/js/adbd.js^$script,~third-party
+thedarkblues.co.uk##.add_slot_header
+baomidou.com##astro-island[opts^="{\"name\":\"CheckAdBlocked\""]
+||images.$subdocument,~third-party,domain=nintendolife.com|purexbox.com|pushsquare.com|timeextension.com
+nintendolife.com##.insert-blocker
+/copyprevention.js^$script,~third-party
+@@||u.gg^$generichide
+||pokeos.com/pokeos-uploads/ads/adblock/$image
+/akam/13/*$script,xmlhttprequest,~third-party,domain=easyjet.com|ing.nl,important
+bloxd.io##.AdBanner
+@@||kunststoffe.de/ads_tracking.js$xmlhttprequest,~third-party
+time.is###attention
+bilibili.com#@#+js(aost, player.pause, /[0-9a-f]{40}\.js:1\d{2}([\S\s]+\.emit.+core\.){3}/)
+ingesantoso.wordpress.com##.marketing-bar
+flightradar24.com##[data-testid="sidebar__container"]
+/(^https:\/\/)vjs\.zencdn\.net\/[0-9]+\.[0-9]+\.[0-9]+(\/video\.min\.js)$/$script,domain=embed.wcostream.com,uritransform=//$1embed.wcostream.com\/inc\/video-js$2/
+##body div#notificationPopup.notificationPopupBlock
+imleagues.com##.mobile-hide-ad
+imleagues.com##.hasAd
+||nichepcgamer.com/wp-content/themes/luxeritas/js/dragscroll.min.js$script
+theintercept.com##.inline-wall
+theintercept.com##.ft-ab-test-case
+bme.hu###floating-logo-container
+traffihunter.hu##.ooono_promo
+vezess.hu##.m-fbPopup
+mandiner.hu##.modal-backdrop
+mandiner.hu##.modal[role="dialog"]
+hetek.hu##[class="modal-backdrop fade show"]
+hetek.hu###nyeremenyModal
+otpportalok.hu###pop_1:has(> .suti)
+unideb.hu##.sendi-banner-block-container
+financialpost.com,nationalpost.com##.visually-hidden
+doordash.com##div[class^=sc-][aria-hidden="true"] + div[class^="sc-"][style*="border: medium; margin-top: var(--usage-space-medium);"]
+doordash.com##div[class^="StyledStackChildren-"]:has(> div[data-testid="appDownload"]:first-child + button[data-testid="appDownloadButton"]:last-child)
+fontsquirrel.com###bottom_banner_ad_container
+/lib/devtools-detector
+zocbo.com###festivalPop
+zhuanlan.zhihu.com##.Modal-wrapper
+zhuanlan.zhihu.com##.Modal-backdrop
+zhuanlan.zhihu.com##.MobileModal-wrapper
+civitai.com##.dark\:bg-dark-9.dark\:border-dark-4:has([aria-label="Close ad"])
+dejure.org#@##AdsDiv
+||frstream.life/assets/js/*.min.js|$script,~third-party
+||thehindu.com/assets/deferred.min.js
+theguardian.com##.maybe-later
+/wp-content/plugins/content-shield-pro/assets/csp-front.min.js$script
+||cinevid.sbs/protect.js
+webtoons.com###_dimForPopup
+webtoons.com##.ly_wrap

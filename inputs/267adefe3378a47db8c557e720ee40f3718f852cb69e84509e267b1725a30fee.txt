@@ -1,0 +1,16 @@
+corriere.it,gazzetta.it,oggi.it,iodonna.it,sosfanta.com##.privacy-cp-wall
+corriere.it,gazzetta.it,oggi.it,iodonna.it,sosfanta.com#$#html:has(.privacy-cp-wall) { overflow: auto !important; }
+corriere.it,gazzetta.it,oggi.it,iodonna.it,sosfanta.com#$#body:has(.privacy-cp-wall) { overflow: auto !important; position: static !important; }
+marca.com,elmundo.es,expansion.com##.popup-cookies
+marca.com,elmundo.es,expansion.com##.popup-cookies__container
+marca.com,elmundo.es,expansion.com#$#html:has(.popup-cookies__container) { overflow: auto !important; }
+marca.com,elmundo.es,expansion.com#$#body:has(.popup-cookies__container) { overflow: auto !important; position: static !important; }
+elmundo.es,expansion.com###didomi-host
+elmundo.es,expansion.com#$#html:has(body.didomi-popup-open) { overflow: auto !important; }
+elmundo.es,expansion.com#$#body.didomi-popup-open { overflow: auto !important; position: static !important; }
+forbes.com###lanyard_root
+forbes.com#$#html:has(#lanyard_root [class*="ketch-"]) { overflow: auto !important; }
+forbes.com#$#body:has(#lanyard_root [class*="ketch-"]) { overflow: auto !important; position: static !important; }
+spiegel.de,bild.de,autobild.de,computerbild.de,welt.de,faz.net,n-tv.de,rtl.de,sport1.de,geo.de,kino.de,t3n.de,pcwelt.de,familie.de,likehifi.de,faszination-fankurve.de,raspberry-pi-geek.de,krzbb.de##[id^="sp_message_container"]
+spiegel.de,bild.de,autobild.de,computerbild.de,welt.de,faz.net,n-tv.de,rtl.de,sport1.de,geo.de,kino.de,t3n.de,pcwelt.de,familie.de,likehifi.de,faszination-fankurve.de,raspberry-pi-geek.de,krzbb.de#$#html.sp-message-open { overflow: auto !important; }
+spiegel.de,bild.de,autobild.de,computerbild.de,welt.de,faz.net,n-tv.de,rtl.de,sport1.de,geo.de,kino.de,t3n.de,pcwelt.de,familie.de,likehifi.de,faszination-fankurve.de,raspberry-pi-geek.de,krzbb.de#$#html.sp-message-open > body { overflow: auto !important; position: static !important; }

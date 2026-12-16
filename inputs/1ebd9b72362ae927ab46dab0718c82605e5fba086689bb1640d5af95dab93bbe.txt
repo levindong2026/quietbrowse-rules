@@ -1,0 +1,69 @@
+[Adblock Plus 2.0]
+! Title: QuietBrowse Site Fixes
+! Description: Open-in-app prompts, app-install bars, first-party ads and empty ad placeholders on popular sites that the other QuietBrowse sources miss. Found in the iPhone comparison with Wipr (docs/parity/).
+! Version: 2026121401
+! Homepage: https://quietbrowse-api.levingpt.com
+! License: CC-BY-SA-3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+!
+! Maintained with Tools/RulePipeline (sources.json baseline.tail), so it reaches every Safari rule
+! locale: a site's prompts are fixed for every phone language, not only for the site's own.
+! Every selector here comes from QuietBrowse's own reading of the site's mobile markup (the date is
+! given per site); none is copied from another list.
+!
+! Only hide prompts and ads. Never hide navigation or content, and prefer the most specific
+! element so a site redesign makes a rule inert rather than hiding something else.
+!
+! ---------------------------------------------------------------------------------------------
+! Open-in-app and add-to-home prompts (Chinese and Japanese portals)
+! ---------------------------------------------------------------------------------------------
+! 163.com (m.163.com, checked 2026-12-13): "打开APP" link in every feed item and the floating
+! "App内打开" button (`aside.widget-floatMenu > .floatMenu-backflow`; the back-to-top button stays).
+163.com##.s-openApp
+163.com##.floatMenu-backflow
+! sina.cn (checked 2026-12-13): "下载APP" entry in the finance navigation.
+sina.cn##a[title="下载APP"]
+! sohu.com (m.sohu.com, checked 2026-12-13): floating side widget with "目录" and the "桌面"
+! (add to home screen) prompt, mounted into #catalogAnchor.
+sohu.com###catalogAnchor
+! sohu.com (checked 2026-12-13): home-page pop-up ad ("index-win": image over a grey overlay with a
+! close button), the bar it leaves behind, and the full-screen splash ad (Sohu ad bundle
+! ad-vendor-*.js).
+sohu.com##.index-win
+sohu.com##.index-win-bar
+sohu.com##.full-screen-wrapper
+! yahoo.co.jp (checked 2026-12-13): "ご利用中の環境はアプリではありません … インストール" app bar
+! (`aside[aria-label="ご案内"] > #log-rsab`, class RichSmartAppBanner_*).
+yahoo.co.jp###log-rsab
+yahoo.co.jp##aside:has(> #log-rsab)
+!
+! ---------------------------------------------------------------------------------------------
+! First-party ads
+! ---------------------------------------------------------------------------------------------
+! naver.com (m.naver.com, checked 2026-12-13): display ad under the search box, served by Naver's
+! own ad system (GFA, `data-main-da="_MM_MAIN_DA"`, template SEARCH-SPECIAL-DA).
+naver.com##[data-template-code="SEARCH-SPECIAL-DA"]
+naver.com##[data-main-da]
+! Sponsored menu tab ("… AD", e.g. a brand name): menu tabs carry their analytics parameters in
+! data-nlog-params, where regular tabs say "is_ad":false.
+naver.com##.nav_item:has(> a[data-nlog-params*='"is_ad":true'])
+! spiegel.de (checked 2026-12-13): IQD ad slots (`div.iqdcontainer[data-advertisement]`, shown as a
+! grey "Anzeige" box) and "Anzeige:" sponsored article teasers.
+spiegel.de##.iqdcontainer[data-advertisement]
+spiegel.de##[data-area^="article_teaser>sponsored"]
+! bild.de (checked 2026-12-13): "BILD Deals" partner-ad block labelled "Anzeige".
+bild.de##.partner-ad
+bild.de##section.block:has(.stage-block-title__ad-label)
+!
+! ---------------------------------------------------------------------------------------------
+! Empty ad placeholders left after the ad itself is blocked
+! ---------------------------------------------------------------------------------------------
+! uol.com.br (checked 2026-12-13): white 320x50 ad box fixed to the bottom of the screen on
+! mobile, and the labelled ("Publicidade") ad cards in the page.
+uol.com.br##.cardAd--320x50-1-area
+uol.com.br##.cardAd[aria-label="Publicidade"]
+! lemonde.fr (checked 2026-12-13): "La suite après cette publicité" in-read slots and the
+! sponsored ("pub") home block.
+lemonde.fr##.ds-ad-slot-ctn
+lemonde.fr##.ds-area__item.inRead
+lemonde.fr##.ds-area--lifestyle__mobile-ad
+lemonde.fr##.ds-home__pub

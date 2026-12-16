@@ -1,0 +1,2672 @@
+! [Adblock Plus 4.20]
+! Title: Ukrainian Ad & Privacy Filters
+! Description: Filter list designed to remove ads from Ukrainian websites, block trackers, harmful scripts and malicious web resources (phishing, online fraud, malware, and more)
+! Version: 26.12.1
+! Last modified: Sat, 05 December 2026 20:53 EET
+! Expires: 2 days
+! Licence: https://github.com/ukrainianfilters/lists/blob/main/LICENSE
+!
+! Homepage: https://github.com/ukrainianfilters/lists
+! Issues: https://github.com/ukrainianfilters/lists/issues
+!
+!
+! -------------------------------------------------------------------------------------------------
+! >>>>>  AD FILTERS  >>> https://cdn.jsdelivr.net/gh/ukrainianfilters/lists@main/ads/ads.txt
+! -------------------------------------------------------------------------------------------------
+!
+! !!!!!!!!!!!!!!!
+! ADVERTISING NETWORKS
+! !!!!!!!!!!!!!!!
+!
+||21wiz.com^
+||a4.censor.net^
+||ad.luxnet.ua^
+||ad.mox.tv^
+||adpartner.pro^
+||adriver.ru^
+||ads-twitter.com^
+||ads.informator.ua^
+||ads.ligazakon.net^
+||adtelligent.com^
+||agenteimmobiliare.info^
+||aixcdn.com^
+||aj1907.online^
+||api.median-ads.com^
+||banners.doc.ua^
+||creativecdn.com^
+||eskimi.com^
+||franecki.net^
+||getter.cfd^
+||givemelink.cc^
+||lenmit.com^
+||myblogshop.top^
+||myroledance.com^
+||ogads-pa.googleapis.com^
+||optad360.io^
+||optad360.net^
+||partners-show.com^
+||protagcdn.com^
+||push-sdk.com^
+||push-sdk.net^
+||rcvlink.com^
+||rcvlinks.com^
+||srv224.com^
+||stpd.cloud^
+||trafficbass.com^
+||trafficdok.com^
+||trck.house^
+||wpadmngr.com^
+||xcartpro.com^
+! >>>
+||2xclick.ru^$third-party
+||360playvid.com^$third-party
+||360playvid.info^$third-party
+||adhigh.net^$third-party
+||admixer.net^$third-party
+||adskeeper.com^$third-party
+||adwadvert.com.ua^$third-party
+||bidder.smartytouch.co^$third-party
+||bodis.com^$third-party
+||c.hit.ua^$third-party
+||c8.net.ua^$third-party
+||cdn.umh.ua^$third-party
+||cdnkma.biz^$third-party
+||clickua200.pp.ua^$third-party
+||crashlytics.ru^$third-party
+||exchange.informer.ua^$third-party
+||fundingchoicesmessages.google.com^$third-party,domain=ukranews.com
+||go2net.com.ua^$third-party
+||holder.com.ua^$third-party
+||hotbsukavu.today^$third-party
+||infocode.tech^$third-party
+||informer.link^$third-party
+||ipvertnet.com^$third-party
+||jsc.idealmedia.io^$third-party
+||kl89regular.com^$third-party
+||kma.biz^$third-party
+||mediabrama.com^$third-party
+||membrana.media^$third-party
+||mgid.com^$third-party
+||misto.travel/templates/js$third-party
+||mixadvert.com^$third-party
+||nadavi.com.ua^$third-party
+||newscode.online^$third-party
+||notsy.io^$third-party
+||phoenix-widget.com^$third-party
+||pixel.tvstitch.com^$third-party
+||receivedachest.com^$third-party
+||recreativ.com^$third-party
+||recreativ.ru^$third-party
+||redtram.com^$third-party
+||revive-adserver.net^$third-party
+||smi.pp.ua^$third-party
+||stat.hdvbua.pro^$third-party
+||stteeruptowind.com^$third-party
+||topadsua.xyz^$third-party
+||traffim.com^$third-party
+||traffsender.com^$third-party
+||trafmag.com^$third-party
+||viads.com^$third-party
+||viads.net^$third-party
+||vidoomy.com^$third-party
+||vidverto.io^$third-party
+||worldwidegg.com^$document,third-party
+! >>>
+||content-loader.com^$document,popup
+||css-load.com^$document,popup
+||html-load.com^$document,popup
+||html-load.com^$font,ping
+||img-load.com^$document,popup
+!
+!
+! !!!!!!!!!!!!!!!
+! SCRIPTS
+! !!!!!!!!!!!!!!!
+!
+/adriver_$script
+/adriver.$script
+/asyncjs.php$script
+/plugins/adrotate-pro/*$script
+/plugins/adrotate/*$script
+/prebid2.$script
+/prebidlink/*$script
+! >>>
+! zfctrack.net / znctrack.net
+bigmir.net,businessua.com,censor.net,defence-ua.com,dengi.ua,epravda.com.ua,f1analytic.com,football24.ua,footballgazeta.com,football-ukraine.com,gazeta.ua,glianec.com,gorod.dp.ua,i.ua,inforesist.org,isport.ua,ivona.ua,liga.net,meteofor.com.ua,pravda.com.ua,real-vin.com,sportanalytic.com,tochka.net,tv.ua,ukr.net,viva.ua##+js(remove-node-text, script, 0x0)
+! >>>
+beauty.ua,internetua.com,okino.ua,sinoptik.ua##+js(remove-node-text, script, "Shadow, stay, 1)
+! >>>
+! html-load.com / content-loader.com
+eurointegration.com.ua,pravda.com.ua##script[onerror*="html-load.com"]:watch-attr(onerror):remove-attr(onerror)
+eurointegration.com.ua,pravda.com.ua##^script[onload*="html-load.com"]
+! >>>
+agronews.ua,agroreview.com##+js(remove-node-text, script, adId)
+eurointegration.com.ua##+js(remove-node-text, script, moveTopBanner)
+glianec.com##+js(remove-node-text, script, location.reload)
+newsyou.info##+js(remove-node-text, script, "/loader.min.js, stay, 1)
+newsyou.info##+js(remove-node-text, script, ads.offsetHeight)
+proagro.com.ua##+js(remove-node-text, script, wpsite_clickable_data)
+rup.com.ua##+js(remove-node-text, script, bdca)
+zaxid.net##+js(remove-node-text, script, mobileBrandingMainInited)
+!
+!
+! !!!!!!!!!!!!!!!
+! GENERAL RULES
+! !!!!!!!!!!!!!!!
+!
+||click.zfctrack.net^
+||click.znctrack.net^
+! >>>
+||google.com/adsense/search/ads.js
+||google.com/adsense/search/async-ads.js
+! >>>
+/mod_ijoomla_adagency_zone/*$~xmlhttprequest
+/www/delivery/*$script,subdocument
+! >>>
+###ad_top
+###ad_Top
+###AD_Top
+###ad-300
+###ad-lead
+###ad-slot
+###homead
+###homeAd
+###td-ad-placeholder
+! >>>
+##.ad-300
+##.ads-content
+##.ads-header
+##.ads300
+##.advert-container
+##.advert-text
+##.advtext
+##.advText
+##.adx_center
+##.bannerAds
+##.bannerAside
+##.headad
+##.headAd
+##.header-adv
+##.newspack_global_ad
+##.nts-ad
+##.nts-video-wrapper
+##.penci-ad_box
+##.penci-ad-box
+##.penci-google-adsense
+##.penci-promo-link
+##.side_ad
+##.site-header__ads
+##.td-a-ad
+##.td-a-rec-id-custom_ad_1
+##.td-a-rec-id-custom_ad_2
+##.td-a-rec-id-custom_ad_3
+##.td-a-rec-id-custom_ad_4
+##.td-a-rec-id-custom_ad_5
+##.td-ad-m
+##.td-ad-p
+##.td-ad-tp
+##.td-adspot-title
+! >>>
+##[data-revive-zoneid]
+##div[id*="MarketGid"]
+##div[id*="ScriptRoot"]
+##ins.adsbygoogle[data-ad-client]
+##ins.adsbygoogle[data-ad-slot]
+!
+!
+! !!!!!!!!!!!!!!!
+! PAGE-SPECIFIC RULES
+! !!!!!!!!!!!!!!!
+!
+||1plus1.ua/widgets/idealmedia.html
+||1plus1.video/static/js/api.gpt.js
+||1plus1.video/ua/ab/?whole
+||5.ua/js/banner
+||banner.volynnews.com
+||cdn.hdvbua.pro/amedia/
+||ek.ua/gb.php
+||ek.ua/pst.php
+||gecid.com/data/adbn/
+||gecid.com/inc/getBanIf.php
+||gepur.com/js/rtbhouse.js
+||helsi.me/api/ad/pis/
+||html-load.com/loader.min.js^$domain=newsyou.info
+||informator.ua/js/frontend/ad-loaders
+||mazepa.to/styles/js/ed
+||medicina.ua/adv.php
+||medicina.ua/adv/async.php
+||momondo.ua/ugtm/
+||nauka.ua/banner/
+||obyava.ua/js/advert.js
+||patient-docs.com/theme/js/ads.js
+||safeview.ukr.net/frame/desktop-top-banner.html$subdocument
+||slk.kh.ua/banners/redirect?id=$document
+||tereveni.org/mobiquo/smartbanner/
+||tsn.ua/static/pub/js/advertize.js
+||tsn.ua/static/pub/js/membrana-video.js
+||ukranews.com/banners.json
+||widgets.coingecko.com/coingecko-coin-list-widget.js^$domain=psm7.com
+! >>>
+||bbc.com/ukrainian/$removeparam=xtor
+||kinoafisha.ua^$removeparam=utm_campaign
+||kinoafisha.ua^$removeparam=utm_medium
+||kinoafisha.ua^$removeparam=utm_source
+||magnolia-tv.com^$removeparam=prov
+||orakul.com^$removeparam=utm_medium
+||orakul.com^$removeparam=utm_source
+! >>>
+/ads/dfp$domain=momondo.ua
+/advanced-ads-$script,stylesheet,domain=proagro.com.ua
+/assets/plugin/banners/uploads$domain=volynnews.com
+/i/ads$domain=minfin.com.ua
+/images/banners$domain=osvita.ua
+/js/1custom.js$domain=osvita.ua
+/js/banners_multi.js$domain=osvita.ua
+/js/banners-groups.js$domain=osvita.ua
+/js/firebox.js$domain=bigkyiv.com.ua
+/media/ads$image,domain=interfax.com.ua
+/plugins/advanced-ads/*$domain=proagro.com.ua
+/sajax/updatebannerstat$domain=volynnews.com
+/so-banners/ajax$domain=stroyobzor.ua
+/videojs.ads.css$stylesheet,domain=kinoafisha.ua
+=adagencyAds&task=remote_ad$domain=agro-business.com.ua
+event=open&action=firebox_trackevent&box=$domain=bigkyiv.com.ua
+! >>>
+! :has(> ins.adsbygoogle)
+1kr.ua,animal.in.ua,bibliotech.com.ua,blogchain.com.ua,cikavopro.com,daytoday.ua,defence-ua.com,dev.ua,druzy.com.ua,dynamo.kiev.ua,esc.lviv.ua,gsminfo.com.ua,gurman.co.ua,ibuhgalter.net,interes-fakti.com,itechua.com,itsider.com.ua,learn-english.net.ua,life.kyiv.ua,meteo.ua,meteopost.com,mezha.net,mind.ua,mobanking.com.ua,monobankinfo.com.ua,moyaosvita.com.ua,museumkiev.org,mykniga.com.ua,napensii.ua,nikvesti.com,one.ua,osvita.ua,pingvin.pro,pogliad.ua,predmety.in.ua,protocol.ua,psm7.com,rayon.in.ua,sat.net.ua,sensatsiya.com,sharkus.top,slovoidilo.ua,sportnews.com.ua,synonimy.info,teg.com.ua,tribun.com.ua,tsikavi-fakty.com.ua,uagolos.com,uahistory.co,uman24.org.ua,vcf.vn.ua,vidhuk.ua,vidpoviday.com,wz.lviv.ua,yak-zrobyty.in.ua##div:has(> ins.adsbygoogle)
+! :has(> div > ins.adsbygoogle)
+forex.ua,marketer.ua,uman24.org.ua##div:has(> div > ins.adsbygoogle)
+! >>>
+032.ua,44.ua,048.ua,056.ua,057.ua,061.ua,62.ua,0312.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,0432.ua,0462.ua,0472.ua,0512.com.ua,0522.ua,0532.ua,0542.ua,0552.ua,0564.ua,0566.com.ua,0569.com.ua,0619.com.ua,0623.com.ua,0629.com.ua,0642.ua,0652.ua,0692.ua,3849.com.ua,04141.com.ua,04563.com.ua,4594.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,04868.com.ua,05136.com.ua,05161.com.ua,05366.com.ua,05447.com.ua,5692.com.ua,06153.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,6262.com.ua,6264.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,06452.com.ua##app-ads-teaser
+032.ua,44.ua,048.ua,056.ua,057.ua,061.ua,62.ua,0312.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,0432.ua,0462.ua,0472.ua,0512.com.ua,0522.ua,0532.ua,0542.ua,0552.ua,0564.ua,0566.com.ua,0569.com.ua,0619.com.ua,0623.com.ua,0629.com.ua,0642.ua,0652.ua,0692.ua,3849.com.ua,04141.com.ua,04563.com.ua,4594.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,04868.com.ua,05136.com.ua,05161.com.ua,05366.com.ua,05447.com.ua,5692.com.ua,06153.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,6262.com.ua,6264.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,06452.com.ua##app-shared-top-companies
+032.ua,44.ua,048.ua,056.ua,057.ua,061.ua,62.ua,0312.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,0432.ua,0462.ua,0472.ua,0512.com.ua,0522.ua,0532.ua,0542.ua,0552.ua,0564.ua,0566.com.ua,0569.com.ua,0619.com.ua,0623.com.ua,0629.com.ua,0642.ua,0652.ua,0692.ua,3849.com.ua,04141.com.ua,04563.com.ua,4594.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,04868.com.ua,05136.com.ua,05161.com.ua,05366.com.ua,05447.com.ua,5692.com.ua,06153.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,6262.com.ua,6264.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,06452.com.ua##app-shift-widget-banner
+032.ua,44.ua,048.ua,056.ua,057.ua,061.ua,62.ua,0312.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,0432.ua,0462.ua,0472.ua,0512.com.ua,0522.ua,0532.ua,0542.ua,0552.ua,0564.ua,0566.com.ua,0569.com.ua,0619.com.ua,0623.com.ua,0629.com.ua,0642.ua,0652.ua,0692.ua,3849.com.ua,04141.com.ua,04563.com.ua,4594.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,04868.com.ua,05136.com.ua,05161.com.ua,05366.com.ua,05447.com.ua,5692.com.ua,06153.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,6262.com.ua,6264.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,06452.com.ua##app-special-link
+032.ua,44.ua,048.ua,056.ua,057.ua,061.ua,62.ua,0312.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,0432.ua,0462.ua,0472.ua,0512.com.ua,0522.ua,0532.ua,0542.ua,0552.ua,0564.ua,0566.com.ua,0569.com.ua,0619.com.ua,0623.com.ua,0629.com.ua,0642.ua,0652.ua,0692.ua,3849.com.ua,04141.com.ua,04563.com.ua,4594.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,04868.com.ua,05136.com.ua,05161.com.ua,05366.com.ua,05447.com.ua,5692.com.ua,06153.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,6262.com.ua,6264.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,06452.com.ua##app-standalone-banners-place
+032.ua,44.ua,048.ua,056.ua,057.ua,061.ua,62.ua,0312.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,0432.ua,0462.ua,0472.ua,0512.com.ua,0522.ua,0532.ua,0542.ua,0552.ua,0564.ua,0566.com.ua,0569.com.ua,0619.com.ua,0623.com.ua,0629.com.ua,0642.ua,0652.ua,0692.ua,3849.com.ua,04141.com.ua,04563.com.ua,4594.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,04868.com.ua,05136.com.ua,05161.com.ua,05366.com.ua,05447.com.ua,5692.com.ua,06153.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,6262.com.ua,6264.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,06452.com.ua##app-stretching-banners-place-widget
+032.ua,44.ua,048.ua,056.ua,057.ua,061.ua,62.ua,0312.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,0432.ua,0462.ua,0472.ua,0512.com.ua,0522.ua,0532.ua,0542.ua,0552.ua,0564.ua,0566.com.ua,0569.com.ua,0619.com.ua,0623.com.ua,0629.com.ua,0642.ua,0652.ua,0692.ua,3849.com.ua,04141.com.ua,04563.com.ua,4594.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,04868.com.ua,05136.com.ua,05161.com.ua,05366.com.ua,05447.com.ua,5692.com.ua,06153.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,6262.com.ua,6264.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,06452.com.ua##app-widget-banner
+032.ua,44.ua,048.ua,056.ua,057.ua,061.ua,62.ua,0312.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,0432.ua,0462.ua,0472.ua,0512.com.ua,0522.ua,0532.ua,0542.ua,0552.ua,0564.ua,0566.com.ua,0569.com.ua,0619.com.ua,0623.com.ua,0629.com.ua,0642.ua,0652.ua,0692.ua,3849.com.ua,04141.com.ua,04563.com.ua,4594.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,04868.com.ua,05136.com.ua,05161.com.ua,05366.com.ua,05447.com.ua,5692.com.ua,06153.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,6262.com.ua,6264.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,06452.com.ua##article.article-card:has(> div > div > div > div.article-card__title--toaster:has-text(Партнерський матеріал))
+032.ua,44.ua,048.ua,056.ua,057.ua,061.ua,62.ua,0312.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,0432.ua,0462.ua,0472.ua,0512.com.ua,0522.ua,0532.ua,0542.ua,0552.ua,0564.ua,0566.com.ua,0569.com.ua,0619.com.ua,0623.com.ua,0629.com.ua,0642.ua,0652.ua,0692.ua,3849.com.ua,04141.com.ua,04563.com.ua,4594.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,04868.com.ua,05136.com.ua,05161.com.ua,05366.com.ua,05447.com.ua,5692.com.ua,06153.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,6262.com.ua,6264.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,06452.com.ua##div[class^="banner"]
+032.ua,44.ua,048.ua,056.ua,057.ua,061.ua,62.ua,0312.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,0432.ua,0462.ua,0472.ua,0512.com.ua,0522.ua,0532.ua,0542.ua,0552.ua,0564.ua,0566.com.ua,0569.com.ua,0619.com.ua,0623.com.ua,0629.com.ua,0642.ua,0652.ua,0692.ua,3849.com.ua,04141.com.ua,04563.com.ua,4594.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,04868.com.ua,05136.com.ua,05161.com.ua,05366.com.ua,05447.com.ua,5692.com.ua,06153.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,6262.com.ua,6264.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,06452.com.ua##div[data-current-banner-id]
+1plus1.ua##div.articleHeaderAdv
+1plus1.ua##div.banner-catfish
+1plus1.ua##div.banner-pmm
+1plus1.ua##div.banner-pmu
+1plus1.ua##div.google-intext
+1plus1.ua##div.idealMediaContainer
+1plus1.ua##div.news__items:style(max-width: unset !important)
+1plus1.ua##div.post__partners
+1plus1.ua##div[class^="sidebar-banners"]
+1plus1.video##div.playlist-player:style(max-width: 1155px !important)
+1plus1.video##div.playlist-short-content:style(min-height: unset !important)
+1plus1.video##div[class^="playlist-player-branding"]
+24tv.ua##app-adv-placeholder
+24tv.ua##app-custom-adv-label
+24tv.ua##app-default-publications:has(> h5 > a[href*="24tv.ua/partnerki_tag"])
+24tv.ua##app-main-page-adv-block
+24tv.ua##div.video-container:has(> app-adv-video-placeholder)
+24tv.ua##div.video-dv-wrapper
+24tv.ua##div[id^="adv"]
+24tv.ua##div#idealMediaWrapper
+2day.kh.ua###block-reklamnyybanner
+2ip.ua##a.nobanner
+2ip.ua##div[class^="hmi-"]:has(> a[href*="/?utm_source=2ip.ua&"])
+3m2.ua##div.widget.widget_elementor-library:has(> div > div > div > div > a[target="_blank"])
+3m2.ua##section:has(>div > div > div > div > div > a[target="_blank"])
+4mama.ua##.sb-popular:style(margin-top: 0 !important)
+4mama.ua##.sb-projects
+4mama.ua##.sidebar > div[style="height: 10px;"]
+4mama.ua##div.header-banner
+4mama.ua##div.header-special
+4mama.ua##div[class$="-banner"]
+4mama.ua##div[id^="adpartner-"]
+4mama.ua##div[id^="bn-"]
+4studio.com.ua###custom_html-5
+4studio.com.ua##div.partners_block
+5.ua##[data-type="_mgwidget"]
+5.ua##div[class^="banner"]:has(div[id^="div-gpt-ad-"])
+5.ua##div[class$="banner"]:has(div[id^="div-gpt-ad-"])
+5.ua##section.article-related + h2
+aggeek.net##p:has(> a[title="послуги"])
+agrarii-razom.com.ua##div[id^="ac-adv-block-"]
+agro-business.com.ua###pwebbox234
+agro-business.com.ua###sp-breadcrumb
+agro-business.com.ua##div.apm-container:has(script[src*="&task=remote_ad"])
+agro-business.com.ua##div.live__wallper
+agro-business.com.ua##div.remote_ads
+agronews.ua,agroreview.com##body:style(background-image: unset !important)
+agronews.ua##div[class*="banner"]
+agronews.ua##div[class^="baner-"]
+agronomy.com.ua###g-fullwidth:has(div.platform-content:nth-of-type(-n+4))
+agronomy.com.ua###g-header
+agronomy.com.ua###pwebbox272
+agronomy.com.ua##div.live__wallper
+agronomy.com.ua##div[class^="adv_"]
+agropolit.com##a.branding
+agropolit.com##div.header__banner-wrap
+agroportal.ua##.fixedBlock
+agroportal.ua##a[href^="/"][target="_blank"]
+agroreview.com##div.bnrs
+agroreview.com##div[class^="banner"]
+agroreview.com##div[id^="aw-ad-baner-"]
+agroter.com.ua##div.entry-content-wrap > a[target="blank"]
+agrotimes.ua##div.header__banner
+agrotimes.ua##div.widget:has(> div > div[id^="admixer_"])
+agroweek.com##main.site-main > div[style="margin-top: 20px;"]
+ain.ua##:is(main, div.article-content__widgets) > article.widget:has(ul.widget__header_tags > li > :is(a[href$="/promo/"], a[href$="/special/"]))
+ain.ua##div.article-content__widgets > article.widget:has(a.widget__header_author[href="/author/advbot/"])
+ain.ua##div.branding-top
+ain.ua##div[class^="adsense-"]
+akzent.zp.ua##div.standard_blog + div + div
+akzent.zp.ua##div#main > .vc_row:nth-of-type(2) > div.wpb_column:not(:has(figure > a[href$="facebook.com/71brigade"]))
+apk-inform.com##div.market-btn--advertising
+apk-inform.com##div[class$="-banner"]
+apostrophe.ua##.advertinline
+apostrophe.ua##.bnr
+apostrophe.ua##.newscomp
+apostrophe.ua##div.sunsite_actions[data-action="banners"]
+arguments.kyiv.ua,dailynews.kyiv.ua,elegantwoman.kyiv.ua,glamour.kyiv.ua,lady.kyiv.ua,medicalanswers.com.ua,news24.in.ua,novosti24.kyiv.ua,ua-novosti.info,ua-vestnik.com,useti.org.ua,woman24.kyiv.ua,womanlife.kyiv.ua,zhenskiy.kyiv.ua##.textwidget:has(> figure > a[rel="nofollow"])
+arguments.kyiv.ua,dailynews.kyiv.ua,elegantwoman.kyiv.ua,glamour.kyiv.ua,lady.kyiv.ua,medicalanswers.com.ua,news24.in.ua,novosti24.kyiv.ua,ua-novosti.info,ua-vestnik.com,useti.org.ua,woman24.kyiv.ua,womanlife.kyiv.ua,zhenskiy.kyiv.ua##.textwidget:has(script)
+arguments.kyiv.ua,dailynews.kyiv.ua,elegantwoman.kyiv.ua,glamour.kyiv.ua,lady.kyiv.ua,medicalanswers.com.ua,news24.in.ua,novosti24.kyiv.ua,ua-novosti.info,ua-vestnik.com,useti.org.ua,woman24.kyiv.ua,womanlife.kyiv.ua,zhenskiy.kyiv.ua##.widget_block:has(> figure > a[rel="nofollow"])
+arguments.kyiv.ua,dailynews.kyiv.ua,elegantwoman.kyiv.ua,glamour.kyiv.ua,lady.kyiv.ua,medicalanswers.com.ua,news24.in.ua,novosti24.kyiv.ua,ua-novosti.info,ua-vestnik.com,useti.org.ua,woman24.kyiv.ua,womanlife.kyiv.ua,zhenskiy.kyiv.ua##[data-elementor-post-type="elementor_library"]
+atn.ua##.ai_widget
+atn.ua##div.code-block:has(> div#ai-block)
+autocentre.ua##div.ads_aside
+autocentre.ua##div.sidebar_upper
+autocentre.ua##div[id*="-banner"]
+autoconsulting.com.ua##table:has(> tbody > tr > td.title:has-text(Лічильники))
+babel.ua##aside.c-subs-box.c-subs-social
+beauty.ua##.sb-partners
+beauty.ua##.sidebar > .sb-slider1
+beauty.ua##.sidebar > div[style^="margin-top:"]
+beauty.ua##div[class$="-banner"]
+beauty.ua##div[id^="adpartner-"]
+beauty.ua##div[id^="bn-"]
+bessarabia.ua##div.rekBlock
+bigkyiv.com.ua###turnkey-credit
+bigkyiv.com.ua##div:has(> div#banner-body)
+bigkyiv.com.ua##div.ads
+bigkyiv.com.ua##div[id^="banner-sidebar-"]
+bigkyiv.com.ua##div#banner-four-cols
+bihus.info##div.r-tram_wrap
+bild.ua##div:has(> div:is(.blockProjects,.blockPProjectBottom2))
+blackseanews.net##div.ad
+blik.ua##.sadse
+blitz.if.ua##.banner
+board.if.ua##noindex:has(div > ins.adsbygoogle)
+bon.ua##div.bottom-card-wrapper > div.banner
+bon.ua##div.container_banner
+bon.ua##noindex:has(> div > div.advert-banner)
+book-ye.com.ua##div.bb-left > div.banner-conatiner
+book-ye.com.ua##div.bb-right > div.banner-conatiner
+borgexpert.com##div.home-banner-mob
+borgexpert.com##div.widget-banner
+borgexpert.com##li.li-banner-mobile
+brokker.news##div.container-bn
+budport.com.ua##div.banner_bg
+budport.com.ua##div.tm-banner-slider
+budport.com.ua##header.page-head:style(height: unset !important)
+buhgalter.com.ua,buhgalter911.com##body.access *:style(filter: none !important)
+buhgalter.com.ua,buhgalter911.com##body.access div[id^="access-au"]
+buhgalter.com.ua,buhgalter911.com##body.access:style(overflow: auto !important; position: relative !important)
+buhgalter.com.ua,buhgalter911.com##div[data-ad="active"]
+buhgalter.com.ua##div.rec
+buhgalter.com.ua##div#top-line
+businessua.com###vedomosti_block:has(div[id^="phoenix"], div[id^="adpartner-"])
+businessua.com##aside.l-main-rightcol > br
+businessua.com##body:style(background-color: unset !important)
+businessua.com##div[data-sender="go2net"]
+businessua.com##div[id^="admixer_"]
+businessua.com##div[id^="adpartner-"]
+censor.net##.right-sidebar div[style^="width: 300px; "]
+censor.net##aside[role="complementary"]:has(> script[src^="//a4.censor.net/js/"])
+censor.net##div.container.d-print-none:has(script[src^="//a4.censor.net/js/"])
+censor.net##main[role="main"] > div.hw > div.left > aside:first-child
+champion.com.ua##[class$="_banner"]
+champion.com.ua##div.section_news_adv
+champion.com.ua##div[class*="_banner_"]
+champion.com.ua##div[class^="banner"]
+charivne.info##div[onload^="viewAds"]
+chasdiy.org##div.side-content-wrapper
+chasdiy.org##div.top-content-wrapper
+chasdiy.org##div[class*="__fanner"]
+chasdiy.org##div[class*="fanner__"]
+che.cn.ua##div.custom:has(> div > a[target="_blank"])
+che.cn.ua##div.ot-mod-outer:has(> div > h3 > span:has-text(Наші партнери))
+che.cn.ua##div.ot-mod-outer:has(div.bannergroup)
+chytomo.com##div[class^="banner"]
+cikavopro.com###adsense
+clarity-project.info##div.block-banner
+clarity-project.info##div.entity-header:style(margin-top: 5px !important)
+clarity-project.info##div.internal-banner-wrap
+cloudgaminghub.net.ua##div.banner-promotions-wrapper
+cloudgaminghub.net.ua##div.widget_media_image:has(figure.wp-block-image > a[href*="boosteroid.com/go/"])
+cloudgaminghub.net.ua##div.widget_media_image:has(figure.wp-block-image > a[href*="ukrline.com.ua/?ref="])
+cntime.cn.ua##div.banner
+comments.ua###atlanta
+comments.ua##div:has(> a[target="_blank"] > img[src*="comments.ua/adv_img/"])
+comments.ua##div.atlanta
+comments.ua##div.bot_r
+comments.ua##div.tops_r
+contentwriter.com.ua##div.side-banner
+contentwriter.com.ua##div.side-banner-carrier
+contentwriter.com.ua##div.side-banner-training
+crimezone.in.ua##div.page-rkl
+cripo.com.ua###custom_html-8
+cvnews.cv.ua##a:has(> img[class*="advert-box"])
+cvnews.cv.ua##div.row.top-post-box
+cvnews.cv.ua##hr.base-post-divider + a
+dailylviv.com##.rightBanner
+dailylviv.com##div[id^="google_banner"]
+dailynews.kyiv.ua,elegantwoman.kyiv.ua,glamour.kyiv.ua,medicalanswers.com.ua,ua-vestnik.com,useti.org.ua,woman24.kyiv.ua,zhenskiy.kyiv.ua##a:is([href*="kshop2.biz"],[href*="myblogshop.top"])
+day.kyiv.ua##div[class^="_ads-"]
+debaty.sumy.ua###advertisement
+deepstatemap.live##div.drawer-block:has(> div > a.drawer-partner)
+defence-ua.com##.share-news
+defence-ua.com##div.content > br:nth-of-type(-n+2)
+defence-ua.com##div.content > hr:nth-of-type(-n+2)
+defence-ua.com##div.news-sm-block.border-top-block.mt-280:style(margin-top: 0px !important; padding-top: 0px !important; border-top: unset !important)
+defence-ua.com##div[class^="banner"]
+defence-ua.com##section[class^="banner"]
+delo.ua###js-promo-placeholder
+delo.ua##a.s-content__subscribe
+delo.ua##div.c-support:has(> div > a[href*="&utm_medium=promo"])
+delo.ua##div[data-banner]
+delo.ua##div[data-sender="admixer"]
+dengi.ua##div.banner
+detector.media##div.banner_brend
+detector.media##div.md_banner_zone
+dev.ua##div.afterheader-widget
+dev.ua##div.article-section__currency-banner
+dev.ua##div.header-banner
+dev.ua##div.island:has(> div.island__body > div[data-sender="admixer"])
+dev.ua##div.partners-wrapper
+dev.ua##figure[data-article-global-incut-target="incut"]:has(div[data-sender="admixer"])
+dialog.ua##div.banner
+dialog.ua##div.news-content-ad
+dnipro-day.com,frankivsk-day.com,kharkiv-day.com,khmelnitsk-day.com,kyiv-day.com,lutsk-day.com,lviv-day.com,odesa-day.com,poltava-day.com,rivne-day.com,ternopil-day.com,ukr-day.com,uzhgorod-day.com,vinnitsa-day.com,zhytomyr-day.com##div:has(> a > img:is([alt*="baner"], [alt*="banner"], [src*="banner"]))
+dnipro-day.com,frankivsk-day.com,kharkiv-day.com,khmelnitsk-day.com,kyiv-day.com,lutsk-day.com,lviv-day.com,odesa-day.com,poltava-day.com,rivne-day.com,ternopil-day.com,ukr-day.com,uzhgorod-day.com,vinnitsa-day.com,zhytomyr-day.com##div.merimag-ad-section
+dnipro-day.com,frankivsk-day.com##div:has(> figure> a > img[src*="banner"])
+dou.ua##.promobar
+dou.ua###max-header-adv-id
+dou.ua###topinfo
+dou.ua##div.b-adv-events
+dou.ua##div.b-dou-vacancies
+dou.ua##div.b-sponsors
+dou.ua##div[class^="banner-"]
+dou.ua##li.mini-header:has(a[rel="nofollow"][target="_blank"])
+dovidka.biz.ua##div[class^="b-r b-r--"]
+dp.informator.ua##div[data-widget-id="201"] > div > a[href$="obmin.info?f=informator"]
+dp.informator.ua##div[data-widget-id="201"] > div > div > picture
+dsnews.ua##div:has(> div[data-banner])
+dsnews.ua##div.home-main-ad
+dsnews.ua##div[data-banner]
+dsnews.ua##div[id^="adpartner"]
+dsnews.ua##li.c-feed__list-item:has(> div > div > div[data-banner])
+dtkt.ua###trial-subscribe-widget
+dtkt.ua##div.box-banner
+dtkt.ua##div.dk-adsbygoogle
+dumka.media###right-specprojects-placeholder
+dumka.media##div.specprojects-widget
+dumskaya.net##div.hideprint
+dumskaya.net##div[style="background:#fff;"]:has(a.ad)
+dumskaya.net##div#tops
+dumskaya.net##nav.nav:style(padding-top: 0 !important)
+dumskaya.net##noindex
+dw.com##div.advertisement
+dynamo.kiev.ua###dynamo_interstitial
+dynamo.kiev.ua###dynamo_premium
+dynamo.kiev.ua###dynamo_premium_com
+dynamo.kiev.ua###js-preload-banner
+dynamo.kiev.ua##div.content-banner
+dynamo.kiev.ua##div[id="admixer_"]
+dynamo.kiev.ua##div#corpMagnet
+dyvys.info##.poster-place
+dyvys.info##.widget-poster
+dyvys.info###js__header-banner
+dyvys.info##div.page-section ~ section.page-section:nth-of-type(-n+2)
+edyna.media##div.partner-articles
+edyna.media##div.sb__section:has(> div.sb-partners)
+edyna.media##div[class$="-banner"]
+edyna.media##div[id^="adpartner-"]
+ek.ua##div:has(> a[href*="Nadavi_banner"])
+ek.ua##div.banner-topline
+ek.ua##div.bot-brand
+elevatorist.com##a.branding_link
+elitexpert.ua##.leader-wrap-out
+elle.ua##div.ad_300x600
+elle.ua##div.ad_article > hr
+elle.ua##div.ad_top
+elle.ua##div.reklama
+elle.ua##div.tizers
+eneyida.tv##div.ad_subcontent
+enkorr.ua##div.baner-wrapp
+enovosty.com##div.asp-widget-ads
+enovosty.com##div.banner-in-news
+enovosty.com##div[id^="admixer_"]
+epochtimes.com.ua##aside:has(> iframe[src$="/sinoptik.html"])
+epravda.com.ua,eurointegration.com.ua,pravda.com.ua##[class$="_banner"]
+epravda.com.ua,eurointegration.com.ua,pravda.com.ua##div[class^="advtext"]
+epravda.com.ua,eurointegration.com.ua,pravda.com.ua##div[class^="advtext"]:remove()
+epravda.com.ua,pravda.com.ua##div.article_news:has(a:has-text(PROMOTED))
+epravda.com.ua,pravda.com.ua##div.article_news:has(a:has-text(АНОНС))
+epravda.com.ua,pravda.com.ua##div.article_news:has(a:has-text(СПЕЦПРОЄКТ))
+epravda.com.ua,pravda.com.ua##div[class*="adv_"]
+epravda.com.ua,pravda.com.ua##div[class*="banner_"]
+epravda.com.ua##a[href*="&utm_medium=banner"][target="_blank"]
+epravda.com.ua##div.article_advertising
+epravda.com.ua##div.article.article_story_grid:has(> div > div > div > span.article_section_adv)
+epravda.com.ua##div.article.article_story_grid:has(> div > div > span.article_section_adv)
+epravda.com.ua##div.section_topic.section_topic_adv
+esc.lviv.ua##div.jeg_ad
+espreso.tv##div.news-tape-item:has(div.mark-block:has-text(Партнерський матеріал))
+eurofootball.com.ua##div.banner
+eurointegration.com.ua,pravda.com.ua##[class$="-banner"]
+eurointegration.com.ua###footer:style(margin-bottom: unset !important)
+eurointegration.com.ua##a[href="https://www.ukr.net/"]
+eurointegration.com.ua##header > div.layout:style(margin-top: unset !important)
+euromaidanpress.com##div.code-block:has(div[id^="admixer-"])
+euromaidanpress.com##div.kompreno
+exo.in.ua##div.right > div:first-of-type
+expert.com.ua##div:has(> a[target="_blank"] > img[src*="/images/referral/"])
+expert.com.ua##div:has(> div > div.wpb_wrapper > div > a[target="_blank"] > img[src*="_banner-"])
+expert.com.ua##div.nadavi-widget
+expres.online##div.advertisement
+factor.academy##.get_html_banner_for_category
+fakty.com.ua##div.hide-mobile:has(div.adaptive-iframe-wrapper[style="background: black;"])
+fakty.com.ua##div.pip-video-wrapper
+fakty.com.ua##div[class^="promo-layer"]
+fakty.ua##div:has(> span:has-text(Новини партнерів))
+fakty.ua##div[class*="banner_"]
+fbc.biz.ua##div.baner
+fbc.biz.ua##div.main_header_bottom + a[target="_blank"]
+fbc.biz.ua##div.sidebar > a[target="_blank"]
+fbc.biz.ua##div.sidebar_list_item:has(> a[target="_blank"][href*="?utm_source=banner_"])
+fco.com.ua##div.ads-block-top
+finance.ua##[data-vr-zone="block featured product list"]
+finance.ua##[data-vr-zone="block special projects list"]
+finance.ua###sticky-wrapper:has(div[id^="div-gpt-ad-"])
+finance.ua##div.bottom_banner
+finance.ua##div.minfin-banner
+finance.ua##div[class*="-commercial-section"]
+finance.ua##div[class^="Advertising"]
+finance.ua##div[id^="banner-zone"]
+finance.ua##td.h-adv
+firtka.if.ua##[class*="advert"]
+flatfy.ua,lun.ua##div.DonateBanner
+flatfy.ua,lun.ua##div.feed-layout__item-holder:has(button[data-event-action="new_building_ads"])
+flatfy.ua,lun.ua##div.feed-layout__item-holder:has(div.bird-select-advertisement)
+focus.ua##div.o-block
+focus.ua##div.u-d-h-600:has(div[id*="ScriptRoot"])
+focus.ua##div[data-ad-title]
+football-ukraine.com##div.view:has-text(РЕКЛАМА)
+football-ukraine.com##div[class$="-ad"]
+football.ua##.banner ~ .separator
+football.ua##[class$="-banner"]
+football.ua##div[class^="banner"]
+football.ua##div[id^="zone_"]
+football24.ua##.betking-insert-block
+football24.ua##.legal
+football24.ua##[class*="adv_"]
+football24.ua##[class*="adv-"]
+football24.ua##[id*="AdvWrapper"]
+football24.ua##a[rel*="sponsored"]
+football24.ua##app-external-content:has(> app-page-block-card > div[id^="adv-"])
+football24.ua##app-ideal-media-between-news
+football24.ua##app-main-page-adv-block
+football24.ua##app-mobile-branding
+football24.ua##app-simple-membrana-adv-block
+football24.ua##app-video-adv-block
+football24.ua##aside + p:has(> a.img-wrapping-link[target="_blank"])
+football24.ua##aside + p:has(> img)
+football24.ua##aside.adv-insert + div.media_embed
+football24.ua##aside.adv-insert + p:empty + div.responsive-embed
+football24.ua##aside.adv-insert + p:has(img)
+football24.ua##div.mobileBrandingPlace
+football24.ua##div[data-injection-type="LEGAL_SMALL"]
+football24.ua##div[id^="between-wrapper-"]:has(> div > div > div.bookmakers-header)
+football24.ua##div[id^="desktopBranding"]
+football24.ua##div[id^="zone_"]
+football24.ua##div[style="min-height: 600px;"]:has(div[id^="div-gpt-ad-"])
+football24.ua##p:has(> a[href^="https://tds.favbet.ua/"][target="_blank"])
+football24.ua##p:has(> a[rel*="sponsored"][target="_blank"] > strong)
+football24.ua##p:has(> strong > a[rel*="sponsored"][target="_blank"])
+football24.ua##ul.news-list > li:has(> article > a > img[alt^="Favbet × Spinner"])
+footballhub.ua##div[class^="ads-container"]
+footballtransfer.com.ua##div.news > center:has(> a[target="_blank"])
+forbes.ua##article:has(span.c-post-author__link:has-text(Партнерський матеріал))
+forbes.ua##div.c-make-subscription-magazine-card
+forbes.ua##div.c-post-additional:has(> div > div > div.c-magazine)
+forbes.ua##div.c-post-subscribe
+forbes.ua##div.l-container.u-mb:has(> div.c-magazine)
+forbes.ua##div[id^="adpartner-"]
+founder.ua##div.boxWidgetBanner
+gagadget.com##.ads
+gagadget.com##.body-pt_toplink:style(padding-top: 80px !important)
+gagadget.com##div.col-sm-6.col-md-12 > div.l-container:has(> div > div > div > div[id^="gagadget_sidebar_premium"])
+gagadget.com##div.l-container:has(> div > div > div[data-gpt-index])
+gagadget.com##div.l-container:has(> div > div.friends-holder)
+gagadget.com##div.toplink-container
+gagadget.com##div[class^="row-ban-"]
+gagadget.com##li.js-r-menu-item_friends
+galinfo.com.ua##[id^="bannplace"]
+galinfo.com.ua##[id^="candyplace"]
+galinfo.com.ua##span.i728
+galka.if.ua##div.widget:has(> section.baner-widget)
+gazeta-misto.te.ua###custom_html-5
+gazeta-misto.te.ua##div.jeg_ad
+gazeta-misto.te.ua##div.widget_jnews_module_element_ads
+gazeta.ua##.informer
+gazetapo.lviv.ua###site:style(margin-top: unset !important)
+gazetapo.lviv.ua##div.topbar-wrap
+gazetapo.lviv.ua##div.widget_custom_html:has(> div > a[target="_blank"])
+gecid.com##.content_top_banner
+gecid.com###bottom_branding
+gecid.com##body:remove-attr(onclick)
+gecid.com##body:style(background-image: unset !important; background-color: transparent !important; cursor: unset !important)
+gecid.com##div[class^="banner_"]
+gk-press.if.ua##.widget_media_image
+gk-press.if.ua###left-sidebar > .widget_text
+gk-press.if.ua##div[style="text-align: center"] > [href][target="_blank"]
+glamour.kyiv.ua##div.textwidget:has(a[href*="myblogshop.top"][rel="nofollow"])
+glamour.kyiv.ua##div.textwidget:has(script)
+glavcom.ua##[data-action="banners"]
+glavcom.ua##div[class^="banner"]
+glavnoe.in.ua##a[href="/gambling"]
+glavnoe.in.ua##a[href="/gambling"] + div
+glavred.info##div:has(> div.bnr-block__ad + div[data-type="bnr"])
+glavred.info##div.light-block:has(> div.bnr-block__bnr)
+glavred.info##div.main-partners
+glavred.info##div.partner-news
+glavred.info##div[class*="bnr-block"]
+glavred.net##div:has(> div.bnr-block__ad + div[data-type="bnr"])
+glavred.net##div.light-block:has(> div.bnr-block__bnr)
+glavred.net##div.main-partners
+glavred.net##div.partner-news
+glavred.net##div[class*="bnr-block"]
+glianec.com#?##col-left > div.contest-bl:has(> h4:has-text(/новин/i))
+glianec.com#?##col-right > div.bl-middle2:has(> h4 >:has-text(/новини|додати|погода|гороскоп/i))
+glianec.com##div._reachbanner_ + br + b
+gloss.ua##div:has(> div.card > div > div > a > h4 > span.mark-ad)
+goloskarpat.info##aside:has(> aside > i.fa-rectangle-ad)
+gordonua.com##div[class^="advertising"]
+gordonua.com##div[data-action="banners"]
+gosta.media##div.crypto-block
+gosta.media##div.gosta-ads
+gosta.media##div[class^="ads-banner-"]
+greenforest.com.ua##div.banner-place
+gsminfo.com.ua###text-html-widget-2
+gsminfo.com.ua##div.theiaStickySidebar:has(> div > div > ins.adsbygoogle)
+guide.in.ua##div[class^="adsbygoogle-"]
+happymonday.ua##a[style="z-index: 0; position: fixed; top: 0px; left: 0px; width: 100%; height: 100%;"]
+happymonday.ua##body:style(background-image: none !important; padding-top: 0 !important;)
+happymonday.ua##div.adv
+happymonday.ua##div.attn_block
+happymonday.ua##div.top-banner
+healthinfo.ua##div.abox
+hi.dn.ua###section-id-1496826235107
+hi.dn.ua###sp-top-banners
+hi.dn.ua###sppb-addon-wrapper-1496985206652
+highload.tech,highload.today##[class^="partners"]
+highload.tech,highload.today##aside.banner-agency
+highload.tech,highload.today##div:has(> img[src*="/images/banners/"])
+highload.tech,highload.today##div.content-inner > aside[data-nosnippet=""]
+highload.tech,highload.today##div.mobile-hide:not(:has(> a[href*="/tretya-shturmova-ogoloshuye-zbir-"]))
+highload.tech,highload.today##div.mobile-show:not(:has(> a[href*="/tretya-shturmova-ogoloshuye-zbir-"]))
+highload.tech,highload.today##div.post-content > div > div.text-center-block:has(> div.widget-spec-projects)
+highload.tech,highload.today##div.widget-spec-projects
+highload.tech,highload.today##div[class^="course-widget-"]
+highload.tech,highload.today##div[id^="div-gpt-ad-"]
+highload.tech,highload.today##p.intro[style*="background: linear-gradient"]
+hotline.ua##div.banner-advertising
+hrinchenko.com##div.green_add
+hrinchenko.com##div[class^="adsense_"]
+hromadske.radio##[class$="-banner"]
+hromadske.radio##div.banner-block
+hromadske.radio##div.banner-block-mb
+hromadske.radio##div[class^="ModalBanner"]
+hromadske.ua##section.c-news-section:has(h2.c-heading__title:has-text(Партнерські матеріали))
+hurtom.com##div.partners
+hvylya.net##div.subscription-under-article
+i.ua##.baner
+i.ua##.clear.logo_container
+i.ua##.news_premium_item
+i.ua##.partner_links
+i.ua###Premium
+ibuhgalter.net##div.bottom-banner
+ibuhgalter.net##div.inside_banner
+ibuhgalter.net##div.sidenav_banner > noindex
+ictv.ua##div.partner-news
+ifnews.org.ua##a:has(> img[class*="advert-box"])
+ifnews.org.ua##div:has(> a[target="_blank"] > img[src*="/assets/advert/"])
+ifnews.org.ua##div.row.top-post-box
+ifnews.org.ua##hr.base-post-divider + a
+ilenta.com##div:has(> img[alt="Ads"])
+ilenta.com##div.nadavi-widget
+imena.ua##section.widget:has(img[src$="banner_300x300.jpg"])
+incrypted.com##.top-banner-airdrops
+incrypted.com##div[class^="top-banner-"]
+incrypted.com##section.widget_text:has(> div > div.incrypted-banner)
+infocar.ua###brandlink
+infocar.ua###contentbg:style(margin-top: 35px !important)
+infocar.ua###premban
+infocar.ua###totalbg:style(background-image: unset !important)
+infocar.ua###vipbottombanner
+infoit.com.ua##aside.widget:has(> center > ins.adsbygoogle)
+inforesist.org##.advert
+inforesist.org##.dw_focus_widget_news_ticker
+inforesist.org##[class^="partners"]
+informator.ua##div:has(> script[src*="/js/frontend/ad-loaders/"])
+inkorr.com##div.vertical__banner
+inkorr.com##div.vertical__banner + p
+inshe.tv##div.jeg_ad
+inter.ua##div.clear_40:empty
+interes-fakti.com##div:has(> p > ins.adsbygoogle)
+interfax.com.ua##div.ad
+interfax.com.ua##div.ads
+internetua.com##div.article-widget-section:has(div.MIXADVERT_NET)
+internetua.com##div.banner
+internetua.com##div.banner2
+internetua.com##div.left-ban
+internetua.com##div.top-ban
+internetua.com##div[id^="adex-jsunit-"]
+internetua.com##head > style:empty:style(all: inherit !important)
+inventure.com.ua###advertising
+istpravda.com.ua##[class$="_banner"]
+istpravda.com.ua##[class$="-banner"]
+it-rating.ua##.rowBan
+it-rating.ua##a.stickybl
+itc.ua##.banner-agency
+itc.ua##[class^="partners"]
+itc.ua##[data-course]
+itc.ua##a:has(> img.vote-image)
+itc.ua##body.single-post > div > section > div > div > aside > ul > li.commented-posts-widget:style(margin-top: unset !important; padding-top: unset !important)
+itc.ua##div:has(> a[id^="web3-link"] > img)
+itc.ua##div.about-noa:has(> a[href$="/vidklyuchyty-reklamu/"])
+itc.ua##div.carousel-block:has(a:has-text(Огляди партнерів))
+itc.ua##div.featured-in-new > div.row
+itc.ua##div.featured-statti:has(a.oglyadi-partneriv)
+itc.ua##div.hidden-sm:has(div[id*="-banner-"])
+itc.ua##div.hidden-sm:has(img[src*="/images/banners/"])
+itc.ua##div.jobs-vacancy
+itc.ua##div.popup-bottom:has(script)
+itc.ua##div.post-txt > aside:has(> div.partners)
+itc.ua##div.post-txt > aside[data-nosnippet=""]
+itc.ua##div.post-txt > p:has(> a > img[src*="/images/banners/"])
+itc.ua##div.post-txt > p.intro:has(> a[href$="-kryptobum-2025/"])
+itc.ua##div.post-txt > p.intro:has(> a[href$="/?r=zcA3y4iWZOb"])
+itc.ua##div.post.block-in-loop.category-partnerskij-proekt
+itc.ua##div.sponsor
+itc.ua##div.visible-sm:has(div[id*="-banner-"])
+itc.ua##div.widget-spec-projects
+itc.ua##div[class*="widget-partners-blogs"]
+itc.ua##div[class^="hidden-sm"]
+itc.ua##div[class^="visible-sm"]
+itc.ua##li.widget-container:has(.jobs-vacancy)
+itc.ua##li.widget-container:has(.partner-blog)
+itc.ua##li.widget-sticky:has(div[id^="div-gpt-ad-"])
+itc.ua##li[class*="widget_execphp"]
+itc.ua##li[id^="partner-posts"]
+itechua.com##div.td_block_wrap:has(> div > p > span:has-text(Реклама))
+itnet.com.ua###reply-title
+itsider.com.ua##div.xjo:has(> div[data-type="custom_code"])
+itvmg.com##a.info[target="_blank"]
+itvua.tv##.adwrapper
+itvua.tv##[class*="banner"]
+ivona.ua##div.col-sm-6:has(span:has-text(Реклама))
+ivona.ua##div[class^="banner"]
+ivona.ua##div[id^="zone_"]
+kagarlyk.city##div.mc-banner-placeholder
+kagarlyk.city##div.mc-top-banner
+kg.ua##a > img[src^="/sites/default/files/inline/"]
+kg.ua##img[src^="/sites/default/files/inline/"]
+kino-butterfly.com.ua###partners
+kino-butterfly.com.ua##div:has(> a > img[src^="/uimgs/banners/"])
+kinoafisha.ua##a.link-main-image-wrap.fixed
+kinoafisha.ua##body.with-image:style(padding-top: 20px !important)
+kinoafisha.ua##div.banner
+kinoafisha.ua##div[class^="adpartner-"]
+kinoafisha.ua##div[class^="promo"]
+kinofilms.ua###KFheader-adtop
+kinofilms.ua###sitewrap:style(background-image: unset !important; background-color: unset !important)
+kinofilms.ua##a:has(> img.brandtopimg)
+kinofilms.ua##aside:has(> div#banner)
+kinofilms.ua##aside:has(> ins.adsbygoogle)
+kinofilms.ua##div[data-sender="admixer"]
+kinofilms.ua##iframe[title="FPV"]
+ko.com.ua##a[href$="oki.com/ua/printing"]
+ko.com.ua##body > a[target="_blank"][style*="height: 100%"]
+ko.com.ua##body:style(background-image: unset !important)
+ko.com.ua##div.content > p:has(> strong > a[style="color: #d00;"])
+ko.com.ua##div.gbg > center:has(> a[target="_blank"] > img[src^="/files/region_banners/"])
+ko.com.ua##div.gbg:style(top: unset !important)
+ko.com.ua##div.pad + p
+ko.com.ua##div.pad:has(> ul.sponsors)
+ko.com.ua##table.container > tbody > tr > td.left-column
+ko.com.ua##table.container > tbody > tr > td.right-column
+ko.com.ua##td.layout_right_column > p:has(> a[target="_blank"] > img)
+kolobok.ua,tv.ua##div.row:has(> div > div + script)
+kolobok.ua,tv.ua##div.row:has(> div > div.premium-banner)
+kolobok.ua,tv.ua##div.row:has(> div > iframe)
+kolobok.ua,tv.ua##div.row:has(> div > script)
+komersant.info##div.banner
+komersant.info##div.wrapper:has(> p > a[id^="banner-"])
+konkurent.ua##div[class^="banner"]
+konkurent.ua##div[class^="bookmaker"]
+korrespondent.net##.article:has(em.advertising)
+korrespondent.net##.unit-side-informer
+korrespondent.net##[class$="-banner"]
+korusno-znatu.in.ua##header#masthead > div.container
+kosht.media###block-19
+kp.ua##[class*="banner"]
+kp.ua##[data-action="banners"]
+krymr.com##div.media-block-wrap:has(h2:has-text(НОВИНИ ПАРТНЕРІВ))
+krymr.com##div.slide-in-wg
+krymr.com##div.wsw__embed:has(div.promo)
+ktc.ua##div.decor-banner:has(a[href*="ktc.ua/edilo__"])
+kurs.com.ua###catfishWrap
+kurs.com.ua##div:not(div#bottomWrap).advertising
+kyiv-day.com##div.merimag-widget-container:has(> div > div > script[src*="pagead2.googlesyndication.com"])
+kyiv24.news##.site-header:style(top: 0 !important)
+kyiv24.news##div.main-wrapper:style(margin-top: 0 !important)
+kyiv24.news##div[class$="-adv-item"]
+kyiv24.news##div[id*="banner-"]
+kyiv24.news##section.google-news
+kyivdictionary.com##div.grafiati-link
+kyivindependent.com###springcompaing-popup
+kyivindependent.com##div.bottomPopupBanner
+kyivindependent.com##iframe[data-engage-slug^="popupjoinus"]
+kyivmaps.com##div[class^="section-google"]
+kyivpost.com##div.col-xl-2.d-xl-block:has(> a > img[alt="Kador Group"])
+kyivpost.com##div.section-title:has-text(Sponsored content)
+kyivpost.com##div.section-wrapper:has(> div > a:has-text(Спонсорований контент))
+kyivpost.com##div[class^="ad-wrapper"]
+latifundist.com##a.branding_link
+latifundist.com##div:has(> div.rcl-label + div[id^="div-gpt-ad-"])
+latifundist.com##div.sidebar_slide_block:has(> div > div[id^="div-gpt-ad-"])
+lb.ua##[class^="adv-banner"]
+lb.ua##div.cookie-info
+lb.ua##div.layout-anons
+ldaily.ua##.partners-section
+ldaily.ua##div.magazine-banner
+liga.net###addBlockModal
+liga.net##a.social-widget
+liga.net##a[class^="top-banner"]
+liga.net##article.is-partners
+liga.net##div.ad
+liga.net##div.article-footer__widget.b-blocks
+liga.net##div.article-footer__widget.b-subs
+liga.net##div.banner
+liga.net##div.remp-banner
+liga.net##div.section-default__col--right-sidebar:has(> div > div.ad)
+ligazakon.net##div.banner_placeholder
+ligazakon.net##div.item_withrekl
+ligazakon.net##div.promoblock
+ligazakon.net##div.rekl_block
+ligazakon.net##div.texts
+ligazakon.net##section.actualsinglepage_promo_product
+ligazakon.net##section.jurist_firm_sidebar_block
+ligazakon.net##section.promo_block_placeholder
+list.in.ua##div[class*="js-banners-"]
+lvivport.com##div.adlinks
+lvivport.com##div.topbanner
+lvivport.com##div[class^="categoryad"]
+lvnews.org.ua##a:has(> img[class*="advert-box"])
+lvnews.org.ua##div.row.top-post-box
+lvnews.org.ua##hr.base-post-divider + a
+malimista.in.ua##div.elementor-widget:has(h2 > span:has-text(Новини України))
+malimista.in.ua##div.elementor-widget:has(h3,h4 > span:has-text(Новини Партнерів))
+malimista.in.ua##div.elementor-widget:has(h4 > span:has-text(Матеріали Спонсорів))
+malimista.in.ua##div.elementor-widget:has(h4 > span:has-text(Матеріали Спонсорів)) + div.elementor-widget-foxiz-list-small-2
+malimista.in.ua##div.sidebar-inner > div:nth-child(-n+3):nth-child(n+2)
+malimista.in.ua##div.sidebar-inner > div:nth-child(n+5)
+malimista.in.ua##div[data-elementor-type="wp-post"]:has(> section > div > div > div > div[data-widget_type="foxiz-ad-script.default"])
+malimista.in.ua##div[data-widget_type^="foxiz-ad-"]
+malimista.in.ua##div[data-widget_type^="foxiz-banner"]
+mama-tato.com.ua##div.mt-friends
+maximum.fm###mobileBrandingPlace
+maximum.fm##div.adv-container
+maximum.fm##div.partner-recomendation
+mc.today##[data-coursestyle]
+mc.today##article[data-io-article-url] > div.text-center-block:has(> div.widget-spec-projects)
+mc.today##div.company-slider
+mc.today##div.lenta-item:has(> span.cat-label > a[href$="/category/spetsproyekti/"])
+mc.today##div.mobile-hide:not(.widget-popular, .widget-popular-title)
+mc.today##div.widget-vacancy
+medicina.ua##div.aside-context > div.item:has(> a[href^="/adv.php?id="])
+medicina.ua##div[class^="brand_"]
+medicina.ua##noindex:has(> div[class^="banner-"])
+medplatforma.com.ua##a[href*="/?utm_source=medplatforma.com.ua"]
+medplatforma.com.ua##div.action:has(> p > a[href*="&utm_medium=referral"])
+medplatforma.com.ua##p > a[href*="&utm_medium=referral"]
+meta.ua##[class^="banner"]
+meta.ua##[class^="bookmaker"]
+meta.ua###meta_banner_center
+meta.ua##div.banner-zone
+meta.ua##div.main__banner-bottom
+meta.ua##div.sidebar__ads
+meta.ua##div.subscriptions
+meteofor.com.ua##div.placeholder.h1:has(div[id^="div-gpt-ad-"])
+meteofor.com.ua##section.section-media:has(div[id^="div-gpt-ad-"])
+meteofor.com.ua##section.section-rss
+meteoprog.com##div[id^="mp_banner_"]
+mezha.media,mezha.ua##.block-novyny-partneriv
+mezha.media,mezha.ua##.section_article_adv
+mezha.media,mezha.ua##body > div:has(> a[href*="&utm_medium=branding&utm_campaign="])
+mezha.media,mezha.ua##body > div:has(> a[target="_blank"] > picture)
+mezha.media,mezha.ua##div:has(> a.banner-link)
+mezha.media,mezha.ua##div.article_story_list:has(> div > div > div > a > span.article_label_adv)
+mezha.media,mezha.ua##div.news-item:has(a[rel="author"]:has-text(Promoted))
+mezha.media,mezha.ua##div.section_articles_list_wrapper > div.section_topic_b:has(> div > h3 > a[href$="/special-project/"])
+mezha.media,mezha.ua##div.section_news_adv
+mil.in.ua##div.ads
+mind.ua###promo-catfish
+mind.ua##div.block_content.block_mind_brand:has(> a.brand__info)
+mind.ua##div.layout_content:style(margin-top: 50px !important)
+mind.ua##div.section_link_partner_parent
+mind.ua##div[class*="_banner"]
+mind.ua##div[class^="b-info-"]:has(> a.b-marker[href$="/ad"])
+mind.ua##div[class^="b-info-"]:has(> div > a.b-marker[href$="/ad"])
+mind.ua##h2.b-info-block__title:style(padding-top: 10px !important)
+minfin.com.ua##.mfz-post:has([data-link="rubric"]:has-text(Промо))
+minfin.com.ua##[class*="banner"]
+minfin.com.ua###special-product-offer
+minfin.com.ua##div.aside-pull-right-block:has(> div[id^="premium-"])
+minfin.com.ua##div.c-content-bn-slot-content
+minfin.com.ua##div[data-bn-slot]
+minfin.com.ua##section.special-offers
+miyklas.com.ua##div.sc-wrap
+mmr.net.ua##div.code-block:has(script)
+moviegram.com.ua##div.elementor-element:has(> div > p > a[href="mailto:redaction@moviegram.com.ua"])
+moviegram.com.ua##section.elementor-section:has(> div > div > div > div.elementor-widget-wp-widget-advads_ad_widget)
+mydim.ua##div.e-left-banners
+mydim.ua##div.e-right-banners
+mykharkov.info##.promotion_link
+mykharkov.info###text-4
+mykharkov.info##div.sidebar-block.news-companies
+nachasi.com##div.sticky-zone:has-text(Блоги компаній)
+nachasi.com##div.style_poster__MF3pg:has(.style_content__3CPKg)
+napensii.ua##div.code-block:has(> div > center > a[href*="peredplata.ukrposhta.ua/index.php?"])
+napensii.ua##div[class*="td-a-rec-id-"]
+nauka.ua##div.banner-vertical
+nauka.ua##div.banner-wrapper
+newsroom.kh.ua##div.related-posts + script + div
+newsroom.kh.ua##div.sidebar-widget:has(> a[target="_blank"])
+nezhatin.com.ua###text-4
+nezhatin.com.ua##aside:has(> div > div.reklammma)
+nezhatin.com.ua##aside.widget_text:has(> div.textwidget > p > img.aligncenter)
+nezhatin.com.ua##div.entry-content > p:empty
+nezhatin.com.ua##div.entry-content > p:has(> img.size-full.aligncenter)
+nezhatin.com.ua##div.entry-content > p:has(ins.adsbygoogle)
+nikopolnews.net###post-area > div:has(> p.im > a[target="_blank"])
+nikopolnews.net###sidebar-wrap > div:is(.side-widget, .widget_text):has(h4 > span:has-text(/партнерів|реклама|Новини України/i))
+nikopolnews.net##div[class^="ai-viewport-"]:has(> div > a[target="_blank"])
+nikvesti.com##div.desc-read-more-adv
+nikvesti.com##li:has(ins.adsbygoogle)
+novadoba.com.ua###adsense
+novadoba.com.ua##div[class*="advertising-block"]
+novadoba.com.ua##section:has(a[title="Реклама"])
+novosti-n.org##div[class*="banner"]
+novy.tv##div.ads-catfish-container
+novy.tv##div.ads-sidebar
+novy.tv##div#sticky-ads
+novynarnia.com##.border-shadow:style(-webkit-box-shadow: unset !important; box-shadow: unset !important)
+novynarnia.com##div:has(> div#mt_promo_wghot)
+novyny.live##div.adv-sidebars
+novyny.live##div.section-charter_promo
+novyny.pro###idealmedia
+novyny.pro##div.adv
+novyny.pro##div.banner_container
+noworries.news##.header-baner
+noworries.news##div.advertising-box
+nv.ua##[data-type="advertising"]
+nv.ua##body.branding:style(padding-top: 20px !important)
+nv.ua##div:is(.feed-item, .row-result):has(div.spec-label:has-text(/Новини компаній|PR|Реклама|Партнерський проєкт|Позиція/i))
+nv.ua##div.ad_wrapper
+nv.ua##div.ad-wrapper
+nv.ua##div.feed-item:has(> div + a[href*="&utm_campaign=promosite"])
+nv.ua##div.remp-banner
+oboz.ua,obozrevatel.com##.banner
+oboz.ua,obozrevatel.com##.googleBanner
+oboz.ua,obozrevatel.com##.headerBiding
+oboz.ua,obozrevatel.com##.videoOfDay
+oboz.ua,obozrevatel.com##aside.asideBanner.--left
+oboz.ua,obozrevatel.com##aside.asideBanner.--right
+oboz.ua,obozrevatel.com##aside.headerBiding:has(div[class*="_970"])
+oboz.ua,obozrevatel.com##div.recommendation
+oboz.ua,obozrevatel.com##div[id^="carouselLast-slide"]:has(article.newsImg > div.banner)
+oboz.ua,obozrevatel.com##div[id^="carouselmostViewed-slide"]:has(article.newsImg > div.banner)
+obyava.ua##div.classified-top-banner
+obyava.ua##div.list-header-banner
+obyava.ua##div.other-classifieds-banner
+odessa-life.od.ua##div.code-block
+odessa-life.od.ua##div[class*="adrotate"]
+okino.ua##div:has(> div.bl-item > script)
+okino.ua##div.mt20
+okino.ua##div[id^="okino_premium"]
+okino.ua##div#js-preload-banner
+okino.ua##div#okino_interstitial
+opendatabot.ua##aside#odb-open-in-app
+opentalk.org.ua##div:has(> div.ad56)
+oplatforma.com.ua##p:has(> a[href*="?utm_source=oplatforma.com.ua"] > img)
+orakul.com##div.ad-header-place
+orakul.com##head > iframe[name^="_m"]:remove()
+ostro.org##div.page-wrapper.hide-mob:has(div.container.page-container)
+ostro.org##div.press-reliz
+ostro.org##div[class^="banner-"]
+ostro.org##div[id^="banner-"]
+osvita.ua##div.artbanner
+osvita.ua##div.article__advertising
+osvita.ua##div.article__baners-group
+osvita.ua##div.banners-groups
+osvita.ua##div.blosk-advertising-google
+osvita.ua##div[class^="baners-"]
+osvita.ua##div[data-sender="admixer"]
+osvita.ua##li.adv
+overclockers.ua##div[class^="ad_slot"]
+parta.com.ua##div:has(> a[href$="&utm_campaign=parta"][target="_blank"])
+parta.com.ua##div[style^="border:1px solid "]:has(img[src^="/edu_image/"])
+patient-docs.com###sidebar_banner
+photo-lviv.in.ua##:is(div.td-ss-main-sidebar, div.vc_widget_sidebar) > :is([id^="media_image-"],[id^="custom_html-"])
+pidruchnyk.com.ua###sidebar
+pidruchnyk.com.ua##div[id^="admixer_"] + script
+pigua.info##div:has(> a >img[src$=".gif"])
+pigua.info##div.sponsors-warehouse
+pingvin.pro##div.col-lg-4:has(> div > div > ins.adsbygoogle)
+pingvin.pro##div.col-lg-4.col-md-6:has(> div.card > div.card-body > a[href$="/category/blogy/offers"])
+pisni.ua##div.header-banner
+playboy.ua##li.menu_item:has(> a[href$="/casino"])
+players.com.ua##a[class*="banner-"]
+players.com.ua##img[class*="banner-"]
+playua.net##div.head-ad_vert
+playua.net##div[class*="-advert"]
+playua.net##div[class*="a_dvert"]
+playua.net##div[class*="google-ad"]
+pn.com.ua##div:has(> a[href^="/click/br/"])
+podrobnosti.ua##div[id^="adex-jsunit-"]
+politeka.net##div.ai-placement
+poltava.to##div.bn
+portal.lviv.ua##div[class^="banner"]
+portal.lviv.ua##div[id^="wonderpluginslider-container-"]
+portaltele.com.ua##div.header-main > div.container > div.row:style(min-height: unset !important)
+portaltele.com.ua##div.top-ads-links
+poznavayka.org##aside.widget:has(div > div.rek_bok)
+pravda.com.ua##.unit_sp_place
+pravda.com.ua##div.article.article_story_grid:has(> div > div.article_content > span.article_label_adv)
+pravda.com.ua##div.article.article_view_sm:has(> div > div > div > span.article_label_adv)
+pravda.com.ua##div.block_header:has-text(IDEALMEDIA)
+pravda.com.ua##div.container_special
+pravda.com.ua##div.promoted_article
+pravda.com.ua##div.section_articles:has(> div > div > h3 > a[href$="/projects/"])
+pravda.com.ua##div.ym-video--wrapper
+pravda.if.ua##div.brxe-block:has(> a[href*="&utm_medium=banner"])
+pravda.if.ua##div.brxe-block:has(> div.ads-p)
+pravda.if.ua##div.brxe-block:has(> h2:has-text(Реклама))
+pravda.if.ua##div.footer-11__container-menu > section:nth-of-type(3)
+pravda.if.ua##section.brxe-section:has(> div > div > span:has-text(Реклама:))
+pravdatutnews.com##div.views-code:has(> div[id^="newsAd"])
+predmety.in.ua##div[style="height:550px; weight:auto;"]:empty
+proagro.com.ua##div.td-outer-container:style(background-image: unset !important; cursor: unset !important)
+procherk.info###rt-content-bottom
+procherk.info##div.zone:has(> div > div > div > div > span:has-text(реклама))
+proidei.com##div.ads-widget-block
+prokadry.com.ua##a[href*="/?utm_source=prokadry.com.ua"]
+prolinux.pp.ua##section.widget_block:has(ins.adsbygoogle)
+prom.ua##div[style*="cloud-cgi/static/catalog-ui/js/build/portal-portable/maskWeb-5Wgei.png"]
+propertytimes.com.ua##div.banner-box
+propertytimes.com.ua##div.header_topimage:has(> div > a > img[src^="/uploaded/banners/"])
+propozitsiya.com###block-partners
+propozitsiya.com###block-popup-banner
+propozitsiya.com##div.block-type-banner-multi
+propozitsiya.com##div.site-content__banner-wide
+propozitsiya.com##div.site-header__top-line
+proslav.info##div.jeg_ad
+protocol.ua##a.article-hero__advertising-btn
+protocol.ua##div.article-sidebar__adversting-img:has(> script)
+protocol.ua##div.modal_cont:has(> div.streag_close_btn_cont)
+protocol.ua##div.section9_thirdBlock:has(> div > h2:has-text(Партнери))
+protocol.ua##div[class^="baner_"]
+provce.ck.ua##div.img-wrap[class*="top_"]
+psm7.com##a.psm-credit-link
+psm7.com##div.psm-coingecko-widget
+psm7.com##div[class*="-banner"]
+psm7.com##section.psm-header-baner-container
+psm7.com##section[class*="-banner"]
+racurs.ua##div.inner-page-container:has(a.section_title:has-text(Новини партнерів))
+radiotrek.rv.ua##div.ad
+radiotrek.rv.ua##div#ads
+rau.ua##div[class^="advertising_slider"]
+rayon.in.ua##div.body-typical__slider
+rbc.ua##.vidverto-wrapper
+rbc.ua##[id^="admixer-"]
+rbc.ua##[id^="bn_"]
+real-vin.com##div.main-content > div.mobil-hide:has(> div > p > a[target="_blank"])
+realist.online##div.advertising
+risu.ua##div.r22207
+rivne.media##a.a_d_v
+rivne.media##aside.content__aside.content-1__aside:not(:has(div.list-wrapper))
+rivne1.tv##main > div.container > div.info
+rivnepost.rv.ua##a.info[target="_blank"]
+rivnepost.rv.ua##aside > a[target="_blank"]
+rivnepost.rv.ua##aside > p:empty
+rivnepost.rv.ua##div.header-info
+rivnepost.rv.ua##div.r23243
+root-nation.com##body:style(background-image: none !important)
+root-nation.com##div.rn-review-bg-click
+root-nation.com##div.vc_row:has(> div > div.wpb_wrapper > div > div.rn-desktop-top-banner)
+rubryka.com##div.single-page__banners
+rubryka.com##div.single-page__social
+rubryka.com##div[class*="advertisment"]
+rubryka.com##div[style="padding: 0 0 30px"]
+rud.ua##a.branding__link
+rvnews.rv.ua##a:has(> img[class*="advert-box"])
+rvnews.rv.ua##div:has(> a[target="_blank"] > img[src*="/assets/advert/"])
+rvnews.rv.ua##div.row.top-post-box
+rvnews.rv.ua##hr.base-post-divider + a
+scanprice.com.ua##div.product-list-item.item:has(> ins.adsbygoogle)
+serialno.tv##body:style(padding-top: unset !important)
+serialno.tv##div[id^="zone_"]
+sho.org.ua##aside.widget_block:has(> ins.adsbygoogle)
+sho.org.ua##div.adsgoogle
+sho.org.ua##div.sample-posts > div[id^="bn_"]
+sho.org.ua##div.sample-posts > h4:nth-of-type(2)
+shuba.life##a[href$="/ingredients/buy"]
+shuba.life##article[data-partner="silpo"]
+shuba.life##button:has(> img[alt="Silpo"])
+shuba.life##div:has(> a[data-top-banner])
+shuba.life##div:has(> div#AdHeader)
+shuba.life##div.c-heading__stats-card > div > dl.c-tag
+shuba.life##div[data-membrana-container]
+shuba.life##picture[data-discount-banner]
+shuba.life##section[data-feed-gallery]
+sinoptik.ua##div.informerTop
+sinoptik.ua##head > style:empty:style(all: inherit !important)
+site.ua##div[id^="adpartner-"]
+site.ua##div[id^="adv-"]
+slavutych.info##.frik
+slavutych.info##div:has(> div.frik-inner)
+slavutych.info##div.friks__list
+slavutych.info##div.friks-row
+slavutych.info##div.friks-sidebar
+slk.kh.ua##div[class^="specific-content_"]
+slovnyk.ua##section[class^="section-ad"]
+slovoidilo.ua##div.branding-main
+slovoidilo.ua##div.compare-banner
+slovopedia.org.ua##div.word_adv
+smachno.ua##div.adv-block_catfish
+socportal.info##.bg-logo-ads
+socportal.info##div[x-lazyload*='adsbygoogle']
+speka.media##div.max-w-material-l:has(h3.socials__title)
+speka.media##div.swiper-wrapper > div.swiper-slide:has(span.talk-swiper__author:has-text(Спекотне промо))
+speka.media##section.news-on-main > div.post-wrapper:has(span.news-item__author > span:has-text(Спекотне промо))
+sport-express.ua##div.sadse
+sport-express.ua##div.sidebar-home-link:has(> span > a[target="_blank"])
+sport-express.ua##div.widgetAffiliatesArticles
+sport-express.ua##div.widgetBestBookmakers
+sport-express.ua##div.widgetBestBookmakersNews
+sport.ua##[class^="partners"]
+sport.ua##div.best_bookies
+sport.ua##div.item:has-text(СТАВКА ДНЯ)
+sport.ua##div.news-promo-feed
+sport.ua##div.notifications__content.forecasts
+sport.ua##div.wrap > center:has(div[id^="zone_"])
+sport.ua##div#footer__text
+sport.ua##span.news-match__bottom > :is(.news-match__coefficient, .news-match__bet)
+sport24.ua##[class*="adv-"]
+sport24.ua##app-adv-between-news
+sport24.ua##app-default-news:has(app-adv-news-label)
+sport24.ua##article.news-item.ng-star-inserted:has(> div.photo > div.image-wrapper > app-image > span > img[alt^="Favbet × Spinner"])
+sport24.ua##div.video-dv-wrapper
+sport24.ua##p:has(> a[href^="https://www.favbet.ua/"][target="_blank"])
+sport24.ua##p:has(> a[target="_blank"] > em:has-text(FAVBET))
+sportanalytic.com##.block_project_menu
+sportanalytic.com##.common_content_choice__inner::after:style(border-bottom: unset !important)
+sportanalytic.com##.common_content_choice__inner:style(margin-bottom: unset !important)
+sportanalytic.com###footer:style(margin-bottom: unset !important)
+sportanalytic.com##a.button.button_more + br + center
+sportanalytic.com##a.button.button_more + center
+sportanalytic.com##div.block__head
+sportanalytic.com##div.block:has-text(Партнер)
+sportanalytic.com##div.fb_iframe_widget
+sportanalytic.com##div.wblock:has-text(Інші новини)
+sportanalytic.com##div[class*="-banner"]
+sportanalytic.com##div#news:has-text(Картина дня)
+sportanalytic.com##header > div.layout:style(margin-top: unset !important)
+sportarena.com##[data-partner]
+sportarena.com##div.nomobile:style(margin-top: unset !important)
+sportnews.com.ua###sidebar > div:nth-child(n+2)
+sportnews.com.ua##div[class^="ads-"]
+sq.com.ua##sq-ad-banners
+statbet.com##a.gift-box > div
+statbet.com##div.secondary-block:has(> div > strong:has-text(Букмекери))
+statbet.com##div.secondary-block:has(> div > ul:is(.top-bookmakers-casino, .top-offers))
+statbet.com##div[class*="-banner"]
+stopcor.org##aside.banner
+stopcor.org##aside.videoOfDay
+stopcor.org##div.idealmedia
+storinka.com.ua##div.share
+storinka.com.ua##div.widget:not([class$="hidden-xs"])
+stroyobzor.ua##.bnr-placeholder
+stroyobzor.ua##.bnr-section
+studopedia.com.ua##noindex:has(ins.adsbygoogle)
+subota.online##div.banner_wrapper
+sud.ua##div.b-sidebar-adv
+sum.in.ua##div.ad
+sumypost.com###aside-poster > div.sb-element.media[style^="padding:0"]
+superagronom.com##a.branding
+superagronom.com##div[class*="banner"]
+synonimy.info##body:style(background-image: none !important)
+tabletki.ua##div.adunit
+tabletki.ua##div.col:has(> aside > div.tabletki-adunit)
+tabletki.ua##div.col:has(> div.card > aside > div.tabletki-adunit)
+tabletki.ua##div.filter-advert
+tabletki.ua##div.row:has(> aside > div.tabletki-adunit)
+tabloid.pravda.com.ua##.alko
+tabloid.pravda.com.ua##.background-video[data-video-urls*="legend-transcode"]
+tabloid.pravda.com.ua##.koz-box
+tabloid.pravda.com.ua##.kr-loo-box
+tabloid.pravda.com.ua##div.layout_split_sidebar:has(.article_pr + .article_pr + .article_pr + .article_pr + .article_pr + .article_pr)
+telefonnyjdovidnyk.com.ua##div.ad
+telegraf.com.ua##[data-text="Реклама"]
+telegraf.com.ua##div.c-r:has([data-text="Реклама"])
+telegraf.com.ua##div.s-content__ratio:has(script[id^="_vidverto-"])
+telegraf.com.ua##div[data-text="Новини партнерів"]
+tenews.org.ua###left-container
+tenews.org.ua###right-container
+tenews.org.ua##a[target="_blank"]:has(> img)
+tenews.org.ua##img[src*="/assets/img/ads/"]
+terazus.com##div.banner
+terazus.com##div.top_banner
+terazus.com##div[class^="footer_banners_area_"]
+tereveni.org##div.newsblock:has-text(Друзі)
+ternopoliany.te.ua###pp
+ternopoliany.te.ua###pp-bg
+ternopoliany.te.ua##div:has(> div.rek)
+ternopoliany.te.ua##div:has(> div.reklamatop)
+ternopoliany.te.ua##div.block.bmod:has(a.blockonelink > img[alt^="Реєстрація в Casino"])
+ternopoliany.te.ua##div.rek760
+ternopoliany.te.ua##div.rekinfoblock1top
+ternopoliany.te.ua##div.rekinfoblock2top
+texty.org.ua##.ad-banner-aside
+thebuchacity.com##div[style="display: inline-block"]:has(> div > h4 > a:has-text(РЕКЛАМА))
+thepage.ua##div:has(> div.TPA_VIDEO)
+thepage.ua##div.news-list__item:has(div[class*="news-tag company_news"])
+thepage.ua##div.news-list__item:has(div[class*="news-tag partner_material"])
+tochka.net##div.partner-news
+tochka.net##div.partner-news + div
+tochka.net##div.partner-news + div + div
+tomato.ua##div.ad_googletag
+tomato.ua##div.filters_adv
+tomato.ua##div[class*="reklama_container"]
+traktorist.ua##a[href*="?utm_source=banner"]
+traktorist.ua##a[href$="&utm_medium=branding"]
+transkarpatia.net##.tbr-social > span > a:style(color: unset !important)
+transkarpatia.net###sidebar > div.side-widget:has(> a > img[src^="/advertise/"])
+transkarpatia.net###sidebar > div.twitter
+transkarpatia.net###stream + div.side-widget
+transkarpatia.net##body:style(background: unset !important)
+tribuna.com##div._odds_16wzu_1
+tribuna.com##div.card__content > div:has(div[class*="Alternative_banner__"])
+tribuna.com##div.card__postscript-banners
+tribuna.com##div[class*="_ads_"]
+tribuna.com##div[class*="_banner_"]
+tribuna.com##div[class*="_ideal-media"]
+tribuna.com##div[class*="common-layout__bonuses-widget--"]
+tribuna.com##div[class^="CommonLayout_common-layout__right-column_"]:has(div[class*="Alternative_banner__"])
+tribuna.com##div[class^="Home_home-page__right-column_"] > div:nth-of-type(-n+3)
+tribuna.com##div[class^="Main_main-layout__"][class*="__empty-block__"]
+tribuna.com##div[class^="StickyButton-module_sticky-block_"]:has(> div > a[href*="/betting/bookmakers/"])
+tribuna.com##div[data-test="bookie-widget"]
+tripoli.land##div.banner-item
+tripoli.land##div.static-banner
+tripoli.land##tr.banner-colspan
+trueua.info###spn-popover-container
+trueua.info##div.categories__category:has(.okadvertisement)
+trueua.info##div.col-12:has(> div > div.tui_title:has-text(Реклама))
+trueua.info##div.container > div.row > div.front-content > div.tui_section__pad:last-child
+trueua.info##div.okadv__block
+trueua.info##div.okadvertisement
+trueua.info##div.twitter
+trueua.info##div.zdorova_usmishka
+trueua.info##div[id^="adex-jsunit-"]
+trueua.info##div[style^="--tui_banner-move"]
+tsn.ua##:is(aside,div):has(> iframe[src*="/banners/"])
+tsn.ua##:is(aside,div).c-aside__port
+tsn.ua##[data-ad-container]
+tsn.ua##aside:has(> div > h2 > a[href$="pr.tsn.ua"])
+tsn.ua##aside:has(> div[style*="opacity: 40%"])
+tsn.ua##div.l-row.l-flex > div.l-col.l-gap:is(.l-col--sm, .l-col--xs):has(> aside.c-aside__port)
+tsn.ua##section:has(> h2:has-text(Новини партнерів))
+ttt.ua##div.page__big-banner
+tvoemisto.tv##div.ukrnetlinks
+tvoemisto.tv##div[id^="bannplace_"]:has(script)
+tydyvy.com###jarvis-banner
+tyzhden.ua##a.new-baner
+tyzhden.ua##div.gr
+ua-football.com##.asside:has(div.topBook)
+ua-football.com##div.adl_cmp_consent-dialog-module_backdrop
+ua-football.com##div.bonuses
+ua-football.com##li.dropdown.header-bonus
+ua-football.com##li.gray-block.promo-btn__item
+ua-region.com.ua##div:has(> div > b > a[href="/paket-vip"])
+ua-vestnik.com##div.elementor-widget-container:has(> figure > a[href*="myblogshop.top"])
+ua.news##aside[class^="promo"]
+uagolos.com##div.container.header-container > div > div:nth-of-type(2)
+uagolos.com##div.widget_block:has(> script[src*="jsc.idealmedia.io/"])
+uahistory.co##div:has(> a[href*="ronin.bz"])
+uainfo.org##div:has(> div[id^="MIXADV_"])
+uakino.me##div.side-content-adblock
+uanews.kharkiv.ua##div.int
+uanews.org.ua##a:has(> img[class*="advert-box"])
+uanews.org.ua##div:has(> a[target="_blank"] > img[src*="/assets/advert/"])
+uanews.org.ua##div.row.top-post-box
+uanews.org.ua##hr.base-post-divider + a
+uapetrol.com##div.sidebar__item:has(div.adv__exam)
+uaportal.com##.banner
+uapress.kyiv.ua###sidebar
+uapress.kyiv.ua##div[data-elementor-post-type="elementor_library"]
+uaserials.pro##.wrap:style(padding-top:20px !important)
+uaserials.pro##div.rek1
+uaserials.pro##ins[data-key]
+ufdub.com##aside.side > div.side-b + a[target="_blank"]
+ufdub.com##div:has(> h4:has-text(Реклама))
+ukr-day.com##div.merimag-widget-container:has(> div > a[target="_blank"] > img)
+ukr-mova.in.ua##div.container:has(> ins.adsbygoogle)
+ukr-mova.in.ua##div.row:has(> div.cloud > ins.adsbygoogle)
+ukr-mova.in.ua##div.row:has(> ins.adsbygoogle)
+ukr.net##.fixed-block > div[class] ~ div
+ukr.net##div.adsense
+ukr.net##div.advertisement-block
+ukr.net##div.placeholder
+ukr.net##div[class$="-banner"]
+ukragroconsult.com##div.bans
+ukragroconsult.com##div.free-consultation
+ukranews.com##.mailing-block
+ukranews.com##div.b-banner
+ukranews.com##div[class*="ad-id-"]
+ukranews.com##div#container[data-detachable-player]:has-text(Зараз дивляться)
+ukranews.com##noindex:has(.ad)
+ukranews.com##noindex:has(.advertising)
+ukranews.com##noindex:has(> div[class*="-banner"])
+ukrdz.in.ua##section.widget:has(script[src*="//jsc.mgid.com"])
+ukrfootball.ua##.saduf:has(iframe)
+ukrfootball.ua##aside.right_column > section:has(div.top_bookmaker_w)
+ukrfootball.ua##div.shortcode:has(> div > div a[href*="/bookmaker/"])
+ukrfootball.ua##div.widgetBestBookmakersNews
+ukrfootball.ua##section.best_game_sec
+ukrinform.ua##[class*="banner"]
+ukrinform.ua##[id*="banner"]
+ukrinform.ua##div[data-name="int_scroll"]
+ukrinform.ua##div[id*="adex-branding-"]
+ukrlib.com.ua##div.supertext2
+ukrlib.com.ua##div.thebestofthebest:has(> div > span:has-text(друзі та партнери))
+ukrsport.pro##.cs-banner-entry
+ukrsport.pro##.elementor-widget-cs-banner
+ukrsport.pro##div.cs-sidebar__inner > div.widget.widget_block:has(> div > div > figure > figure > a[target="_blank"])
+ukurier.gov.ua##div[class^="banner"]
+uman24.org.ua##div.adsgoogle
+uman24.org.ua##div.sample-posts
+unian.info,unian.net,unian.ua##.newsfeed__banner
+unian.info,unian.net,unian.ua##.partner-news
+unian.ua##a.support-unian
+unian.ua##div:has(> div[data-ad] + ins)
+unian.ua##div:not([class]):has(> span.newsfeed__ad)
+unian.ua##div.bnr-block
+unian.ua##div.newsfeed-box.banner
+unian.ua##div[class^="banner"]
+unian.ua##li.newsfeed__item:has(span.blue-marker:has-text(НК))
+unn.ua##div[class^="informer_informer_"]
+unn.ua##div[id^="ads-sidebar"]
+urok.in.ua##section:has(> p > ins.adsbygoogle)
+uspih.in.ua##p:has(> script[src*="//jsc.idealmedia.io"])
+uspih.in.ua##p:has(> script[src*="//jsc.mgid.com"])
+v-variant.com.ua##div.donate-item_articles
+v-variant.com.ua##div.header-subscribe_banner
+v-variant.com.ua##div.pum-overlay
+v-variant.com.ua##div.sidebar-banner
+v-variant.com.ua##div.single-banners
+v-variant.com.ua##div.small-banner
+v-variant.com.ua##div.top-banner
+v-variant.com.ua##html:style(overflow: unset !important)
+varosh.com.ua##div.adv
+varta1.com.ua###article-content > header > h1 + div
+varta1.com.ua##div.content-editor > ins:has(> div[data-name="post-in-text"])
+varta1.com.ua##div.ova-comments + div
+varta1.com.ua##div.tags + div
+vcf.vn.ua##aside.widget:has(> ins.adsbygoogle)
+vctr.media##.banner-container
+vechirniy.kyiv.ua##div.page-promo
+versii.if.ua###brxe-hzqccr
+versii.if.ua###brxe-tdxgce
+versii.if.ua###brxe-uxwofz
+versii.if.ua###brxe-zckfha > div + a
+versii.if.ua##div.fb-s-blog-two-main__col.brxe-block:style(grid-template-columns: unset !important)
+versii.if.ua##div.fb-sidebar__main > a:has(> img)
+versii.if.ua##nav[aria-label="Post navigation"] + a:has(> img)
+versii.if.ua##span:has-text(реклама)
+versii.if.ua##span:has-text(реклама) + img
+vezha.ua##div.middle_banner
+vgorode.ua##div.col-lg-4:has(> div > div > div > div > span.mark-ad)
+vgorode.ua##div.col-lg-4:has(> div[data-action="banners"])
+vgorode.ua##div.reclama
+vgorode.ua##div[data-action="banners"]
+vgorode.ua##section.ad-up
+vgoru.org##div.banner
+vgoru.org##script[src*="mediabrama.com/shop/"] + div
+vidhuk.ua##[class^="banner_"]
+vidhuk.ua###google_recommended
+vikna.tv##div.pip-video-wrapper
+vikna.tv##div[class^="promo-"]
+village.com.ua##.post-additions
+village.com.ua##.post-block:has(.banner):style(min-height: 0 !important)
+village.com.ua##.post-block.post-block-featured:has(.g-sp-badge:has-text('ПРОМО'))
+village.com.ua##div[class^="banner"]
+vinnitsa.info##div.advertising-card
+visnyk-irpin.com.ua##div.widget_media_image
+viva.ua##.sb-partners
+viva.ua##div.article-body > p:has(> span:has-text(Матеріал створено за підтримки))
+viva.ua##div.main-content > div.section-3:has(> div > a[href$="/special"])
+viva.ua##div.sb-tabs
+viva.ua##div[class$="-banner"]
+viva.ua##div[id^="adpartner-"]
+viva.ua##section.article-partners
+vogue.ua##div.box__bnr
+vogue.ua##div.timer_block
+vogue.ua##div[data-sender="admixer"]
+volkswagen.lviv.ua##div.adlinks
+volkswagen.lviv.ua##div.topbanner
+volkswagen.lviv.ua##div[class^="categoryad"]
+volyn.com.ua##a.bg-banner
+volyn.com.ua##div.gpt-main
+volyninfa.com.ua##aside#sidebar > div > div[id^="media_image-"]
+volyninfa.com.ua##div.main-box.vce-related-box:has(> div > div.MIXADVERT_NET)
+volyninfa.com.ua##div.main-box.vce-related-box:has(> script[src*="goods.redtram.com"])
+volynnews.com##.view_back_margin
+volynnews.com##div[data-view-id]
+volynnews.com##span.view_back
+volynpost.com##div.banner-label
+vseazs.com##a.vseosago
+vseazs.com##div.center_container
+vseazs.com##p[align="center"]:has-text(Наші партнери)
+vynnyky-visnyk.com.ua##div.wpb_single_image:has(> figure > div > img.vc_single_image-img)
+w3schoolsua.github.io##div[class^="admedia"]
+w3schoolsua.github.io##div[class^="adver"]
+we.org.ua##[id^="ad_300"]
+weukraine.tv##div[data-action="banners"]
+womo.ua##div[class*="-banner"]
+womo.ua##div[data-sender="admixer"]
+work.ua###careerFestivalBanner
+work.ua###react-video-player
+work.ua##div.hidden-print:has(> a[onclick="openReactVideoPlayer()"])
+work.ua##iframe + div.h-exception
+work.ua##iframe[src*="/b.php?bid="]
+wtg.com.ua##div[class^="styles_ads__"]
+wz.lviv.ua##div:has(> a[href*="peredplata.ukrposhta.ua"])
+wz.lviv.ua##div[class*="uk-visible@m"]:has(> img[aria-hidden="true"])
+xsport.ua##[class^="partners"]
+xsport.ua##div.detail-news__text-holder > hr
+xsport.ua##div.page-section__element--inner-fluent-side:style(max-width: 100% !important; margin-right: 0 !important)
+xsport.ua##div.page-section__element:has(> div[class^="bookmaker"])
+xsport.ua##div.page-section__element:not(:has(div))
+xsport.ua##div.site:style(margin-top: 20px !important)
+xsport.ua##p:has(> a[href^="https://ggbet.ua/"])
+xsport.ua##p:has(> b + a[href^="https://ggbet.ua/"])
+xsport.ua##p:has(> b + a[href^="https://ggbet.ua/"]) + b
+yak-zrobyty.in.ua##aside.widget-area
+ye.ua##div.ads
+ye.ua##div.floatAds
+ye.ua##div.main-header__banner
+yesport.com.ua##app-adv-placeholder
+youcontrol.com.ua##.banner
+youcontrol.com.ua##.banner-more
+youcontrol.com.ua##.banner-new-seo
+youcontrol.com.ua##.banner-register
+youcontrol.com.ua##.banner-yc
+youcontrol.com.ua##div.partner-banner
+ysc.kiev.ua##div:has(> div.ai-rotate)
+ysc.kiev.ua##div:has(> div[id^="adex-jsunit-"])
+ysc.kiev.ua##div[id^="ai_widget-"]
+zakarpattya.net.ua##div:has(> a > img[src^="/_adv/"]:not(img[src="/_adv/20220308233032.jpg"]))
+zakarpattya.net.ua##div:has(> a[href*="www.ukr.net"])
+zakarpattya.net.ua##div:has(> img[src^="/_adv/"])
+zakarpattya.net.ua##div[id^="topBanner"]
+zakarpattya24.com##div.mh-home-sidebar > div.widget_block:has(> figure > a)
+zakarpattya24.com##div.mh-home-sidebar > div.widget_block:has(> figure > figure > a)
+zaxid.net##.news-list-col > .news-list
+zaxid.net##.rek
+zaxid.net##[class*="adv-"]
+zaxid.net##[id*="AdvWrapper"]
+zaxid.net##div.archive_page > div.video-wrapper
+zaxid.net##div[id^="slot300x"]
+zaxid.net##div[id^="slotPromoinformer"]
+zaxid.net##div#header_advt-wrapper
+zbirna.com##div.sidebar-home-link:has(img[alt="Найкращі онлайн казино України"])
+zbirna.com##section.best_game_sec
+zemliak.com##a.branding_link
+zerno-ua.com##div.branding_place
+zerno-ua.com##div.brending_mobile_version
+zerno-ua.com##div.premium_mobile_version
+zerno-ua.com##div[class^="banner-panel"]
+zhenskiy.kyiv.ua##div.textwidget:has(> a[href*="myblogshop.top"])
+zhenskiy.kyiv.ua##div[data-elementor-type="section"]:has(div.elementor-widget-container > a[href*="myblogshop.top"])
+zi.ua##a[href="https://www.work.ua/"]
+zi.ua##div.banner
+zi.ua##div.footer-partners
+zi.ua##div.partner-news-content
+zi.ua##div.sponsors-holder
+zi.ua##div[style="height:15px;"] + div.unit-rubric__head
+zmi.ck.ua##div.container:has(> small:has-text(Реклама))
+zmi.ck.ua##small:has-text(Реклама)
+zmi.ck.ua##small:has-text(Реклама) + a
+zn.ua##[data-action="banners"]
+zn.ua##aside.content__news > div.news-support
+zn.ua##aside.content__news > div.news-support + div.content-title
+zn.ua##aside.content__news > div.social-box
+zn.ua##aside.content__news > div.social-box + div.content-title
+zn.ua##aside.content__news > div.youtube-news
+zn.ua##div.after-material-wrap-banners
+zn.ua##div.content-news__item.blue_stream:has(.tg_ico_fixed)
+zn.ua##div.recent-events:has(img[data-src$="telegram_.svg"])
+zn.ua##div[class^="advertising"]
+zn.ua##div[class^="banner_"]
+zn.ua##div[class^="banner"]
+zn.ua##section.archive-main
+znaj.ua##.c-press-release
+znaj.ua##div.ai-placement
+znaj.ua##div.b-popular-article
+znaj.ua##div.subscribe-in-article
+znoclub.com##a#bg-commercial
+zora-irpin.info##aside.widget_execphp:has(h1.widget-title:has-text(Реклама))
+zz.te.ua##.advads-ad-counters
+zz.te.ua##.advads-widget
+!
+!
+! --------------------------------------------------------------------------------------------------------------
+! >>>>>  PRIVACY FILTERS  >>> https://cdn.jsdelivr.net/gh/ukrainianfilters/lists@main/privacy/privacy.txt
+! --------------------------------------------------------------------------------------------------------------
+!
+! !!!!!!!!!!!!!!!
+! TRACKERS
+! !!!!!!!!!!!!!!!
+!
+||analytics.makeup.global^
+||analytics.shareaholic.com^
+||analytics.tiktok.com^
+||analytics.trbna.com^
+||analytics.webpushr.com^
+||banstat.nadavi.net^
+||c.bigmir.net^
+||c.mgid.com^
+||clarity.ms^
+||counter.1gb.ua^
+||counter.best.cv.ua^
+||counter.champion.com.ua^
+||counter.epravda.com.ua^
+||counter.mezha.media^
+||counter.mirohost.net^
+||counter.nplu.org^
+||counter.nv.ua^
+||counter.pravda.com.ua^
+||counter.ukr.net^
+||counter.yadro.ru^
+||counter24.luxnet.ua^
+||direct-collect.dy-api.com^
+||direct-collect.dy-api.eu^
+||direct.dy-api.eu^
+||doubleclick.com^
+||doubleclick.net^
+||edge.adobedc.net^
+||et.megogo.net^
+||events.getsitectrl.com^
+||g4p.redtram.com^
+||go-mpulse.net^
+||hs-analytics.net^
+||hs-banner.com^
+||i.posthog.com^
+||log.cookieyes.com^
+||log.pinterest.com^
+||metrics.brightcove.com^
+||mmi.bemobile.ua^
+||nothingimportant.pro^
+||panorama.wixapps.net^
+||pipe-collect.ebu.io^
+||pla.fwdcdn.com^
+||player-telemetry.vimeo.com^
+||quantserve.com^
+||rum.corewebvitals.io^
+||rum.hlx.page^
+||solutionshindsight.net^
+||ssc.holosameryky.com^
+||ssc.radiosvoboda.org^
+||st.hbrd.io^
+||stat.board.com.ua^
+||stat24.meta.ua^
+||stats.hurtom.com^
+||stats.itc.ua^
+||stats.wp.com^
+||statsjs.klevu.com^
+||stattracking.pw^
+||steadfastsystem.com^
+||to.getnitropack.com^
+||track.mailerlite.com^
+||tracker.bigl.ua^
+||tracker.multisearch.io^
+||tracker.prom.ua^
+||tracker.softcube.com^
+||trackerlead.biz^
+||upstats.yadro.ru^
+||websdk.appsflyer.com^
+||webvitals.luxnet.ua^
+||xp.apple.com^
+! >>>
+||acint.net^$third-party
+||ahrefs.com^$third-party
+||alfabankua.zendesk.com^$third-party
+||amplitude.com^$third-party,domain=favbet.ua
+||analitycs.net^$third-party
+||analytics.omnimind.ai^$third-party
+||api.country.is^$third-party
+||api.ipgeolocation.io^$third-party,domain=trueprice.ua
+||api.ipify.org^$third-party,domain=friendsclub.com.ua|netronic.com.ua
+||api.median-grp.com/partners^$third-party
+||artfut.com^$third-party
+||bidata.store^$third-party
+||bpmonline.com^$third-party
+||c.apserver.org.ua^$third-party
+||cdn.debugbear.com^$third-party
+||cdn.onesignal.com^$third-party
+||chartbeat.com^$third-party
+||clerk.c.prom.st^$third-party
+||clicksfordsm.com^$third-party
+||cloudflareinsights.com^$third-party
+||cmp.inmobi.com^$third-party
+||cmp.quantcast.com^$third-party
+||connect.facebook.net^*/fbds.js$third-party
+||connect.mail.ru^$third-party
+||connect.ok.ru^$third-party
+||cralodas.com.ua^$third-party
+||crazyegg.com^$third-party
+||criteo.com^$third-party,domain=book-ye.com.ua
+||criteo.net^$third-party
+||demdex.net^$third-party
+||dev.visualwebsiteoptimizer.com^$third-party
+||fixidle.com^$third-party
+||flxr.myplan-c.com^$third-party
+||frog.wix.com^$image,ping,xmlhttprequest
+||getpush.net^$third-party
+||getstat.net^$third-party
+||googleoptimize.com^$third-party,domain=censor.net|ua.puma.com
+||gravitec.net^$third-party
+||handler.wt0.me^$third-party
+||histats.com^$third-party
+||hotjar.com^$third-party
+||hotjar.io^$third-party
+||influ2.com^$third-party
+||ipinfo.io^$third-party,domain=netronic.com.ua
+||js.hs-scripts.com^$third-party,domain=gwaramedia.com
+||lfeeder.com^$third-party
+||matomo.factor.ua^$third-party
+||mc.yandex.ru^$third-party
+||mediatraffic.com.ua^$third-party
+||mouseflow.com^$third-party
+||mparticle.com^$third-party,domain=glovoapp.com
+||mxapis.com^$third-party
+||mycounter.com.ua^$third-party
+||mycounter.ua^$third-party
+||newrelic.com^$third-party
+||onthe.io^$third-party
+||p.nexinsight.com.ua^$third-party
+||pa-cd.com^$third-party
+||pixel.lun.ua^$third-party
+||plerdy.com^$third-party
+||psh.one^$third-party
+||pxf.io^$third-party
+||reallyfreegeoip.org^$third-party
+||scorecardresearch.com^$third-party
+||sendpulse.com^$third-party
+||sentry-cdn.com^$third-party,domain=betconstruct.com|vbet.ua
+||sentry.io^$third-party
+||speraspace.com^$third-party
+||sumome.com^$third-party
+||survey.clarity-project.info^$xmlhttprequest
+||top.my.ua^$third-party
+||trackcmp.net^$third-party
+||tracker.esputnik.com^$third-party
+||tracker.profit.store^$third-party
+||uptolike.com^$third-party
+||usocial.pro^$third-party,domain=uanews.org.ua
+||veon-analytics.digital.medallia.eu^$third-party
+||veon-udc.digital.medallia.eu^$third-party
+||vk.com/share.php?$third-party
+||vsh.pp.ua^$third-party
+||webpushr.com^$third-party
+||webpushs.com^$third-party
+||zcode17.com^$third-party
+||zmctrack.net^$third-party
+||znctrack.net^$third-party
+! >>>
+||adservice.google.
+||analytics.*/collect
+||analytics.nikvesti.com/matomo.js
+||api-iam.intercom.io/messenger/web/metrics
+||api.drukarnia.com.ua/api/stats/
+||apkcafe.com.ua/stat/
+||bitrix.info/ba.js
+||booknet.ua/tracker/
+||bucha.com.ua/mirolog.js
+||buki.com.ua/scripts/pixel.js
+||clickiocdn.com/clickiotag_log/
+||clickiocdn.com/consent/log/
+||clickiocdn.com/utr/
+||counter.unian.net/matomo.js
+||crm-tracker-prod.liga.net/track/
+||data-api.eva.ua/api
+||dom.ria.com/slonik
+||dou.ua/ajax-impressions-track/
+||dsp.gov.ua/wp-content/plugins/wp-accessibility/js/fingerprint.min.js
+||duckduckgo.com/t/
+||dynamicyield.com/batch?
+||dynamicyield.com/clog
+||dynamicyield.com/dpx?
+||dynamicyield.com/imp?
+||dynamicyield.com/rcomEvent?
+||dynamicyield.com/uia?
+||dynamicyield.com/var?
+||ek.ua/img/p.gif
+||elmir.ua/response/th.php?i=
+||elmir.ua/response/update_basket.php?t&gen=
+||eva.ua/assets/scripts/multisearch-tracker.js
+||eva.ua/assets/scripts/uxlens.js
+||gecid.com/inc/bstat.php
+||gepur.com/logs
+||googleapis.com^*/gen_204?
+||gotcha-server.evo.run/metrics
+||hotline.ua/svc/tracking/
+||hsforms.com/embed/v3/counters.gif
+||hutils.loxal.net/whois
+||i.factor.ua/js/analytics_factor.js
+||itstep.org/js/sentry.js
+||ivona.ua/click/
+||k.cackle.me/widget/*/count
+||langlover.com.ua/api/countview/
+||langlover.com.ua/api/proxy/honeycomb
+||lens.eva.ua^
+||locator.ua/js/stat.js
+||locator.ua/report.php
+||mate.academy/amplitude/
+||mate.academy/dwh
+||moonanime.art/api/stats/
+||msecnd.net/scripts/b/ai.
+||obozrevatel.com/pixel.png
+||osvita.ua/clicks/track
+||otpbank.com.ua/bitrix/tools/conversion/ajax_counter.php
+||pa.tns-ua.com/bug/pic.gif?siteid=
+||ph.liki24.me/e/?
+||ph.liki24.me/engage/?ip
+||play.google.com/log
+||pravda.com.ua/counter/
+||r.i.ua/s?
+||redtram.com/px/
+||rest.comfy.ua/api/logs/log
+||search.com.ua/analytics/js/
+||shareaholic.com/analytics_
+||shareaholic.com/partners.js
+||sport.ua/pixel/
+||sst.buki.com.ua^
+||sst.bukischool.com.ua^
+||stat.techomsend.com/stat.svg?p=
+||tdl.com.ua/user_stat.php
+||teach-inf.com.ua/stat/
+||tiktok.com/web/report?
+||tiktokv.com/monitor_browser/
+||top-js-metrics.top.my.ua/script.js
+||tracker.shafa.ua^
+||travelpayouts.com/pixel.png?
+||trustpilot.com/stats/
+||twitter.com/i/jot
+||ukr.net/_events/
+||ukr.net/click/
+||uoi.eolymp.space/measure
+||usercentrics.eu/session/$image
+||va.tawk.to/log
+||vimeo.com/ablincoln/
+||volia.com/get-my-ip/
+||vsh.pp.ua/pixel?page=
+||work.ua/analytics/
+||yesport.com.ua/counter/
+||youtube.com/youtubei/v1/log_event?
+! >>>
+_beacon?
+.js?id=GTM-
+/_form/log$domain=y.ua
+/?sentry_key=$domain=dom.ria.com|epicentrk.ua|gymbeam.ua|statbet.com
+/?sentry_version=
+/action/location/common/geolocate^$domain=bild.ua
+/ads-blocking-detector.$script,domain=kyivstar.ua
+/ajax/analytics$domain=nashformat.ua
+/ajax/bz?_
+/amasty_fbpixel$domain=book-ye.com.ua|prostor.ua
+/analytic_click.js$domain=vodafone.ua
+/analytics-reporter/*
+/analytics.*/collect
+/analytics.*/event
+/analytics.*/ping/?
+/analytics.*/track
+/analytics.js$domain=enguide.ua|ideabank.ua|prometheus.org.ua
+/analytics/?event=
+/analytics/add$domain=ithillel.ua
+/analytics/event
+/api/ext/log$domain=varus.ua
+/arturgolubev.ecommerce/getscripts_v2.php$domain=bookchef.ua
+/assets/analytics/analytics.js
+/auth/getUserData^$domain=bild.ua
+/breek/assets/images/transparent.gif
+/call.tracker.js
+/cdn-cgi/zaraz/*
+/client/index.gif$domain=dom.ria.com
+/dist/web-vitals.attribution.iife.js
+/dist/web-vitals.attribution.js
+/dist/web-vitals.iife.js
+/exponea.min.js
+/fb_api/page_view$domain=f.ua
+/fbevents.js
+/fbevents.min.js
+/fingerprint2.min.js$domain=locator.ua
+/frontend-gtag.js
+/frontend-gtag.min.js
+/fusion/lucid/data/*
+/generate_204?$image
+/get-contact-data-by-country-ip^$domain=flowers.ua
+/gtag/js?
+/gtm.js
+/gtm.min.js
+/gtm/gtm-
+/images/pixel.png$domain=wayforpay.com
+/insights-collector.
+/js/analytics$domain=youcontrol.com.ua
+/js/search/search-tracking.js$domain=clarity-project.info
+/li.lms-analytics/insight.min.js$domain=betconstruct.com
+/log?format=
+/log/client/messages
+/log/error?
+/OtAutoBlock.js$domain=glovoapp.com
+/pagespeed_static/*.gif$domain=root-nation.com
+/peach-collector.min.js
+/personification$domain=vodafone.ua
+/piwik.js$domain=tsn.ua
+/pixel/?token=$domain=obozrevatel.com
+/plugins/exactmetrics-
+/ps/track_informer_click?token=$domain=bigl.ua
+/ps/track_informer_views$domain=bigl.ua
+/rum-track?
+/rum.gif?
+/rum.min.js
+/rum/events
+/ruxitagentjs_$domain=kyivstar.ua
+/s/vestigo/measure
+/should-ask-consent-for-collecting-user-data^$domain=flowers.ua
+/spacer.gif?$domain=nabu.ua
+/stats.*/hits/*
+/track/__cool.gif?data=
+/utag.sync.js$domain=holosameryky.com|radiosvoboda.org
+/visitor.min.js
+/wix-engage-visitors-
+/wp-json/sage/v1/analytics-data$domain=cambridge.ua|grade.ua
+/wp-statistics-tracker.min.js
+/wp-statistics/assets/js/tracker.js
+/wpr-beacon.min.js
+/xgemius.js
+/yandex-metrica-watch/*
+/yandex-metrika.js
+&l=dataLayer&cx=c
+=amfacebook-pixel$domain=book-ye.com.ua|prostor.ua
+free*/?channel=*&click=$document
+posthog.$script,domain=~posthog.com
+! >>>
+||report.error-report.com^$subdocument
+||widget-cz.ukc.gov.ua/build/*/analytics.html$subdocument
+widget.*/build/*/analytics.html$subdocument
+! >>>
+||cdn.segment.com/analytics.js/$script,domain=helsi.me
+||exponea.com^$script,domain=allo.ua|rozetka.com.ua|rozetka.ua|volia.com
+||hikka.io/js/plausible.local.js^$script
+||ws.sharethis.com^$script
+! >>>
+! Google Tag Manager
+||googletagmanager.com^$third-party,domain=1plus1.video|2ip.ua|4mama.ua|5.ua|24tv.ua|accordbank.com.ua|add.ua|adidas.ua|agroportal.ua|agrotimes.ua|agro-business.com.ua|ain.ua|alcomag.ua|allo.ua|apostrophe.ua|arber.ua|army.gov.ua|armyinform.com.ua|ascania.energy|ascania.ua|ascania-auto.com|ascania-ff.com.ua|ascania-flora.ua|ascania-pack.com|ascania-shina.com|asviobank.ua|atbmarket.com|auchan.ua|avrora.ua|a-bank.com.ua|babel.ua|bagatolososia.kiev.ua|bank.com.ua|bank.gov.ua|banklviv.com|bankvostok.com.ua|bayadera.ua|bigkyiv.com.ua|bigmir.net|bihus.info|bon.ua|brain.com.ua|buhgalter.com.ua|buhgalter911.com|buki.com.ua|bukvy.org|censor.net|champion.com.ua|chytomo.com|city24.ua|clhs.com.ua|click.ua|codeua.com|colins.ua|comfy.ua|connecting-women.com.ua|creditdnepr.com.ua|creditwest.ua|credit-agricole.ua|crystalbank.com.ua|ctrs.com.ua|deepstatemap.live|defence-blog.com|defence-ua.com|delo.ua|detector.media|dev.ua|diia.gov.ua|donatello.to|dou.ua|dsnews.ua|dsp.gov.ua|dtek.com|dtek-kem.com.ua|dtkt.ua|dw.com|easypay.ua|ek.ua|elmir.ua|epravda.com.ua|espreso.tv|eurolamp.ua|eva.ua|eximb.com|f.ua|fakty.com.ua|fakty.ua|fcdynamo.com|fckarpaty.org.ua|fckryvbas.com|fedoriv.com|finance.ua|focus.ua|football.ua|football24.ua|fora.ua|forbes.ua|foxtrot.com.ua|fozzyshop.ua|galinfo.com.ua|galka.if.ua|gazeta.ua|gerc.ua|glavred.info|glavred.net|globusbank.com.ua|glovoapp.com|gordonua.com|greendayvodka.com|gwaramedia.com|happymonday.ua|heel-apteka.com.ua|highload.today|holosameryky.com|hostiq.ua|hromadske.ua|i.ua|ictv.ua|id.gov.ua|ideabank.ua|iforum.ua|incrypted.com|industrialbank.ua|informator.ua|inter.ua|interfax.com.ua|intertop.ua|istpravda.com.ua|itc.ua|itechua.com|ivona.ua|karton.ua|kasta.ua|kibernetiki.com.ua|kinoafisha.ua|kinobaza.com.ua|klo.ua|kniga.biz.ua|kontramarka.ua|kredobank.com.ua|ktc.ua|kvas-bev.com.ua|kyivindependent.com|kyivpost.com|kyivstar.ua|lb.ua|leboutique.com|lifecell.ua|liga.net|ligazakon.net|liki24.com|maudau.com.ua|maximum.fm|medicina.ua|megogo.net|meta.ua|meteo.ua|meteoprog.com|metinvestholding.com|metinvest-smc.com|mezha.media|mezha.net|mind.ua|minfin.com.ua|mirohost.net|mmr.net.ua|mmr.ua|mod.gov.ua|money24.kiev.ua|monobank.ua|motto.ua|moyo.ua|mtb.ua|myfishka.com|newbalance.ua|nikvesti.com|nkveres.com|novosti.dn.ua|novus.ua|novy.tv|novynarnia.com|npshopping.com|nv.ua|obolon.ua|oboz.ua|obozrevatel.com|obyava.ua|okko.ua|one.ua|online.ua|onlyrose.ua|oschadbank.ua|otpbank.com.ua|ottry.com|pcweek.ua|piraeusbank.ua|platfor.ma|playua.net|polissyafc.com|portmone.com.ua|pravda.com.ua|pravex.com.ua|privatbank.ua|prometheus.org.ua|protocol.ua|prozora.network|psm7.com|pumb.ua|radiosvoboda.org|raiffeisen.ua|rbc.ua|ria.com|rieltor.ua|robota.ua|rozetka.ua|rubryka.com|samsungshop.com.ua|scm.com.ua|sensebank.ua|shafa.ua|shakhtar.com|shopping.ua|silpo.ua|sim23.ua|sinoptik.ua|slk.kh.ua|slovnyk.ua|slovoidilo.ua|smachno.ua|socar.ua|speka.media|sport.ua|sport24.ua|sud.ua|sushiya.ua|suspilne.media|tascombank.ua|tefal.ua|telegraf.com.ua|thepage.ua|theukrainians.org|thrash.ua|ti.ua|transkarpatia.net|tribuna.com|tsn.ua|ttt.ua|ua.news|uapay.ua|ubki.ua|uklon.com.ua|ukr.net|ukraine.com.ua|ukrgasbank.com|ukrnafta.com|ukrposhta.ua|ukrsibbank.com|ukrzoloto.ua|unexbank.ua|unian.ua|universalbank.com.ua|unn.ua|upg.ua|upl.ua|uz.gov.ua|varus.ua|vbet.ua|vctr.media|vezha.ua|vikna.tv|village.com.ua|viva.ua|vodafone.ua|volia.com|vostok.bank|wayforpay.com|wog.ua|work.ua|xsport.ua|yakaboo.ua|yesport.com.ua|youcontrol.com.ua|zaborona.com|zakaz.ua|zara.com|zaxid.net|znaj.ua|znoclub.com
+! >>>
+! googleadservices.com
+||googleadservices.com^$third-party,domain=brain.com.ua|maudau.com.ua|newbalance.ua
+! >>>
+! googlesyndication.com
+||googlesyndication.com/pagead/
+! >>>
+! connect.facebook.net
+||connect.facebook.net/signals/$third-party
+||connect.facebook.net^*/fbds.js$third-party
+||connect.facebook.net^*/pcm.js$third-party
+! >>>
+! sharethis.com
+||count-server.sharethis.com^
+||l.sharethis.com^
+||seg.sharethis.com^
+||sharethis.com/increment_clicks?
+||sharethis.com/pageviews?
+||t.sharethis.com^
+||ws.sharethis.com^$script
+! >>>
+! gemius.pl
+||gemius.pl^$third-party
+@@||gemius.pl/gplayer.js$domain=tsn.ua
+! >>>
+! piano.io
+||api-esp-eu.piano.io^$third-party,domain=delo.ua|fakty.com.ua|ictv.ua|mmr.ua|novy.tv|vikna.tv|womo.ua
+!
+!
+! !!!!!!!!!!!!!!!
+! INFORMERS
+! !!!!!!!!!!!!!!!
+!
+! >>>
+! sinoptik.ua
+||informers.sinoptik.ua^
+||sinoptik.ua/informers_js.php^$third-party
+sinoptik.ua/api/location/recent/
+sinoptik.ua/stats/
+4studio.com.ua,blackseanews.net,blitz.if.ua,budport.com.ua,cripo.com.ua,cvnews.cv.ua,expres.online,fakty.ua,football-ukraine.com,galinfo.com.ua,gazeta-misto.te.ua,gk-press.if.ua,internetua.com,kharkiv.ua,kontrakty.ua,kyiv24.news,lvnews.org.ua,magnolia-tv.com,mykharkov.info,newformat.info,nikopolnews.net,rbc.ua,region.dp.ua,rivnepost.rv.ua,sfera-tv.com.ua,sq.com.ua,times.zt.ua,tvoemisto.tv,uanews.org.ua,volyninfa.com.ua,volynpost.com,zakarpattya24.com,zaxid.net,zerno-ua.com,zib.com.ua##div#SinoptikInformer
+! >>>
+4studio.com.ua##div.home_bottom > div > div:nth-child(3)
+brovary.net.ua##div.elementor-element:has(> div > div > h4:has-text(Погода))
+brovary.net.ua##div.elementor-element:has(> div > div#SinoptikInformer)
+che.cn.ua##div.ot-mod-outer:has(> div > div > div > div#SinoptikInformer)
+gazeta-misto.te.ua##div.widget_custom_html:has(> div > div#SinoptikInformer)
+gorod.dp.ua##div.weather
+region.dp.ua###custom_html-16
+volyninfa.com.ua###custom_html-2
+zakarpattya.net.ua###weather
+zakarpattya24.com##div.widget_block:has(> h4 + div#SinoptikInformer)
+zora-irpin.info##aside.widget_text:has(> div > div#SinoptikInformer)
+! >>>
+! pogodnik.com
+||pogodnik.com^$third-party
+!
+!
+! !!!!!!!!!!!!!!!
+! MISC
+! !!!!!!!!!!!!!!!
+!
+! >>>
+/console-ban.min.js$third-party,xmlhttprequest,script
+!
+!
+! -----------------------------------------------------------------------------------------------------------------------
+! >>>>>  ANNOYANCE FILTERS  >>> https://cdn.jsdelivr.net/gh/ukrainianfilters/lists@main/annoyances/annoyances.txt
+! -----------------------------------------------------------------------------------------------------------------------
+!
+! !!!!!!!!!!!!!!!
+! GENERAL RULES
+! !!!!!!!!!!!!!!!
+!
+! >>>
+! COOKIE CONSENT BANNERS
+! >>>
+! OneTrust
+###onetrust-consent-sdk
+||cdn.cookielaw.org^$script
+! >>>
+! Cookiebot
+||consent.cookiebot.com^$script
+! >>>
+! Pop-up messages on websites built on the dosvit web platform
+##div[class^="div-root-"]:has(> div > p > a[href$="wiki/%D0%9A%D1%83%D0%BA%D0%B8"])
+! >>>
+##.cky-consent-container
+##.cky-overlay
+##.cookie
+##.cookie_banner
+##.cookie-label
+##.cookie-label-wrapprer
+##.cookie-toast
+##.cookie-toast-wrap
+##.cookie-toaster
+##.cookies
+##.cookies-wrap
+##.cookies-wrapper
+##.CookieWarning
+##.js-cookie
+##.js-cookies
+##[data-testid="consent-banner"]
+##[type="cookie-notification"]
+###cl-consent
+###cmplz-cookiebanner-container
+###cookie-banner
+###cookie-consent
+###cookie-notice
+###cookieBar
+###cookieBox
+###cookieChoiceInfo
+###cookieconsent
+###cookieConsent
+###cookiePopupWrapper
+###cookiePrompt
+###cookiePromptWrapper
+###cookiesdiv
+###CookiesDiv
+###EU_Cookie_Message
+###gdpr-disclaimer
+##dialog.cookie-policy
+! >>>
+! "SIGN IN WITH GOOGLE" POP-UP CONTAINER
+###credential_picker_container
+!
+!
+! !!!!!!!!!!!!!!!
+! PAGE-SPECIFIC RULES
+! !!!!!!!!!!!!!!!
+!
+||api.poool.fr^$third-party,domain=kyivindependent.com
+||assets.poool.fr^$third-party,domain=kyivindependent.com
+||consent.dw.com/delivery
+||frontend.poool.fr^$third-party,domain=kyivindependent.com
+||hu-manity.co^$third-party,domain=root-nation.com
+||osano.com^$third-party,domain=metlife.ua
+! >>>
+/js/app-cookies.js$domain=kvitka.house
+/js/remodal.js$script,domain=agroter.com.ua
+! >>>
+banklviv.com##+js(set-cookie, clicklink, yes)
+kyivstar.ua##+js(set-cookie, cookies_agreement, denied)
+privatbank.ua##+js(set-cookie, analytics_allowed, 0)
+privatbank.ua##+js(set-cookie, marketing_allowed, 0)
+puratos.com.ua##+js(set-cookie, functionalCookieAccepted, true)
+! >>>
+032.ua,44.ua,048.ua,056.ua,057.ua,061.ua,62.ua,0312.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,0432.ua,0462.ua,0472.ua,0512.com.ua,0522.ua,0532.ua,0542.ua,0552.ua,0564.ua,0566.com.ua,0569.com.ua,0619.com.ua,0623.com.ua,0629.com.ua,0642.ua,0652.ua,0692.ua,3849.com.ua,04141.com.ua,04563.com.ua,4594.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,04868.com.ua,05136.com.ua,05161.com.ua,05366.com.ua,05447.com.ua,5692.com.ua,06153.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,6262.com.ua,6264.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,06452.com.ua##app-cookie-consent-popup
+032.ua,44.ua,048.ua,056.ua,057.ua,061.ua,62.ua,0312.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,0432.ua,0462.ua,0472.ua,0512.com.ua,0522.ua,0532.ua,0542.ua,0552.ua,0564.ua,0566.com.ua,0569.com.ua,0619.com.ua,0623.com.ua,0629.com.ua,0642.ua,0652.ua,0692.ua,3849.com.ua,04141.com.ua,04563.com.ua,4594.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,04868.com.ua,05136.com.ua,05161.com.ua,05366.com.ua,05447.com.ua,5692.com.ua,06153.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,6262.com.ua,6264.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,06452.com.ua##div[data-cookie-consent-popup]
+104.ua###privacy-policy
+1kr.ua##noindex:has([class$="cookies-box"])
+24tv.ua##div.player.sticky
+2day.kh.ua###fb-likebox
+3ona51.com##div.cookiesAccept
+7eminar.ua##div.cookie-banner
+a-grade.com.ua##div.modalWindow--cookie
+accordbank.com.ua###setcookie-agreement
+afishadnepr.com.ua,fitness-class.com.ua,nashemisto.dp.ua,startermedia.com.ua###cookie-law-info-bar
+agrodoctor.ua###cookieswarning_block
+agroreview.com##div.read-us
+ain.ua##div.cookie-popup
+akzent.zp.ua##div.gsInformer
+alfa-tv.ua##.cook
+anc.ua##div.cookies--popup-background
+anc.ua##div.dropdown-accept-city
+antoshka.ua##div.promotion-popup
+ap-bank.com##div.b-cookieAccept
+aprint.store##div.consent-banner-root
+armyinform.com.ua###cookie-consent-banner
+atn.ua###custom_html-2
+atn.ua###moove_gdpr_cookie_info_bar
+atn.ua###moove_gdpr_cookie_info_bar
+atn.ua###penci_facebook_widget-2
+atn.ua###penci-insta-slider-2
+atn.ua###recent-comments-2
+atn.ua##div.wpb_raw_code:has(> div > div.penci-social-media)
+auchan.ua##div.cookie-agreement-wrapper
+auchan.ua##div.right-banner_root__35ahv
+auto.ria.com###gdpr-notifier
+avk.ua##div.coocie-pop
+avrora.ua##div.av-cac--confirm:has(> div > div.av-cac--confirm--txt:has-text(Це твоє місто -))
+avtodozor-gps.com.ua##div.t972:has(> div[class$="__banner"])
+babel.ua##.js-cookies-modal:has(.c-cookies-box)
+bankvostok.com.ua##div.cookies-accept-block
+bastion.tv##div.cookie-wrap
+bastion.tv##div.subscribe-new-container
+bat.ua###sysCookieMessage
+bbc.com##div[class^="bbc-"]:has(> div > div > h2:has-text(файлів cookies))
+beetroot.academy##div:has(> div > p:has-text(This website uses cookies))
+bessarabia.ua##div.subscribeTelegramWrap
+bhub.com.ua##.policy-cookies
+bi.ua##div.cookiePopup
+bigkyiv.com.ua###headlessui-portal-root
+biolights.ua###ct-ultimate-gdpr-cookie-popup
+bmw.ua##div.container:has(> div.cookies-content)
+bmw.ua##epaas-consent-drawer-shell
+board.com.ua##div.cook_ann
+board.if.ua###cookieslayer
+bon.ua###cookie-bottom
+bonibons.com##div#epd:has(> div#cookiesdirective)
+booknet.ua##div.bn_cookies
+brander.ua##div#cookie-consent-popup
+britishbook.ua###politica
+brokker.news###modalNewsletter
+brokker.news##body:style(overflow: unset !important)
+brokker.news##div.cookies-warning
+brokker.news##div.modal-backdrop
+brovary.net.ua##aside#moove_gdpr_cookie_info_bar
+buhgalter.com.ua##div.b-social-groups__item
+buhgalter.com.ua##div.fb-widget__container
+buhplatforma.com.ua##div.cookie-consent
+buhplatforma.com.ua##div.id3-login-root
+buki.com.ua##div[class^="styles_bannerWrapper__"]:has(a[href="/p/cookies/"])
+bukischool.com.ua##div.styles_bannerWrapper__yRpsJ
+businessua.com###vedomosti_block
+bvr.ua##.cookie-notify
+cambridge.ua###cookies-consent-modal
+cambridge.ua##body:style(overflow-y: unset !important)
+canyon.ua##div.cn-cookies
+carforhero.com###sliding-popup:has(> div.eu-cookie-compliance-banner)
+carta.ua##div.carta-policy-bottom
+censor.net##.stpd_cmp
+censor.net###notification-area
+censor.net###usage_notice
+cersanit.com###cookie-bar
+champion.com.ua###modal21Overlay
+champion.com.ua##body:style(overflow: unset !important; pointer-events: unset !important)
+charivne.info###cookie-bar
+charivne.info###newsticker
+chasdiy.org##div.notifications__bottom
+chnu.edu.ua###privacyPolicyBanner
+cip.gov.ua##cookie-law
+city24.ua##div:has(> div > div > div > svg.linkedin)
+citysites.ua##div[aria-label="cookieconsent"]
+clhs.com.ua##div[aria-label="cookieconsent"]
+cloud.net.ua##.cookie-modal
+club4paws.ua##div.attention:has(> div > div > button[class$="js-accept-cookies"])
+codan.com.ua##div.cookies-bar
+codes.com.ua##div.fixed-bottom:has(> div#cookie)
+colins.ua##div.cookies-container
+columbia.ua###cookies-panel
+comfy.ua##div.ask-city-desktop
+comfy.ua##div.info-popup__content
+comfy.ua##div.weblayer--box-subscription-1
+comments.ua###push_info
+computools.ua##section.jquery_cookie
+concord.ua##.warning-cookie
+coolinfo.in.ua##aside#rb-privacy
+corruptor.com.ua##div:has(> div > div > button.privacy-policy__btn)
+creativestates.net##div[class^="Cookies_cookies__"]
+credit-agricole.ua##div.block-cookie
+crezu.com.ua##div.push
+cvnews.cv.ua##.remodal-is-locked:style(overflow: unset !important)
+cvnews.cv.ua##div.remodal-overlay
+cvnews.cv.ua##div.remodal-wrapper
+darmut.com##div.wd-cookies-popup
+darnytsia.ua##div[class^="dar-Cookies"]
+darnytsia.ua##div[class^="dar-Popup"]
+datagroup.ua###js-cookie-notification
+defence-ua.com##div.sidebar > :is(.section-title, [class^="journal-"], .publicat, .social-bar)
+defence-ua.com##div.sidebar > .tab-gallery:style(margin-top: 30px !important)
+detector.media##div.msg_cooky_blk
+dev.ua##div.cookie-dialog
+digitalstate.gov.ua##div[aria-labelledby="cookies-popup-title"]
+diia.gov.ua##div.cookies-banner-wrapper
+diiacityunited.org##div.cookies-form
+dnepr.express##div.cookie-consent
+dnipro-day.com,frankivsk-day.com,kharkiv-day.com,khmelnitsk-day.com,kyiv-day.com,lutsk-day.com,lviv-day.com,odesa-day.com,poltava-day.com,rivne-day.com,ternopil-day.com,ukr-day.com,uzhgorod-day.com,vinnitsa-day.com,zhytomyr-day.com###telegram-window
+dodam.com.ua##.popup.popup_cookies
+dom.ria.com##div:has(> div.mainContainer > div > div > div > div[data-tm="open-cookies-settings"])
+dom.ria.com##div.c-notifier:has(input[id="gdpr_settings"])
+dostup.org.ua,dostup.pravda.com.ua##.sp-show
+drovae.gov.ua##div[class^="cookies_cookies__"]
+dspace.krok.edu.ua,dspace.nuft.edu.ua,eknuir.karazin.ua,repository.kpi.kharkov.ua###orejime
+dtek.com###CybotCookiebotDialog
+dtkt.ua##div.article-messengers
+dtkt.ua##div.cookie-message
+dtkt.ua##div.desktop-bottom-navigation
+dtkt.ua##div.subscription-notification
+dyvys.info##aside.cta-telegram
+e-likari.com.ua##div.cookie-notification
+east-fruit.com##div.penci-wrap-gprd-law
+eba.com.ua##div.user-cookie-notice
+ecommercebridge.co.ua##div#cc-main:has(> div > div > div > div > div > button[data-role="all"])
+ecomodule.com.ua##div.l-cookie
+ecopolitic.com.ua##div.cookie-banner
+ecopolitic.com.ua##div.cursor-follower
+edtopua.com##div[data-cookie-consent]
+eir.nuos.edu.ua,ekmair.ukma.edu.ua,er.auk.edu.ua,ir.ugi.edu.ua,repository.pdmu.edu.ua,dspace.pau.edu.ua###klaro
+elfashop.ua###cookies
+elitexpert.ua##center:has(> a[target="_blank"])
+eobuv.com.ua##.modal-consents
+epravda.com.ua,pravda.com.ua##div#checkUPcookies
+eridon.ua##div.cook
+euromix.in.ua###lqd-gdpr
+eurostudent.ua###cookie-law-info-bar
+everlegal.ua###consent-popup
+evzuttya.com.ua##.modal-consents
+facenews.ua###pblock
+factor.academy##div.cl-floating-box
+factor.ua###access-auth
+factor.ua###access-overlay
+factor.ua##body:style(position: unset !important; left: unset !important; top: unset !important; right: unset !important)
+farsh.in.ua##.cookies-informer
+fbc.biz.ua##div.shareaholic-share-buttons-container
+fedoriv.com##div.set-all-components-to-display-none-and-use-this-div-to-create-a-symbol:has(div[fs-cc="banner"])
+fex.net##div.layout__cookies-policy-notification
+fiatprofessional.ua###trackingCookie
+fint8.com##div[fs-cc="banner"]
+flashscore.ua##div.otPlaceholder
+fonarik.ua##.cl-floating-bar
+fonarik.ua##.notification-pechenki
+football24.ua##.privete-polisy
+football24.ua##app-view-interceptor
+fora.ua##.jss93
+fora.ua##div.cookie-banner
+forbes.ua##div.modal:has(img[src*="paywall.forbes.ua/static/content/"])
+founder.ua##div.boxCookies
+fozzyshop.ua###iqitcookielaw
+freelancehunt.com###cookie-bar
+friendsclub.com.ua##div[class*="__CookiesBanner--"]
+front-u.com##div.consent-banner-root
+funduk.ua###cookie_inform
+gagadget.com##div.l-container:has(> div > div > a[href$="t.me/gagadget_uk"])
+gagadget.com##div.l-container:has(> div > div.social-likes_gg)
+gas.ua###CookieConsent
+getsmart.com.ua##div.sccm
+gorod.dp.ua###myCookieConsent
+gorsovet.com.ua##div.cookie-consent
+grade.ua###cookies-consent-modal
+grade.ua##body:style(overflow-y: unset !important)
+greenfort-ua.com##div[data-storage-item*="cookiename_"]
+greenpost.ua###cookie-popup
+gsm.in.ua##.notice--cookie
+gsminfo.com.ua###share-buttons-top
+gsminfo.com.ua##div.code-block:has(> div.wenews)
+gymbeam.ua##div:has(> div > a[title="privacy policy"])
+harveast.com##div.cookie_notice
+harvest-clothing.com.ua###policy
+hellohelen.com##div.cookie-box
+hexagon.agency###cks
+heygop.com##aside[aria-label="GDPR Cookie Banner"]
+hmarochos.kiev.ua###custom-notification-overlay
+holosameryky.com##div.slide-in-wg
+hotline.finance##div.side-popup
+hotline.finance##div[class^="accept-cookies_modal_"]
+hotline.ua##div.informer-translation-error
+hromadske.radio##aside[class*="BannerButkevich_butkevich_banner_"]
+hromadske.radio##aside[class^="FollowBanner_"]
+hromadske.radio##aside[class^="PatreonBanner_patreon_support_"]
+hvylya.net##div.privacy-policy
+i.ua##.Disclaimer
+ibuhgalter.net##div.cl-dialog
+igns.gov.ua##aside#moove_gdpr_cookie_info_bar
+ilounge.ua##div.signup-form-launcher
+incrypted.com##.incrypted-cookie-bar
+indigo.co.ua###cookie_notification
+infoit.com.ua###cookie-law-info-bar
+inforoom.com.ua##div.widget_text.privacy
+inksystem.biz##div.fixed_bottom
+inshe.tv##div.jnews_popup_post_container
+inter.ua##.warning
+interes-fakti.com###cookie-law-info-bar
+interflora.com.ua###cookies-policy
+interkassa.com##div.cookie-consent
+intertop.ua##div.agreement
+itc.ua###age-popup-overlay
+itc.ua##aside.widget_telegram
+itc.ua##body:style(overflow: unset !important)
+itest.com.ua###clearfy-cookie
+itest.com.ua##div.mypopup-modal-container
+ithillel.ua##.cookie-ntf
+ithillel.ua##div.consent-banner
+ithillel.ua##div.widget-sprint-magnet
+itstep.org##div.cookies-new
+ivaniura.org.ua###accept_cookies
+iveco.com###CybotCookiebotDialog
+jakosport.com.ua##div.notice-module
+jakosport.com.ua##div[aria-label="cookieconsent"]
+juscutum.com##div.popup__wrapper:has(> div > div > div.cookie-modal_component)
+kaercher.com##div.fg-cookiesdirective
+kanaldim.tv##div.privacy-policy-block
+karabas.com##div.cookie_banner__popup__overlay
+karabas.com##div.kr-banner-widget.running-line
+kasta.ua##div[role="dialog"]:has(a[href$="/cookiepolicy/"])
+kernel.ua##div[role="dialog"]:has(div#modal-cookie-policy)
+kg.ua###slidebox45
+kidstaff.com.ua###gdpr_panel
+kindgeek.com##div[class^="CookiesBanner_cookie-banner-container__"]
+kinobaza.com.ua##div[role="alert"]
+kivismart.com##div.cookie-offer
+kniazha.ua##div.cookietxt
+knuba.edu.ua##.cookie-notice
+komoraczua.com###overlay:has(> div > div.cookie-policy__container)
+konkurent.ua##div.popupCookie
+kontrakty.ua###sideRight
+kontrakty.ua##div[module="important"]
+kontrakty.ua##div[module="morenews"]
+kontrakty.ua##div[rel="coffe"]
+kontramarka.ua##div.cc-container
+kontramarka.ua##div.promo-line
+koruna.ua###cookies_text
+kp.ua##.modal_policy
+kredobank.com.ua##div.cookies-modal
+kyivdictionary.com###cookies-banner-wrap
+kyivindependent.com##iframe[data-engage-slug="ukraine-daily-newsletter-popup"]
+kyivpost.com##.stpd_cmp
+kyivstar.ua##div[class*="RegionalityPopover_regionality"]
+landrover.ua##section[data-cy="cookie-banner"]
+legalitgroup.com##div#cookies-banner
+legs.com.ua##.cookie-modal
+lemtrans.com.ua##div.cookie_bar
+lexus.ua##section:has(> div.cookies-consent)
+lgseeds.com.ua###cookieModal:remove()
+librarius.pro##div[class^="CookieBanner_wrap"]
+liga.net##div.article-body > div.social-widget.news-list-page__card
+liga.net##div#cookie-reminder
+ligazakon.net##div.wrapper-banner-by-tag
+ligazakon.net##div[ng-if="showNewDoc"]
+ligazakon.net##section.actualsinglepage_promo_social
+ligazakon.net##section.subscription_block_socials
+ligazakon.net##section#main_popup_modal
+liki24.com##div.city-offer-wrap
+logity.ua##.cookie-banner
+lorgar.ua,lorgar.com##div.fixed.bottom-0:has(a[href="/privacy-policy"])
+luxoptica.ua##div#yourTown.modal
+lviv.travel##div.c-accept-message
+lvivrada.gov.ua###simpletools_nl_cookie_notice
+lvnews.org.ua##.remodal-is-locked:style(overflow: unset !important)
+lvnews.org.ua##div.remodal-overlay
+lvnews.org.ua##div.remodal-wrapper
+maanimo.ua###cookies
+malimista.in.ua###rb-privacy
+marchi.com.ua##.basel-cookies-popup
+marketer.ua##div.box-cookies
+marykay.ua##.cookie-wrapper
+marykayintouch.ua##div.ui-widget:has(> c-cmt-cookie-consent)
+maudau.com.ua##div:has(> div > p:has-text(cookies))
+mazda.ua##div.b-header-cookie:remove()
+mc.today##article[data-io-article-url] > div:has(> a[title="Google News"])
+mc.today##div.social-blue
+mc.today##div.social-lenta
+medis.com.ua##div.privacy-policy
+medplatforma.com.ua##div.cookie-consent
+medplatforma.com.ua##div.id3-login-root
+medspace.lviv.ua##div[aria-label="cookieconsent"]
+meest.com##div.cookies-banner
+megogo.net##div.adl_cmp_consent-dialog-module_backdrop
+mercedes-benz.ua##div[role="dialog"][aria-label="Cookie Consent Banner"]
+meta.ua##div.adl_cmp_consent-dialog-module_backdrop
+meta.ua##div.privacy-policy
+meteoprog.com##div.adl_cmp_consent-dialog-module_backdrop
+metinvest-smc.com###cookieConsentBanner
+metinvest.digital##div.cookie-popup
+metinvestholding.com###cookieConsentBanner
+metlife.ua##a[href="#skiptomaincontent"]
+metlife.ua##div.osano-cm-window:has(div[aria-label="Cookie Consent Banner"])
+metro.ua##body:style(overflow: unset !important)
+metro.ua##div.row > div > div.consent-disclaimer:has(a[href="/cookies"])
+mgmotor.com.ua##div.cookie-show
+mhp.com.ua##.cookie-modal
+mills.com.ua##div.modal__accept__cookies
+mind.ua##div.follow_us_buttons
+mind.ua##div.post__frame:has(> p > b > em > a[href$="+hXSbS73Cx0g5MmQy"])
+mind.ua##div.right_column > div.b-info-block_secondary:has(> h2[onclick*="mind.ua/vacancies"])
+mizol.ua##div.soglashenie
+mizol.ua##div.soglashenie_back
+mmr.ua##div.facebook-suggest
+mmr.ua##div.new-video-block
+mmr.ua##div.telegram-suggest
+mobizon.ua##.confirm-cookie-block
+mod.gov.ua##div[class^="fixed bottom-"]:has(a[href*="cookies-policy"])
+molliua.com###cookies-panel
+moneyveo.ua##app-cookie-agreement
+moonart.net.ua###cookiesPopup
+morshynska.ua##div.cookie_block
+mriia.gov.ua##app-cookie-dialog
+mtb.ua##div.cookies-disclaimer
+mvs.gov.ua##div.cookie-message
+my.ua##[data-policy-wrapper]
+mycity.one##app-cookie-concept
+myfishka.com##div[aria-label="cookieconsent"]
+mywatershop.com.ua##section.modal_cookies
+nasha-farba.com.ua##.cookieWrapper
+nashformat.ua##.special-wrapper
+nashformat.ua###cookies
+nashformat.ua##div.header_esupport
+nethunt.ua##div.section-cookieNotification
+netronic.com.ua##div[class^="style_banner__"]:has(> div > div > h3 > a[href="/privacy"])
+newproducts.com##div.cookies-banner
+newsyou.info##div.pum.pum-overlay
+nic.ua##div.cookie-alert
+nikopolnews.net###wp-bottom-menu
+nomoreransom.org##div.cookie-popup
+nova-era.com.ua##div.cookie-popup
+novadigital.com##div.npd-cookies
+novapay.ua##div.cookies.show-cookies
+novaposhta.ua##div#popup_info
+novosti.dn.ua##div.cookies_accept
+novus.ua##div.nearest-store-popup
+noworries.news##.remodal-is-locked:style(overflow: unset !important)
+noworries.news##div.fixed-tg-row:has(> div > a.fixed-tg-row-link)
+noworries.news##div.main-box-single-video
+noworries.news##div.remodal-overlay
+noworries.news##div.remodal-wrapper
+npshopping.com##div.cookie-alert
+ntn.ua##.warning
+oblikbudget.com.ua##div.cookie-consent
+oblikbudget.com.ua##div.id3-login-root
+obozrevatel.com##div.cookiePolicy
+obozrevatel.com##footer[data-tilda-cookie]
+obyava.ua##.cookie-bar
+odessa-life.od.ua###moove_gdpr_cookie_info_bar
+olx.ua##div[data-testid="cookies-overlay__container"]
+one.ua##div.privacy
+openeyesfund.com##div.cookie-consent
+opentalk.org.ua###popup-9095
+oplatforma.com.ua##div.cookie-consent
+oplatforma.com.ua##div.id3-login-root
+osvitoria.org##div.b-cookie
+ottry.com##div#cc--main:has(h2#c-ttl:has-text(cookie!))
+pasivka.com.ua###cookies-panel:remove()
+pdmsh.ua###cookies-modal
+penguin-team.ua##.coockies__message
+pfbcredit.com.ua###cookieBanner
+platon.ua###popupCookie
+playua.net###mp_form_slide_in1
+podorozhnyk.ua##div.chat-bot
+podorozhnyk.ua##div.cookie-agreement
+podorozhnyk.ua##div.mobile-app-popup
+podrobnosti.ua##div[aria-label="cookieconsent"]
+poehalisnami.ua##.jsAgreeWithCookie
+poetryhome.ua###c_mess
+politeka.net##div.privacy-policy
+portmone.com.ua##.ptm-banner__cat-fish
+portmone.com.ua##app-cookies-modal
+primary.org.ua###cookie-law-info-bar
+probitcoin.com.ua##.js-lwpcngNotice
+prokadry.com.ua##div.cookie-consent
+prokadry.com.ua##div.id3-login-root
+proosbb.info##div.eu-cookie-compliance-banner
+propertytimes.com.ua##p:has(> a[href$="t.me/propertytimes"])
+propozitsiya.com##div[aria-label="EU Cookie Compliance"]
+prostavochka.com.ua##.messages_cookies
+prozora.network##div.set-all-components:has(> div[fs-cc="banner"] > div > div.cookies_top)
+psm7.com##.m-cookies
+psm7.com###psm-messenger-subscribe-popup
+psm7.com##a.psm-single-bottom-google-news
+qmall.io##div.vue-notification-group:has(> span > div > div.notification-cookies)
+radiosvoboda.org##a[class^="banner__"]
+radiosvoboda.org##div.slide-in-wg
+radioua.net##.cookie-consent
+raiffeisen.ua###popup-cookies
+rbc.ua##.privacy
+rbc.ua##div.item:has(> a > span.whatsapp)
+ria-m.tv###cookie-msg
+ria.com###gdpr-notifier
+rice.ua##.wd-cookies-popup
+ridni.org.ua##aside.cookies-banner
+riel.ua##div.cookie-notice
+risu.ua###cookies-popup
+riyukraine.com##div.consent-banner-root
+robota.ua##.custom-vacancy-background:style(background-image: none !important; background-color: rgb(242, 245, 248) !important)
+robota.ua##alliance-blured-vacancy
+robota.ua##alliance-clubs-banners-about
+robota.ua##alliance-resume-update-block
+robota.ua##alliance-telegram-bot-promo
+robota.ua##alliance-vacancies-company-carousel
+robota.ua##div.card-banner > img
+root-nation.com##div.hu-wrapper[aria-labelledby="hu-cookies-notice-message"]
+roshen.com##div.cookies-popup
+roshen.com##div.fixed-bottom-banner
+rud.ua##div.subscription-module--popup
+runy.org.ua##.cookieWrapper
+ruport.com.ua##div.banner_area
+samsung.com##div.cookie-bar
+santen.ua##div.gdpr_v2
+savelife.in.ua###cookie-consent-banner
+search.com.ua##.cookie-policy-notice
+seminarov.net##div.cookie-banner
+serpstat.com##.cookie-consent
+sestry.eu##.gl-cookie-consent
+shakhtar.com###using-cookie-warning
+shakhtar.com##div#klaro:has(> div > div.cookie-notice)
+shuba.life##div.c-cookies
+silpo.ua##.cookie-banner
+slk.kh.ua##a.reader-choise__telegram
+slk.kh.ua##div.google-news-sub
+slovoidilo.ua##div.article-body > a[href$="t.me/slovo_i_dilo"]
+smachno.ua##div.bubleblock_wrapper
+smachno.ua##div.header_top_desctop_bnr:has(div.cookie-pop)
+smarthost.net.ua##div[aria-label="cookieconsent"]
+smile-ukraine.com##div.eu-cookie-compliance-banner
+smk-retail.com.ua##div.cookies_accept_popup
+solarpath.com.ua##aside#moove_gdpr_cookie_info_bar
+songs.in.ua##div.widget_eu_cookie_law_widget
+sony.ua##div:has(> div.privacy_prompt)
+soroban.ua###policy
+soroban.ua##div#chakra-toast-manager-bottom:has(a[href="/privacy-policy"])
+speka.ua##div.js-cookie-banner
+sport.ua##div.adl_cmp_consent-dialog-module_backdrop
+sq.com.ua##div.cookies-accept
+starlight.media##div.cookie_popup
+stat.gov.ua##.consent-modal
+steko.ua##div.cookie-disclaimer
+stopfraud.com.ua##div.cookie-consent-popup
+stopfraud.gov.ua##div.cookie-consent-popup
+stylus.ua##div.cookie-widget
+sud.ua##.bottom_style_bnr
+sud.ua##div.b-bblock
+sud.ua##div.b-bblock-social:remove()
+sud.ua##div.b-blog-sidebar
+sud.ua##div.b-content-holder-in:style(margin-right: 200px !important)
+sud.ua##div.b-news-list:has-text(Сьогодні день народження)
+sud.ua##div.bbone-list
+sud.ua##div.col.sidebar > div > div.b-news-publist
+sud.ua##ul > li > div.b-news-item:has(a[href="https://t.me/sudua"])
+suspilne.media##div.cookies-popup-suspilne
+suzuki.ua##div[class^="CookiesPopup_"]
+svitovederevo.com.ua###oct-policy
+sweet.tv##div.cookie__popup
+tabletki.ua##div.app-link.active
+tabletki.ua##div.faq-page-link.active
+tabletki.ua##div.video-link.active
+taps.org.ua##div[data-role="cookieconsent"]
+taps.org.ua##div#overlay
+tascombank.ua##div.cookie-message
+tcc.ua##.tm-cookies
+tdl.com.ua###bottom_message
+tefal.ua##div.cookieMessage-root-o1g
+telegraf.com.ua##.c-cookies
+teleportal.ua##.cookie_container
+texty.org.ua##div.donate-banner
+thepage.ua###material-content > p + div.share-block
+thepage.ua##div.sidebar__item:has(> div.project-banner)
+tickets.ua##.app-cookies
+times.zt.ua###eu-cookie-bar
+tipok.com.ua##div#sliding-popup:has(> div.eu-cookie-compliance-banner)
+torgsoft.kiev.ua##.cookie-allow-box
+toyota.ua##.cookie-prompt
+tranzzo.com##div[class^="cookies_bannerWrap_"]
+travel-guide.in.ua##div.cookie-message-alert
+triumf.ua##.blur
+truskavetska.com.ua##div.cookiealert
+trusteeglobal.com##div#cc--main:has(> div > div > div > div > h2:has-text(cookies))
+tsn.ua##div.c-cookies
+tucha.ua##.bl-vcustom-cookies
+turbogroshi.com.ua###cookiesModal
+tydyvy.com###popupContainer
+u24.gov.ua##app-cookie-dialog
+ua.shell##div.evidon-banner
+ua.shell##div[aria-label="Інформація щодо файлів cookie на цьому сайті"]
+uaplantbased.com.ua###policy_popup
+uaserials.pro##div:has(> div#ask_modal_overlay)
+uatv.ua##div.playerlive
+uatv.ua##div.privacy-policy-block
+ucu.edu.ua###cookieNotice
+ucu.edu.ua###sp-cookie-consent
+ueex.com.ua###gdpr-cookie-message
+ukraina.info##div.CookieConsent
+ukraina.info##div.x-iaky6s
+ukraine-gta.com.ua##div.cookie-container
+ukraine-gta.com.ua##div.u-bottomFixer:has(> ul > li.notice--cookie)
+ukraine.com.ua###gdpr-banner-cookie
+ukrainepuls.com###moove_gdpr_cookie_info_bar
+ukravto.ua##div.popup_cookies
+ukrgasbank.com##div.cookies-popup
+ukrpol.ua##.notifier
+ukrposhta.ua##.cookie-message
+ukrzoloto.ua###cban
+umgi.com##div[aria-label="cookieconsent"]
+unian.ua##div.social-btn-bottom
+unilab.kiev.ua##.cookieWrapper
+uspacy.eu,uspacy.ua##div[class^="cookiesNotification_wrapper"]
+uzr.com.ua##div.td-more-articles-box
+vandalvape.life###cookie
+varosh.com.ua##div.helpus
+venus-clinic.com.ua##div.pcb
+vgorode.ua##div.chat-bl
+vgorode.ua##section.chatbot-sec
+vgoru.org##div.popup
+vidhuk.ua###usercentrics-root
+vin.gov.ua##.consent-block
+vinga.ua###cookies-banner
+vinnitsa.info##div:has(> div > div > img[alt="App"])
+vinnitsa.info##div.CookieConsent
+visitukraine.today##div.cookie-consent-wrapper
+vitaello.com.ua###consent
+vitagro.com.ua##div.cookie-alert
+volia.com##.agreeCookie\.component__cookieWrapper
+vostok.bank##div.cookies-accept-block
+vseosvita.ua##.bottom-banner
+vseosvita.ua##.vo-banner
+vseosvita.ua###vr-n-sharick-open
+wayforpay.com###cookiesNoticeContainer
+we.org.ua###cookie-law-info-bar
+web-promo.ua###cookies_popup
+webspark.ua##div.cookie-popup
+weukraine.tv##div.eael-sticky-video-player2.out:style(position: unset !important)
+weukraine.tv##div.elementor-widget:has(> div > div > a > img[alt="Telegram"])
+whitebit.com##div#cc-main:has(> div > div > div > div > p > a[href$="/terms/cookies"])
+whiteweb.ua##div[aria-label="cookieconsent"]
+winstore.com.ua##div.cookie_block
+womo.ua##div.promo-block-subscribe
+work.ua###bBlockingCompany
+work.ua###resume-publish-inset
+work.ua##div:has(> img[alt="Банер"])
+work.ua##div.card:has(div.gamification-progress-content)
+work.ua##div.design-decor:style(background: unset !important)
+work.ua##div.design-inverse:style(background: unset !important)
+work.ua##div.music-plugin
+work.ua##header.header-default:style(background-image: unset !important)
+y.ua##div.cl-dialog
+y.ua##div.cl-launcher
+yakty.com.ua##div.cookie-banner
+yasensvit.ua##.coockies
+yasensvit.ua##.popup--tgBot__wrap
+zadarma.com##div.cookie-tooltip
+zahidfront.com.ua##div.mfp-bg
+zahidfront.com.ua##div.mfp-wrap
+zahidfront.com.ua##html:style(overflow: unset !important)
+zapchasti.ria.com###gdpr-notifier
+zaxid.net###pushNotificationBanner
+zeppelin.ua###cookieNote
+zgraya.digital##div[aria-label="cookieconsent"]
+zillya.ua###gdpr-cookie-message
+zkg.ua##div.cookie-bubble
+znaj.ua##div.privacy-policy
+zolotiyvik.ua##div[data-amcookie-js]
+zootovary.com##div[aria-label="cookieconsent"]
+zootovary.com##span[id^="cookieconsent"]
+!
+!
+! !!!!!!!!!!!!!!!
+! EXCEPTIONS
+! !!!!!!!!!!!!!!!
+!
+armytek.com,rada.gov.ua#@#.cookies
